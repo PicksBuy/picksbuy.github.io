@@ -397,3 +397,16 @@ skip img/nyx26/jelly-job/18-rebound-rose.jpg
 skip img/nyx26/jelly-job/19-sugar-trap.jpg
 skip img/nyx26/jelly-job/20-spicy-girl.jpg
 skip img/nyx26/jelly-job/21-red-y-or-not.jpg
+ok   img/nyx26/wonder/deep-magenta-ginger.jpg 75754B
+ok   img/nyx26/wonder/coral-deep-peach.jpg 77959B
+ok   img/nyx26/wonder/bright-amber-fuschia.jpg 78851B
+ok   img/nyx26/wonder/light-peach-baby-pink.jpg 77743B
+ok   img/nyx26/wonder/honey-orange-rose.jpg 76035B
+ok   img/nyx26/brow/taupe.jpg 176368B
+ok   img/nyx26/brow/cool-blonde.jpg 175746B
+ok   img/nyx26/brow/auburn.jpg 201863B
+ok   img/nyx26/brow/rich-auburn.jpg 200042B
+ok   img/nyx26/brow/cool-ash-brown.jpg 171703B
+ok   img/nyx26/brow/brunette.jpg 192695B
+ok   img/nyx26/brow/espresso.jpg 187402B
+ok   img/nyx26/brow/black.jpg 180814B
