@@ -16525,6 +16525,931 @@
    "hidden": false,
    "createdAt": "2026-11-20T21:30:00+02:00",
    "needsPrice": false
+  },
+  {
+   "id": "nyx26-fat-oil",
+   "brand": "NYX Professional Makeup",
+   "name": "Fat Oil Slick Click",
+   "desc": "بلسم شفايف ملوّن في عبوة بتطلع بالضغطة. بيرطب لحد 12 ساعة بزيت الأفوكادو والتوت والكلاودبيري، ولمعة خفيفة مش لازقة.\n\nالدرجات اللي متاحة دلوقتي ظاهرة في الاختيارات، والباقي مكتوب عليه نفدت.\n\n📦 أصلي 100% من موقع NYX أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "lips",
+   "price": 600,
+   "oldPrice": 945,
+   "images": [
+    "img/nyx26/fat-oil/caption-this.jpg"
+   ],
+   "sizes": [
+    {
+     "s": "Caption This",
+     "q": 2,
+     "img": "img/nyx26/fat-oil/caption-this.jpg"
+    },
+    {
+     "s": "DM Me",
+     "q": 1,
+     "img": "img/nyx26/fat-oil/dm-me.jpg"
+    },
+    {
+     "s": "Double Tap",
+     "q": 1,
+     "img": "img/nyx26/fat-oil/double-tap.jpg"
+    },
+    {
+     "s": "Verified",
+     "q": 1,
+     "img": "img/nyx26/fat-oil/verified.jpg"
+    },
+    {
+     "s": "Clout",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/clout.jpg"
+    },
+    {
+     "s": "Feedworthy",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/feedworthy.jpg"
+    },
+    {
+     "s": "Going Live",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/going-live.jpg"
+    },
+    {
+     "s": "Going Viral",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/going-viral.jpg"
+    },
+    {
+     "s": "Group Chat",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/group-chat.jpg"
+    },
+    {
+     "s": "Hits Different",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/hits-different.jpg"
+    },
+    {
+     "s": "In a Mood",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/in-a-mood.jpg"
+    },
+    {
+     "s": "In The Drafts",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/in-the-drafts.jpg"
+    },
+    {
+     "s": "Link in Bio",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/link-in-bio.jpg"
+    },
+    {
+     "s": "Main Character",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/main-character.jpg"
+    },
+    {
+     "s": "No Filter Needed",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/no-filter-needed.jpg"
+    },
+    {
+     "s": "Profile Pic",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/profile-pic.jpg"
+    },
+    {
+     "s": "Story Or Post",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/story-or-post.jpg"
+    },
+    {
+     "s": "That's Major",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/that-s-major.jpg"
+    },
+    {
+     "s": "Thriving",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/thriving.jpg"
+    },
+    {
+     "s": "Trending Topic",
+     "q": 0,
+     "img": "img/nyx26/fat-oil/trending-topic.jpg"
+    }
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-02T03:30:00+02:00",
+   "needsPrice": false
+  },
+  {
+   "id": "nyx26-shine-loud",
+   "brand": "NYX Professional Makeup",
+   "name": "Shine Loud High Shine Lip Color",
+   "desc": "روج سايل بخطوتين: لون عالي التركيز وتوب كوت لامع. ثابت لحد 16 ساعة ومش بيطبع.\n\nالدرجات اللي متاحة دلوقتي ظاهرة في الاختيارات، والباقي مكتوب عليه نفدت.\n\n📦 أصلي 100% من موقع NYX أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "lips",
+   "price": 630,
+   "oldPrice": 1005,
+   "images": [
+    "img/nyx26/shine-loud/born-to-hustle.jpg"
+   ],
+   "sizes": [
+    {
+     "s": "Born To Hustle",
+     "q": 1,
+     "img": "img/nyx26/shine-loud/born-to-hustle.jpg"
+    },
+    {
+     "s": "Global Citizen",
+     "q": 1,
+     "img": "img/nyx26/shine-loud/global-citizen.jpg"
+    },
+    {
+     "s": "On A Mission",
+     "q": 1,
+     "img": "img/nyx26/shine-loud/on-a-mission.jpg"
+    },
+    {
+     "s": "Goal Crusher",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/goal-crusher.jpg"
+    },
+    {
+     "s": "Ambition Statement",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/ambition-statement.jpg"
+    },
+    {
+     "s": "Life Goals",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/life-goals.jpg"
+    },
+    {
+     "s": "Magic Maker",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/magic-maker.jpg"
+    },
+    {
+     "s": "Boundary Pusher",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/boundary-pusher.jpg"
+    },
+    {
+     "s": "Overnight Hero",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/overnight-hero.jpg"
+    },
+    {
+     "s": "Make It Work",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/make-it-work.jpg"
+    },
+    {
+     "s": "Trophy Life",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/trophy-life.jpg"
+    },
+    {
+     "s": "Cash Flow",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/cash-flow.jpg"
+    },
+    {
+     "s": "Lead Everything",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/lead-everything.jpg"
+    },
+    {
+     "s": "Goal Getter",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/goal-getter.jpg"
+    },
+    {
+     "s": "Rebel In Red",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/rebel-in-red.jpg"
+    },
+    {
+     "s": "Never Basic",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/never-basic.jpg"
+    },
+    {
+     "s": "In Charge",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/in-charge.jpg"
+    },
+    {
+     "s": "Self-Taught Millionaire",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/self-taught-millionaire.jpg"
+    },
+    {
+     "s": "Fierce-Flirt",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/fierce-flirt.jpg"
+    },
+    {
+     "s": "Stay Stuntin",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/stay-stuntin.jpg"
+    },
+    {
+     "s": "Movie Maker",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/movie-maker.jpg"
+    },
+    {
+     "s": "Total Baller",
+     "q": 0,
+     "img": "img/nyx26/shine-loud/total-baller.jpg"
+    }
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-02T03:30:00+02:00",
+   "needsPrice": false
+  },
+  {
+   "id": "nyx26-lingerie",
+   "brand": "NYX Professional Makeup",
+   "name": "Lip Lingerie XXL Matte Liquid Lipstick",
+   "desc": "روج سايل مات ناعم، ثابت لحد 16 ساعة من غير ما يتشقق أو يطبع.\n\nالدرجات اللي متاحة دلوقتي ظاهرة في الاختيارات، والباقي مكتوب عليه نفدت.\n\n📦 أصلي 100% من موقع NYX أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "lips",
+   "price": 570,
+   "oldPrice": 890,
+   "images": [
+    "img/nyx26/lingerie/push-d-up.jpg"
+   ],
+   "sizes": [
+    {
+     "s": "Push'd Up",
+     "q": 1,
+     "img": "img/nyx26/lingerie/push-d-up.jpg"
+    },
+    {
+     "s": "XXpose Me",
+     "q": 1,
+     "img": "img/nyx26/lingerie/xxpose-me.jpg"
+    },
+    {
+     "s": "Maxx Out",
+     "q": 2,
+     "img": "img/nyx26/lingerie/maxx-out.jpg"
+    },
+    {
+     "s": "Stamina",
+     "q": 1,
+     "img": "img/nyx26/lingerie/stamina.jpg"
+    },
+    {
+     "s": "Candela Babe",
+     "q": 0,
+     "img": "img/nyx26/lingerie/candela-babe.jpg"
+    },
+    {
+     "s": "Getting Caliente",
+     "q": 0,
+     "img": "img/nyx26/lingerie/getting-caliente.jpg"
+    },
+    {
+     "s": "On Fuego",
+     "q": 0,
+     "img": "img/nyx26/lingerie/on-fuego.jpg"
+    },
+    {
+     "s": "Hot Caramelo",
+     "q": 0,
+     "img": "img/nyx26/lingerie/hot-caramelo.jpg"
+    },
+    {
+     "s": "Goin Desnuda",
+     "q": 0,
+     "img": "img/nyx26/lingerie/goin-desnuda.jpg"
+    },
+    {
+     "s": "Warm Up",
+     "q": 0,
+     "img": "img/nyx26/lingerie/warm-up.jpg"
+    },
+    {
+     "s": "Strip & Tease",
+     "q": 0,
+     "img": "img/nyx26/lingerie/strip-tease.jpg"
+    },
+    {
+     "s": "Peek Show",
+     "q": 0,
+     "img": "img/nyx26/lingerie/peek-show.jpg"
+    },
+    {
+     "s": "Undress'D",
+     "q": 0,
+     "img": "img/nyx26/lingerie/undress-d.jpg"
+    },
+    {
+     "s": "Pink Hit",
+     "q": 0,
+     "img": "img/nyx26/lingerie/pink-hit.jpg"
+    },
+    {
+     "s": "Bust-Ed",
+     "q": 0,
+     "img": "img/nyx26/lingerie/bust-ed.jpg"
+    },
+    {
+     "s": "Turn On",
+     "q": 0,
+     "img": "img/nyx26/lingerie/turn-on.jpg"
+    },
+    {
+     "s": "It's Hotter",
+     "q": 0,
+     "img": "img/nyx26/lingerie/it-s-hotter.jpg"
+    },
+    {
+     "s": "Deep Mesh",
+     "q": 0,
+     "img": "img/nyx26/lingerie/deep-mesh.jpg"
+    },
+    {
+     "s": "Straps Off",
+     "q": 0,
+     "img": "img/nyx26/lingerie/straps-off.jpg"
+    },
+    {
+     "s": "Flaunt It",
+     "q": 0,
+     "img": "img/nyx26/lingerie/flaunt-it.jpg"
+    },
+    {
+     "s": "Xxtended",
+     "q": 0,
+     "img": "img/nyx26/lingerie/xxtended.jpg"
+    },
+    {
+     "s": "Sizzlin'",
+     "q": 0,
+     "img": "img/nyx26/lingerie/sizzlin.jpg"
+    },
+    {
+     "s": "Unlaced",
+     "q": 0,
+     "img": "img/nyx26/lingerie/unlaced.jpg"
+    },
+    {
+     "s": "Low Cut",
+     "q": 0,
+     "img": "img/nyx26/lingerie/low-cut.jpg"
+    },
+    {
+     "s": "Stayin' Juicy",
+     "q": 0,
+     "img": "img/nyx26/lingerie/stayin-juicy.jpg"
+    },
+    {
+     "s": "Peach Flirt",
+     "q": 0,
+     "img": "img/nyx26/lingerie/peach-flirt.jpg"
+    },
+    {
+     "s": "Unhooked",
+     "q": 0,
+     "img": "img/nyx26/lingerie/unhooked.jpg"
+    },
+    {
+     "s": "Strip'd Down",
+     "q": 0,
+     "img": "img/nyx26/lingerie/strip-d-down.jpg"
+    }
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-02T03:30:00+02:00",
+   "needsPrice": false
+  },
+  {
+   "id": "nyx26-smushy",
+   "brand": "NYX Professional Makeup",
+   "name": "Smushy Matte Lip Balm",
+   "desc": "بلسم شفايف مات ناعم جداً بمسحوق الموتشي والسيراميد. لون خفيف تقدري تزوديه، وكل درجة ليها ريحة حلوة.\n\nالدرجات اللي متاحة دلوقتي ظاهرة في الاختيارات، والباقي مكتوب عليه نفدت.\n\n📦 أصلي 100% من موقع NYX أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "lips",
+   "price": 515,
+   "oldPrice": 775,
+   "images": [
+    "img/nyx26/smushy/silly-sippin.jpg"
+   ],
+   "sizes": [
+    {
+     "s": "Silly Sippin",
+     "q": 1,
+     "img": "img/nyx26/smushy/silly-sippin.jpg"
+    },
+    {
+     "s": "Snuggle SZN",
+     "q": 1,
+     "img": "img/nyx26/smushy/snuggle-szn.jpg"
+    },
+    {
+     "s": "Swipe Sesh",
+     "q": 2,
+     "img": "img/nyx26/smushy/swipe-sesh.jpg"
+    },
+    {
+     "s": "Sassy Stuff",
+     "q": 0,
+     "img": "img/nyx26/smushy/sassy-stuff.jpg"
+    },
+    {
+     "s": "She's Serving",
+     "q": 0,
+     "img": "img/nyx26/smushy/she-s-serving.jpg"
+    },
+    {
+     "s": "Smudge Fudge",
+     "q": 0,
+     "img": "img/nyx26/smushy/smudge-fudge.jpg"
+    },
+    {
+     "s": "Soft Smile",
+     "q": 0,
+     "img": "img/nyx26/smushy/soft-smile.jpg"
+    },
+    {
+     "s": "Soft Sorbet",
+     "q": 0,
+     "img": "img/nyx26/smushy/soft-sorbet.jpg"
+    },
+    {
+     "s": "Squeeze N' Sizzle",
+     "q": 0,
+     "img": "img/nyx26/smushy/squeeze-n-sizzle.jpg"
+    },
+    {
+     "s": "Sugar Smush",
+     "q": 0,
+     "img": "img/nyx26/smushy/sugar-smush.jpg"
+    },
+    {
+     "s": "Sweet Smack",
+     "q": 0,
+     "img": "img/nyx26/smushy/sweet-smack.jpg"
+    },
+    {
+     "s": "Swipe 2 Smooth",
+     "q": 0,
+     "img": "img/nyx26/smushy/swipe-2-smooth.jpg"
+    }
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-02T03:30:00+02:00",
+   "needsPrice": false
+  },
+  {
+   "id": "nyx26-fat-cheeks",
+   "brand": "NYX Professional Makeup",
+   "name": "Fat Cheeks Juicy Liquid Blush",
+   "desc": "بلاشر سايل بلمعة ندية، بيرطب لحد 24 ساعة وثابت لحد 12 ساعة. سهل الدمج بالصوابع.\n\nالدرجات اللي متاحة دلوقتي ظاهرة في الاختيارات، والباقي مكتوب عليه نفدت.\n\n📦 أصلي 100% من موقع NYX أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "cheeks",
+   "price": 540,
+   "oldPrice": 830,
+   "images": [
+    "img/nyx26/fat-cheeks/fig-fizz.jpg"
+   ],
+   "sizes": [
+    {
+     "s": "Fig Fizz",
+     "q": 1,
+     "img": "img/nyx26/fat-cheeks/fig-fizz.jpg"
+    },
+    {
+     "s": "Guava Gush",
+     "q": 1,
+     "img": "img/nyx26/fat-cheeks/guava-gush.jpg"
+    },
+    {
+     "s": "Peach Plunge",
+     "q": 2,
+     "img": "img/nyx26/fat-cheeks/peach-plunge.jpg"
+    },
+    {
+     "s": "Blueberry Burst",
+     "q": 0,
+     "img": "img/nyx26/fat-cheeks/blueberry-burst.jpg"
+    },
+    {
+     "s": "Bouncin Berry",
+     "q": 0,
+     "img": "img/nyx26/fat-cheeks/bouncin-berry.jpg"
+    },
+    {
+     "s": "Dragon Fruit Drip",
+     "q": 0,
+     "img": "img/nyx26/fat-cheeks/dragon-fruit-drip.jpg"
+    },
+    {
+     "s": "Papaya Plump",
+     "q": 0,
+     "img": "img/nyx26/fat-cheeks/papaya-plump.jpg"
+    },
+    {
+     "s": "Plum Pop",
+     "q": 0,
+     "img": "img/nyx26/fat-cheeks/plum-pop.jpg"
+    }
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-02T03:30:00+02:00",
+   "needsPrice": false
+  },
+  {
+   "id": "nyx26-soft-matte",
+   "brand": "NYX Professional Makeup",
+   "name": "Soft Matte Lip Cream",
+   "desc": "الروج الكريمي المات الأشهر من NYX: خفيف على الشفايف، لونه قوي وريحته حلوة.\n\nالدرجات اللي متاحة دلوقتي ظاهرة في الاختيارات، والباقي مكتوب عليه نفدت.\n\n📦 أصلي 100% من موقع NYX أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "lips",
+   "price": 455,
+   "oldPrice": 660,
+   "images": [
+    "img/nyx26/soft-matte/amsterdam.jpg"
+   ],
+   "sizes": [
+    {
+     "s": "Amsterdam",
+     "q": 1,
+     "img": "img/nyx26/soft-matte/amsterdam.jpg"
+    },
+    {
+     "s": "Istanbul",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/istanbul.jpg"
+    },
+    {
+     "s": "Milan",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/milan.jpg"
+    },
+    {
+     "s": "Prague",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/prague.jpg"
+    },
+    {
+     "s": "Sao Paulo",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/sao-paulo.jpg"
+    },
+    {
+     "s": "Copenhagen",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/copenhagen.jpg"
+    },
+    {
+     "s": "Budapest",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/budapest.jpg"
+    },
+    {
+     "s": "Madrid",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/madrid.jpg"
+    },
+    {
+     "s": "Monte Carlo",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/monte-carlo.jpg"
+    },
+    {
+     "s": "Cairo",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/cairo.jpg"
+    },
+    {
+     "s": "Athens",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/athens.jpg"
+    },
+    {
+     "s": "Zurich",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/zurich.jpg"
+    },
+    {
+     "s": "Stockholm",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/stockholm.jpg"
+    },
+    {
+     "s": "London",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/london.jpg"
+    },
+    {
+     "s": "Abu Dhabi",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/abu-dhabi.jpg"
+    },
+    {
+     "s": "Cannes",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/cannes.jpg"
+    },
+    {
+     "s": "Rome",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/rome.jpg"
+    },
+    {
+     "s": "Berlin",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/berlin.jpg"
+    },
+    {
+     "s": "Los Angeles",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/los-angeles.jpg"
+    },
+    {
+     "s": "Toulouse",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/toulouse.jpg"
+    },
+    {
+     "s": "Leon",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/leon.jpg"
+    },
+    {
+     "s": "Montreal",
+     "q": 0,
+     "img": "img/nyx26/soft-matte/montreal.jpg"
+    }
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-02T03:30:00+02:00",
+   "needsPrice": false
+  },
+  {
+   "id": "nyx26-pro-fix",
+   "brand": "NYX Professional Makeup",
+   "name": "Pro Fix Stick Correcting Concealer",
+   "desc": "كونسيلر ستيك وكوريكتور بتغطية متوسطة قابلة للزيادة، فيه هيالورونيك أسيد. ثابت لحد 12 ساعة.\n\nالدرجات اللي متاحة دلوقتي ظاهرة في الاختيارات، والباقي مكتوب عليه نفدت.\n\n📦 أصلي 100% من موقع NYX أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "foundation",
+   "price": 540,
+   "oldPrice": 830,
+   "images": [
+    "img/nyx26/pro-fix/apricot.jpg"
+   ],
+   "sizes": [
+    {
+     "s": "Apricot",
+     "q": 1,
+     "img": "img/nyx26/pro-fix/apricot.jpg"
+    },
+    {
+     "s": "Natural",
+     "q": 2,
+     "img": "img/nyx26/pro-fix/natural.jpg"
+    },
+    {
+     "s": "Green",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/green.jpg"
+    },
+    {
+     "s": "Pink",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/pink.jpg"
+    },
+    {
+     "s": "Yellow",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/yellow.jpg"
+    },
+    {
+     "s": "Brick Red",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/brick-red.jpg"
+    },
+    {
+     "s": "Pale",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/pale.jpg"
+    },
+    {
+     "s": "Fair",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/fair.jpg"
+    },
+    {
+     "s": "Alabaster",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/alabaster.jpg"
+    },
+    {
+     "s": "Light",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/light.jpg"
+    },
+    {
+     "s": "Vanilla",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/vanilla.jpg"
+    },
+    {
+     "s": "Soft Beige",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/soft-beige.jpg"
+    },
+    {
+     "s": "Classic Tan",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/classic-tan.jpg"
+    },
+    {
+     "s": "Neutral Tan",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/neutral-tan.jpg"
+    },
+    {
+     "s": "Golden",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/golden.jpg"
+    },
+    {
+     "s": "Cinnamon",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/cinnamon.jpg"
+    },
+    {
+     "s": "Sienna",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/sienna.jpg"
+    },
+    {
+     "s": "Walnut",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/walnut.jpg"
+    },
+    {
+     "s": "Deep Walnut",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/deep-walnut.jpg"
+    },
+    {
+     "s": "Rich Espresso",
+     "q": 0,
+     "img": "img/nyx26/pro-fix/rich-espresso.jpg"
+    }
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-02T03:30:00+02:00",
+   "needsPrice": false
+  },
+  {
+   "id": "nyx26-jelly-job",
+   "brand": "NYX Professional Makeup",
+   "name": "Jelly Job Full-Bodied High Shine Gloss",
+   "desc": "جلوس جيلي بلمعة عالية بيدي شكل شفايف أملى، بريحة الكريز وفيه زيت الكريز والببتيدات.\n\nالدرجات اللي متاحة دلوقتي ظاهرة في الاختيارات، والباقي مكتوب عليه نفدت.\n\n📦 أصلي 100% من موقع NYX أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "lips",
+   "price": 600,
+   "oldPrice": 945,
+   "images": [
+    "img/nyx26/jelly-job/05-honey-it-s-jelly.jpg"
+   ],
+   "sizes": [
+    {
+     "s": "05 Honey It's Jelly",
+     "q": 1,
+     "img": "img/nyx26/jelly-job/05-honey-it-s-jelly.jpg"
+    },
+    {
+     "s": "06 Jelly Filled",
+     "q": 1,
+     "img": "img/nyx26/jelly-job/06-jelly-filled.jpg"
+    },
+    {
+     "s": "08 Jelly Kiss'd",
+     "q": 1,
+     "img": "img/nyx26/jelly-job/08-jelly-kiss-d.jpg"
+    },
+    {
+     "s": "12 Jelly Squeeze",
+     "q": 1,
+     "img": "img/nyx26/jelly-job/12-jelly-squeeze.jpg"
+    },
+    {
+     "s": "01 Just Jelly",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/01-just-jelly.jpg"
+    },
+    {
+     "s": "02 Jelly Frost",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/02-jelly-frost.jpg"
+    },
+    {
+     "s": "03 Glow Job",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/03-glow-job.jpg"
+    },
+    {
+     "s": "04 Toast N' Jelly",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/04-toast-n-jelly.jpg"
+    },
+    {
+     "s": "07 Jelly Blushin'",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/07-jelly-blushin.jpg"
+    },
+    {
+     "s": "09 Jelly Jammin'",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/09-jelly-jammin.jpg"
+    },
+    {
+     "s": "10 Juicy Jelly",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/10-juicy-jelly.jpg"
+    },
+    {
+     "s": "11 Jelly Icing",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/11-jelly-icing.jpg"
+    },
+    {
+     "s": "13 Orange Ya Jelly?",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/13-orange-ya-jelly.jpg"
+    },
+    {
+     "s": "14 Cherry Jelly",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/14-cherry-jelly.jpg"
+    },
+    {
+     "s": "15 Bling Me Jelly",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/15-bling-me-jelly.jpg"
+    },
+    {
+     "s": "16 Jellybean",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/16-jellybean.jpg"
+    },
+    {
+     "s": "17 Cuffed in Cream",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/17-cuffed-in-cream.jpg"
+    },
+    {
+     "s": "18 Rebound Rose",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/18-rebound-rose.jpg"
+    },
+    {
+     "s": "19 Sugar Trap",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/19-sugar-trap.jpg"
+    },
+    {
+     "s": "20 Spicy Girl",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/20-spicy-girl.jpg"
+    },
+    {
+     "s": "21 Red'y or Not",
+     "q": 0,
+     "img": "img/nyx26/jelly-job/21-red-y-or-not.jpg"
+    }
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-02T03:30:00+02:00",
+   "needsPrice": false
   }
  ],
  "settingsPatch": {
