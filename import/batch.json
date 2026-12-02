@@ -1944,10 +1944,10 @@
    "id": "nyx-buttermelt-blush",
    "brand": "NYX Professional Makeup",
    "name": "Buttermelt Blush",
-   "desc": "بلاشر بودرة بيدوب على الخد زي الكريم، فيه زبدة مانجو ولوز وشيا، ثابت لحد 12 ساعة.\n\nاختاري الدرجة من الاختيارات تحت.\n\n📦 بيتطلب مخصوص من NYX فرنسا، أصلي 100%.",
-   "countryId": "fr",
+   "desc": "بلاشر بودرة بيدوب على الخد زي الكريم، فيه زبدة مانجو ولوز وشيا، ثابت لحد 12 ساعة ومش بيبهت ولا بينقل. ينفع لوحده أو فوق الفاونديشن والبرونزر.\n\nفيه 15 درجة، منهم 3 جداد: خوخي لامع، كورال غامق، وأحمر كرزي. اختاري الدرجة من الاختيارات تحت.\n\n📦 بيتطلب مخصوص من موقع NYX أمريكا 🇺🇸، أصلي 100%.",
+   "countryId": "us",
    "categoryId": "cheeks",
-   "price": 835,
+   "price": 740,
    "oldPrice": null,
    "images": [
     "img/nyx/nyx-buttermelt-blush-1.jpg",
@@ -1955,55 +1955,90 @@
    ],
    "sizes": [
     {
-     "s": "All The Butta",
-     "q": 5,
-     "img": "img/nyx/sw/nyx-buttermelt-blush-all-the-butta.jpg"
-    },
-    {
-     "s": "Had Butta",
-     "q": 5,
-     "img": "img/nyx/sw/nyx-buttermelt-blush-had-butta.jpg"
-    },
-    {
      "s": "My Butta Half",
      "q": 5,
-     "img": "img/nyx/sw/nyx-buttermelt-blush-my-butta-half.jpg"
+     "img": "img/nyx26/buttermelt/01-my-butta-half.jpg"
     },
     {
      "s": "Butta Together",
      "q": 5,
-     "img": "img/nyx/sw/nyx-buttermelt-blush-butta-together.jpg"
+     "img": "img/nyx26/buttermelt/02-butta-together.jpg"
     },
     {
-     "s": "Butta With Time",
+     "s": "Sooner The Butta",
      "q": 5,
-     "img": "img/nyx/sw/nyx-buttermelt-blush-butta-with-time.jpg"
+     "img": "img/nyx26/buttermelt/03-sooner-the-butta.jpg"
     },
     {
      "s": "U Know Butta",
      "q": 5,
-     "img": "img/nyx/sw/nyx-buttermelt-blush-u-know-butta.jpg"
+     "img": "img/nyx26/buttermelt/04-u-know-butta.jpg"
     },
     {
-     "s": "Butta Than Before",
+     "s": "Had Butta",
      "q": 5,
-     "img": "img/nyx/sw/nyx-buttermelt-blush-butta-than-before.jpg"
+     "img": "img/nyx26/buttermelt/05-had-butta.jpg"
+    },
+    {
+     "s": "For The Butta",
+     "q": 5,
+     "img": "img/nyx26/buttermelt/06-for-the-butta.jpg"
+    },
+    {
+     "s": "Butta With Time",
+     "q": 5,
+     "img": "img/nyx26/buttermelt/07-butta-with-time.jpg"
+    },
+    {
+     "s": "Getting Butta",
+     "q": 5,
+     "img": "img/nyx26/buttermelt/08-getting-butta.jpg"
     },
     {
      "s": "Feeling Butta",
      "q": 5,
-     "img": "img/nyx/sw/nyx-buttermelt-blush-feeling-butta.jpg"
+     "img": "img/nyx26/buttermelt/09-feeling-butta.jpg"
+    },
+    {
+     "s": "Back And Butta",
+     "q": 5,
+     "img": "img/nyx26/buttermelt/10-back-and-butta.jpg"
+    },
+    {
+     "s": "Butta Than Before",
+     "q": 5,
+     "img": "img/nyx26/buttermelt/11-butta-than-before.jpg"
+    },
+    {
+     "s": "All The Butta",
+     "q": 5,
+     "img": "img/nyx26/buttermelt/12-all-the-butta.jpg"
+    },
+    {
+     "s": "Butta Sunset Sorbet (خوخي لامع)",
+     "q": 5,
+     "img": "img/nyx26/buttermelt/04-25-butta-sunset-sorbet.jpg"
+    },
+    {
+     "s": "Butta Than Coral (كورال غامق)",
+     "q": 5,
+     "img": "img/nyx26/buttermelt/05-25-butta-than-coral.jpg"
+    },
+    {
+     "s": "Butta Cherry Pop (أحمر كرزي)",
+     "q": 5,
+     "img": "img/nyx26/buttermelt/05-5-butta-cherry-pop.jpg"
     }
    ],
-   "qty": 40,
+   "qty": 75,
    "promo": false,
    "hidden": false,
    "createdAt": "2026-11-08T18:06:00+02:00",
    "needsPrice": false,
    "src": {
-    "eur": 9.95,
-    "rate": 60.63,
-    "url": "https://www.nyxcosmetics.fr/teint/blush/buttermelt-blush/NYX_1104.html"
+    "usd": 11.0,
+    "rate": 54.08,
+    "url": "https://www.nyxcosmetics.com/face/blush/buttermelt-blush/NYX_1104.html"
    }
   },
   {
@@ -25725,6 +25760,95 @@
       "img": "img/nyx26/shine-loud/total-baller.jpg"
      }
     ]
+   }
+  },
+  {
+   "key": "nyx-us-2026-12-02:nyx-buttermelt-blush",
+   "id": "nyx-buttermelt-blush",
+   "set": {
+    "countryId": "us",
+    "price": 740,
+    "oldPrice": null,
+    "promo": false,
+    "sizes": [
+     {
+      "s": "My Butta Half",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/01-my-butta-half.jpg"
+     },
+     {
+      "s": "Butta Together",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/02-butta-together.jpg"
+     },
+     {
+      "s": "Sooner The Butta",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/03-sooner-the-butta.jpg"
+     },
+     {
+      "s": "U Know Butta",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/04-u-know-butta.jpg"
+     },
+     {
+      "s": "Had Butta",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/05-had-butta.jpg"
+     },
+     {
+      "s": "For The Butta",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/06-for-the-butta.jpg"
+     },
+     {
+      "s": "Butta With Time",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/07-butta-with-time.jpg"
+     },
+     {
+      "s": "Getting Butta",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/08-getting-butta.jpg"
+     },
+     {
+      "s": "Feeling Butta",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/09-feeling-butta.jpg"
+     },
+     {
+      "s": "Back And Butta",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/10-back-and-butta.jpg"
+     },
+     {
+      "s": "Butta Than Before",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/11-butta-than-before.jpg"
+     },
+     {
+      "s": "All The Butta",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/12-all-the-butta.jpg"
+     },
+     {
+      "s": "Butta Sunset Sorbet (خوخي لامع)",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/04-25-butta-sunset-sorbet.jpg"
+     },
+     {
+      "s": "Butta Than Coral (كورال غامق)",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/05-25-butta-than-coral.jpg"
+     },
+     {
+      "s": "Butta Cherry Pop (أحمر كرزي)",
+      "q": 5,
+      "img": "img/nyx26/buttermelt/05-5-butta-cherry-pop.jpg"
+     }
+    ],
+    "qty": 75,
+    "desc": "بلاشر بودرة بيدوب على الخد زي الكريم، فيه زبدة مانجو ولوز وشيا، ثابت لحد 12 ساعة ومش بيبهت ولا بينقل. ينفع لوحده أو فوق الفاونديشن والبرونزر.\n\nفيه 15 درجة، منهم 3 جداد: خوخي لامع، كورال غامق، وأحمر كرزي. اختاري الدرجة من الاختيارات تحت.\n\n📦 بيتطلب مخصوص من موقع NYX أمريكا 🇺🇸، أصلي 100%."
    }
   }
  ],
