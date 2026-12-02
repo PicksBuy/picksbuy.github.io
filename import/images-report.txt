@@ -244,26 +244,26 @@ skip img/zl/nuxe-pink-mist.jpg
 skip img/zl/jc-wild.jpg
 skip img/zl/armani-swyp.jpg
 skip img/zl/ker-gloss.jpg
-ok   img/nyx26/fat-oil/caption-this.jpg 114563B
-ok   img/nyx26/fat-oil/clout.jpg 110484B
-ok   img/nyx26/fat-oil/dm-me.jpg 112269B
-ok   img/nyx26/fat-oil/double-tap.jpg 113997B
-ok   img/nyx26/fat-oil/feedworthy.jpg 142784B
-ok   img/nyx26/fat-oil/going-live.jpg 114718B
-ok   img/nyx26/fat-oil/going-viral.jpg 115685B
-ok   img/nyx26/fat-oil/group-chat.jpg 167870B
-ok   img/nyx26/fat-oil/hits-different.jpg 169428B
-ok   img/nyx26/fat-oil/in-a-mood.jpg 115311B
-ok   img/nyx26/fat-oil/in-the-drafts.jpg 117955B
-ok   img/nyx26/fat-oil/link-in-bio.jpg 113517B
-ok   img/nyx26/fat-oil/main-character.jpg 137251B
-ok   img/nyx26/fat-oil/no-filter-needed.jpg 157601B
-ok   img/nyx26/fat-oil/profile-pic.jpg 112673B
-ok   img/nyx26/fat-oil/story-or-post.jpg 113365B
-ok   img/nyx26/fat-oil/that-s-major.jpg 115629B
-ok   img/nyx26/fat-oil/thriving.jpg 111681B
-ok   img/nyx26/fat-oil/trending-topic.jpg 180543B
-ok   img/nyx26/fat-oil/verified.jpg 111110B
+skip img/nyx26/fat-oil/caption-this.jpg
+skip img/nyx26/fat-oil/clout.jpg
+skip img/nyx26/fat-oil/dm-me.jpg
+skip img/nyx26/fat-oil/double-tap.jpg
+skip img/nyx26/fat-oil/feedworthy.jpg
+skip img/nyx26/fat-oil/going-live.jpg
+skip img/nyx26/fat-oil/going-viral.jpg
+skip img/nyx26/fat-oil/group-chat.jpg
+skip img/nyx26/fat-oil/hits-different.jpg
+skip img/nyx26/fat-oil/in-a-mood.jpg
+skip img/nyx26/fat-oil/in-the-drafts.jpg
+skip img/nyx26/fat-oil/link-in-bio.jpg
+skip img/nyx26/fat-oil/main-character.jpg
+skip img/nyx26/fat-oil/no-filter-needed.jpg
+skip img/nyx26/fat-oil/profile-pic.jpg
+skip img/nyx26/fat-oil/story-or-post.jpg
+skip img/nyx26/fat-oil/that-s-major.jpg
+skip img/nyx26/fat-oil/thriving.jpg
+skip img/nyx26/fat-oil/trending-topic.jpg
+skip img/nyx26/fat-oil/verified.jpg
 skip img/nyx26/shine-loud/born-to-hustle.jpg
 skip img/nyx26/shine-loud/goal-crusher.jpg
 skip img/nyx26/shine-loud/ambition-statement.jpg
@@ -314,26 +314,26 @@ skip img/nyx26/lingerie/maxx-out.jpg
 skip img/nyx26/lingerie/unhooked.jpg
 skip img/nyx26/lingerie/stamina.jpg
 skip img/nyx26/lingerie/strip-d-down.jpg
-ok   img/nyx26/smushy/sassy-stuff.jpg 241870B
-ok   img/nyx26/smushy/she-s-serving.jpg 256141B
-ok   img/nyx26/smushy/silly-sippin.jpg 248894B
-ok   img/nyx26/smushy/smudge-fudge.jpg 259034B
-ok   img/nyx26/smushy/snuggle-szn.jpg 259671B
-ok   img/nyx26/smushy/soft-smile.jpg 252545B
-ok   img/nyx26/smushy/soft-sorbet.jpg 253783B
-ok   img/nyx26/smushy/squeeze-n-sizzle.jpg 243940B
-ok   img/nyx26/smushy/sugar-smush.jpg 263583B
-ok   img/nyx26/smushy/sweet-smack.jpg 261163B
-ok   img/nyx26/smushy/swipe-2-smooth.jpg 244850B
-ok   img/nyx26/smushy/swipe-sesh.jpg 248724B
-ok   img/nyx26/fat-cheeks/blueberry-burst.jpg 301968B
-ok   img/nyx26/fat-cheeks/bouncin-berry.jpg 304541B
-ok   img/nyx26/fat-cheeks/dragon-fruit-drip.jpg 293541B
-ok   img/nyx26/fat-cheeks/fig-fizz.jpg 299100B
-ok   img/nyx26/fat-cheeks/guava-gush.jpg 298551B
-ok   img/nyx26/fat-cheeks/papaya-plump.jpg 297829B
-ok   img/nyx26/fat-cheeks/peach-plunge.jpg 299682B
-ok   img/nyx26/fat-cheeks/plum-pop.jpg 300123B
+skip img/nyx26/smushy/sassy-stuff.jpg
+skip img/nyx26/smushy/she-s-serving.jpg
+skip img/nyx26/smushy/silly-sippin.jpg
+skip img/nyx26/smushy/smudge-fudge.jpg
+skip img/nyx26/smushy/snuggle-szn.jpg
+skip img/nyx26/smushy/soft-smile.jpg
+skip img/nyx26/smushy/soft-sorbet.jpg
+skip img/nyx26/smushy/squeeze-n-sizzle.jpg
+skip img/nyx26/smushy/sugar-smush.jpg
+skip img/nyx26/smushy/sweet-smack.jpg
+skip img/nyx26/smushy/swipe-2-smooth.jpg
+skip img/nyx26/smushy/swipe-sesh.jpg
+skip img/nyx26/fat-cheeks/blueberry-burst.jpg
+skip img/nyx26/fat-cheeks/bouncin-berry.jpg
+skip img/nyx26/fat-cheeks/dragon-fruit-drip.jpg
+skip img/nyx26/fat-cheeks/fig-fizz.jpg
+skip img/nyx26/fat-cheeks/guava-gush.jpg
+skip img/nyx26/fat-cheeks/papaya-plump.jpg
+skip img/nyx26/fat-cheeks/peach-plunge.jpg
+skip img/nyx26/fat-cheeks/plum-pop.jpg
 skip img/nyx26/soft-matte/istanbul.jpg
 skip img/nyx26/soft-matte/milan.jpg
 skip img/nyx26/soft-matte/prague.jpg
@@ -356,26 +356,26 @@ skip img/nyx26/soft-matte/los-angeles.jpg
 skip img/nyx26/soft-matte/toulouse.jpg
 skip img/nyx26/soft-matte/leon.jpg
 skip img/nyx26/soft-matte/montreal.jpg
-ok   img/nyx26/pro-fix/green.jpg 112231B
-ok   img/nyx26/pro-fix/pink.jpg 114912B
-ok   img/nyx26/pro-fix/yellow.jpg 116280B
-ok   img/nyx26/pro-fix/apricot.jpg 113708B
-ok   img/nyx26/pro-fix/brick-red.jpg 110425B
-ok   img/nyx26/pro-fix/pale.jpg 112733B
-ok   img/nyx26/pro-fix/fair.jpg 109739B
-ok   img/nyx26/pro-fix/alabaster.jpg 115170B
-ok   img/nyx26/pro-fix/light.jpg 108159B
-ok   img/nyx26/pro-fix/vanilla.jpg 105254B
-ok   img/nyx26/pro-fix/natural.jpg 113495B
-ok   img/nyx26/pro-fix/soft-beige.jpg 115281B
-ok   img/nyx26/pro-fix/classic-tan.jpg 115839B
-ok   img/nyx26/pro-fix/neutral-tan.jpg 111292B
-ok   img/nyx26/pro-fix/golden.jpg 111395B
-ok   img/nyx26/pro-fix/cinnamon.jpg 109353B
-ok   img/nyx26/pro-fix/sienna.jpg 110518B
-ok   img/nyx26/pro-fix/walnut.jpg 103759B
-ok   img/nyx26/pro-fix/deep-walnut.jpg 107269B
-ok   img/nyx26/pro-fix/rich-espresso.jpg 106138B
+skip img/nyx26/pro-fix/green.jpg
+skip img/nyx26/pro-fix/pink.jpg
+skip img/nyx26/pro-fix/yellow.jpg
+skip img/nyx26/pro-fix/apricot.jpg
+skip img/nyx26/pro-fix/brick-red.jpg
+skip img/nyx26/pro-fix/pale.jpg
+skip img/nyx26/pro-fix/fair.jpg
+skip img/nyx26/pro-fix/alabaster.jpg
+skip img/nyx26/pro-fix/light.jpg
+skip img/nyx26/pro-fix/vanilla.jpg
+skip img/nyx26/pro-fix/natural.jpg
+skip img/nyx26/pro-fix/soft-beige.jpg
+skip img/nyx26/pro-fix/classic-tan.jpg
+skip img/nyx26/pro-fix/neutral-tan.jpg
+skip img/nyx26/pro-fix/golden.jpg
+skip img/nyx26/pro-fix/cinnamon.jpg
+skip img/nyx26/pro-fix/sienna.jpg
+skip img/nyx26/pro-fix/walnut.jpg
+skip img/nyx26/pro-fix/deep-walnut.jpg
+skip img/nyx26/pro-fix/rich-espresso.jpg
 skip img/nyx26/jelly-job/01-just-jelly.jpg
 skip img/nyx26/jelly-job/02-jelly-frost.jpg
 skip img/nyx26/jelly-job/03-glow-job.jpg
