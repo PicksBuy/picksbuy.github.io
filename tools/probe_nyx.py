@@ -1,13 +1,9 @@
 import urllib.request, os, json, gzip
 H={'User-Agent':'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36','Accept':'text/html,application/xhtml+xml,application/json','Accept-Language':'en-US,en;q=0.9'}
-U={'fat-oil':'https://global.nyxcosmetics.com/en_IN/lips/fat-oil-slick-click/NYX_1094.html',
-'shine-loud':'https://global.nyxcosmetics.com/en_IN/lips/shine-loud-high-shine-lip-color/NYX_935.html',
-'lingerie':'https://global.nyxcosmetics.com/en_IN/lips/lip-lingerie-xxl-matte-liquid-lipstick/NYX_955.html',
-'smushy':'https://global.nyxcosmetics.com/en_IN/lips/smushy-matte-lip-balm/NYX_1143.html',
-'fat-cheeks':'https://global.nyxcosmetics.com/en_IN/face/fat-cheeks-juicy-blush/NYX_1145.html',
-'soft-matte':'https://global.nyxcosmetics.com/en_IN/lips/soft-matte-lip-cream/NYX_007.html',
-'pro-fix':'https://global.nyxcosmetics.com/en_IN/face/pro-fix-stick-correcting-concealer/NYX_1097.html',
-'jelly-job':'https://global.nyxcosmetics.com/en_IN/lips/jelly-job-full-bodied-shine-gloss/NYX_1164.html'}
+U={'u-fat-oil':'https://www.ulta.com/p/fat-oil-slick-click-lip-balm-pimprod2042632',
+'u-smushy':'https://www.ulta.com/p/smushy-matte-lip-balm-pimprod2052066',
+'u-fat-cheeks':'https://www.ulta.com/p/fat-cheeks-dewy-liquid-blush-pimprod2052350',
+'u-pro-fix':'https://www.ulta.com/p/pro-fix-it-stick-color-correcting-concealers-pimprod2042801'}
 os.makedirs('import/nyx',exist_ok=True); out={}
 for k,u in U.items():
     try:
