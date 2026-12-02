@@ -16541,7 +16541,7 @@
    "sizes": [
     {
      "s": "Caption This",
-     "q": 2,
+     "q": 3,
      "img": "img/nyx26/fat-oil/caption-this.jpg"
     },
     {
@@ -16558,6 +16558,11 @@
      "s": "Verified",
      "q": 1,
      "img": "img/nyx26/fat-oil/verified.jpg"
+    },
+    {
+     "s": "Link in Bio",
+     "q": 1,
+     "img": "img/nyx26/fat-oil/link-in-bio.jpg"
     },
     {
      "s": "Clout",
@@ -16598,11 +16603,6 @@
      "s": "In The Drafts",
      "q": 0,
      "img": "img/nyx26/fat-oil/in-the-drafts.jpg"
-    },
-    {
-     "s": "Link in Bio",
-     "q": 0,
-     "img": "img/nyx26/fat-oil/link-in-bio.jpg"
     },
     {
      "s": "Main Character",
@@ -16675,6 +16675,11 @@
      "img": "img/nyx26/shine-loud/on-a-mission.jpg"
     },
     {
+     "s": "Rebel In Red",
+     "q": 2,
+     "img": "img/nyx26/shine-loud/rebel-in-red.jpg"
+    },
+    {
      "s": "Goal Crusher",
      "q": 0,
      "img": "img/nyx26/shine-loud/goal-crusher.jpg"
@@ -16728,11 +16733,6 @@
      "s": "Goal Getter",
      "q": 0,
      "img": "img/nyx26/shine-loud/goal-getter.jpg"
-    },
-    {
-     "s": "Rebel In Red",
-     "q": 0,
-     "img": "img/nyx26/shine-loud/rebel-in-red.jpg"
     },
     {
      "s": "Never Basic",
@@ -16791,12 +16791,12 @@
    "sizes": [
     {
      "s": "Push'd Up",
-     "q": 1,
+     "q": 2,
      "img": "img/nyx26/lingerie/push-d-up.jpg"
     },
     {
      "s": "XXpose Me",
-     "q": 1,
+     "q": 2,
      "img": "img/nyx26/lingerie/xxpose-me.jpg"
     },
     {
@@ -16806,7 +16806,7 @@
     },
     {
      "s": "Stamina",
-     "q": 1,
+     "q": 2,
      "img": "img/nyx26/lingerie/stamina.jpg"
     },
     {
@@ -17341,23 +17341,33 @@
    "sizes": [
     {
      "s": "05 Honey It's Jelly",
-     "q": 1,
+     "q": 2,
      "img": "img/nyx26/jelly-job/05-honey-it-s-jelly.jpg"
     },
     {
      "s": "06 Jelly Filled",
-     "q": 1,
+     "q": 2,
      "img": "img/nyx26/jelly-job/06-jelly-filled.jpg"
     },
     {
      "s": "08 Jelly Kiss'd",
-     "q": 1,
+     "q": 2,
      "img": "img/nyx26/jelly-job/08-jelly-kiss-d.jpg"
     },
     {
      "s": "12 Jelly Squeeze",
      "q": 1,
      "img": "img/nyx26/jelly-job/12-jelly-squeeze.jpg"
+    },
+    {
+     "s": "04 Toast N' Jelly",
+     "q": 1,
+     "img": "img/nyx26/jelly-job/04-toast-n-jelly.jpg"
+    },
+    {
+     "s": "07 Jelly Blushin'",
+     "q": 2,
+     "img": "img/nyx26/jelly-job/07-jelly-blushin.jpg"
     },
     {
      "s": "01 Just Jelly",
@@ -17373,16 +17383,6 @@
      "s": "03 Glow Job",
      "q": 0,
      "img": "img/nyx26/jelly-job/03-glow-job.jpg"
-    },
-    {
-     "s": "04 Toast N' Jelly",
-     "q": 0,
-     "img": "img/nyx26/jelly-job/04-toast-n-jelly.jpg"
-    },
-    {
-     "s": "07 Jelly Blushin'",
-     "q": 0,
-     "img": "img/nyx26/jelly-job/07-jelly-blushin.jpg"
     },
     {
      "s": "09 Jelly Jammin'",
@@ -17450,6 +17450,111 @@
    "hidden": false,
    "createdAt": "2026-12-02T03:30:00+02:00",
    "needsPrice": false
+  },
+  {
+   "id": "nyx26-wonder-stick",
+   "brand": "NYX Professional Makeup",
+   "name": "Wonder Stick Blush (بلاشر ستيك بلونين)",
+   "desc": "ستيك كريمي بطرفين، كل طرف لون بلاشر مختلف عشان تعملي لوك طبيعي أو أقوى. سهل الدمج بالصوابع أو الإسفنجة.\n\nالدرجات اللي متاحة دلوقتي ظاهرة في الاختيارات، والباقي مكتوب عليه نفدت.\n\n📦 أصلي 100% من موقع NYX أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "cheeks",
+   "price": 660,
+   "oldPrice": 1065,
+   "images": [
+    "img/nyx26/wonder/coral-deep-peach.jpg"
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-02T03:30:00+02:00",
+   "needsPrice": false,
+   "sizes": [
+    {
+     "s": "Coral + Deep Peach",
+     "q": 2,
+     "img": "img/nyx26/wonder/coral-deep-peach.jpg"
+    },
+    {
+     "s": "Deep Magenta + Ginger",
+     "q": 0,
+     "img": "img/nyx26/wonder/deep-magenta-ginger.jpg"
+    },
+    {
+     "s": "Bright Amber + Fuchsia",
+     "q": 0,
+     "img": "img/nyx26/wonder/bright-amber-fuschia.jpg"
+    },
+    {
+     "s": "Light Peach + Baby Pink",
+     "q": 0,
+     "img": "img/nyx26/wonder/light-peach-baby-pink.jpg"
+    },
+    {
+     "s": "Honey Orange + Rose",
+     "q": 0,
+     "img": "img/nyx26/wonder/honey-orange-rose.jpg"
+    }
+   ]
+  },
+  {
+   "id": "nyx26-thick-it",
+   "brand": "NYX Professional Makeup",
+   "name": "Thick It. Stick It! Brow Gel",
+   "desc": "ماسكرا حواجب ملونة فيها ألياف نباتية بتخلّي الحواجب أتقل وأملى، ثابتة لحد 16 ساعة ومش بتتقشر ولا بتسيح. فيجان.\n\nالدرجات اللي متاحة دلوقتي ظاهرة في الاختيارات، والباقي مكتوب عليه نفدت.\n\n📦 أصلي 100% من موقع NYX أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "brows",
+   "price": 630,
+   "oldPrice": 1005,
+   "images": [
+    "img/nyx26/brow/espresso.jpg"
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-02T03:30:00+02:00",
+   "needsPrice": false,
+   "sizes": [
+    {
+     "s": "Espresso",
+     "q": 2,
+     "img": "img/nyx26/brow/espresso.jpg"
+    },
+    {
+     "s": "Taupe",
+     "q": 0,
+     "img": "img/nyx26/brow/taupe.jpg"
+    },
+    {
+     "s": "Cool Blonde",
+     "q": 0,
+     "img": "img/nyx26/brow/cool-blonde.jpg"
+    },
+    {
+     "s": "Auburn",
+     "q": 0,
+     "img": "img/nyx26/brow/auburn.jpg"
+    },
+    {
+     "s": "Rich Auburn",
+     "q": 0,
+     "img": "img/nyx26/brow/rich-auburn.jpg"
+    },
+    {
+     "s": "Cool Ash Brown",
+     "q": 0,
+     "img": "img/nyx26/brow/cool-ash-brown.jpg"
+    },
+    {
+     "s": "Brunette",
+     "q": 0,
+     "img": "img/nyx26/brow/brunette.jpg"
+    },
+    {
+     "s": "Black",
+     "q": 0,
+     "img": "img/nyx26/brow/black.jpg"
+    }
+   ]
   }
  ],
  "settingsPatch": {
@@ -25133,6 +25238,493 @@
     "oldPrice": null,
     "promo": false,
     "desc": "عطر رجالي أصلي من Rabanne – حجم 50ml.\n\nجاي من Superdrug إنجلترا 🇬🇧."
+   }
+  },
+  {
+   "key": "nyx26-more-2026-12-02:nyx26-fat-oil",
+   "id": "nyx26-fat-oil",
+   "set": {
+    "sizes": [
+     {
+      "s": "Caption This",
+      "q": 3,
+      "img": "img/nyx26/fat-oil/caption-this.jpg"
+     },
+     {
+      "s": "DM Me",
+      "q": 1,
+      "img": "img/nyx26/fat-oil/dm-me.jpg"
+     },
+     {
+      "s": "Double Tap",
+      "q": 1,
+      "img": "img/nyx26/fat-oil/double-tap.jpg"
+     },
+     {
+      "s": "Verified",
+      "q": 1,
+      "img": "img/nyx26/fat-oil/verified.jpg"
+     },
+     {
+      "s": "Link in Bio",
+      "q": 1,
+      "img": "img/nyx26/fat-oil/link-in-bio.jpg"
+     },
+     {
+      "s": "Clout",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/clout.jpg"
+     },
+     {
+      "s": "Feedworthy",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/feedworthy.jpg"
+     },
+     {
+      "s": "Going Live",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/going-live.jpg"
+     },
+     {
+      "s": "Going Viral",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/going-viral.jpg"
+     },
+     {
+      "s": "Group Chat",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/group-chat.jpg"
+     },
+     {
+      "s": "Hits Different",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/hits-different.jpg"
+     },
+     {
+      "s": "In a Mood",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/in-a-mood.jpg"
+     },
+     {
+      "s": "In The Drafts",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/in-the-drafts.jpg"
+     },
+     {
+      "s": "Main Character",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/main-character.jpg"
+     },
+     {
+      "s": "No Filter Needed",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/no-filter-needed.jpg"
+     },
+     {
+      "s": "Profile Pic",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/profile-pic.jpg"
+     },
+     {
+      "s": "Story Or Post",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/story-or-post.jpg"
+     },
+     {
+      "s": "That's Major",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/that-s-major.jpg"
+     },
+     {
+      "s": "Thriving",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/thriving.jpg"
+     },
+     {
+      "s": "Trending Topic",
+      "q": 0,
+      "img": "img/nyx26/fat-oil/trending-topic.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "key": "nyx26-more-2026-12-02:nyx26-lingerie",
+   "id": "nyx26-lingerie",
+   "set": {
+    "sizes": [
+     {
+      "s": "Push'd Up",
+      "q": 2,
+      "img": "img/nyx26/lingerie/push-d-up.jpg"
+     },
+     {
+      "s": "XXpose Me",
+      "q": 2,
+      "img": "img/nyx26/lingerie/xxpose-me.jpg"
+     },
+     {
+      "s": "Maxx Out",
+      "q": 2,
+      "img": "img/nyx26/lingerie/maxx-out.jpg"
+     },
+     {
+      "s": "Stamina",
+      "q": 2,
+      "img": "img/nyx26/lingerie/stamina.jpg"
+     },
+     {
+      "s": "Candela Babe",
+      "q": 0,
+      "img": "img/nyx26/lingerie/candela-babe.jpg"
+     },
+     {
+      "s": "Getting Caliente",
+      "q": 0,
+      "img": "img/nyx26/lingerie/getting-caliente.jpg"
+     },
+     {
+      "s": "On Fuego",
+      "q": 0,
+      "img": "img/nyx26/lingerie/on-fuego.jpg"
+     },
+     {
+      "s": "Hot Caramelo",
+      "q": 0,
+      "img": "img/nyx26/lingerie/hot-caramelo.jpg"
+     },
+     {
+      "s": "Goin Desnuda",
+      "q": 0,
+      "img": "img/nyx26/lingerie/goin-desnuda.jpg"
+     },
+     {
+      "s": "Warm Up",
+      "q": 0,
+      "img": "img/nyx26/lingerie/warm-up.jpg"
+     },
+     {
+      "s": "Strip & Tease",
+      "q": 0,
+      "img": "img/nyx26/lingerie/strip-tease.jpg"
+     },
+     {
+      "s": "Peek Show",
+      "q": 0,
+      "img": "img/nyx26/lingerie/peek-show.jpg"
+     },
+     {
+      "s": "Undress'D",
+      "q": 0,
+      "img": "img/nyx26/lingerie/undress-d.jpg"
+     },
+     {
+      "s": "Pink Hit",
+      "q": 0,
+      "img": "img/nyx26/lingerie/pink-hit.jpg"
+     },
+     {
+      "s": "Bust-Ed",
+      "q": 0,
+      "img": "img/nyx26/lingerie/bust-ed.jpg"
+     },
+     {
+      "s": "Turn On",
+      "q": 0,
+      "img": "img/nyx26/lingerie/turn-on.jpg"
+     },
+     {
+      "s": "It's Hotter",
+      "q": 0,
+      "img": "img/nyx26/lingerie/it-s-hotter.jpg"
+     },
+     {
+      "s": "Deep Mesh",
+      "q": 0,
+      "img": "img/nyx26/lingerie/deep-mesh.jpg"
+     },
+     {
+      "s": "Straps Off",
+      "q": 0,
+      "img": "img/nyx26/lingerie/straps-off.jpg"
+     },
+     {
+      "s": "Flaunt It",
+      "q": 0,
+      "img": "img/nyx26/lingerie/flaunt-it.jpg"
+     },
+     {
+      "s": "Xxtended",
+      "q": 0,
+      "img": "img/nyx26/lingerie/xxtended.jpg"
+     },
+     {
+      "s": "Sizzlin'",
+      "q": 0,
+      "img": "img/nyx26/lingerie/sizzlin.jpg"
+     },
+     {
+      "s": "Unlaced",
+      "q": 0,
+      "img": "img/nyx26/lingerie/unlaced.jpg"
+     },
+     {
+      "s": "Low Cut",
+      "q": 0,
+      "img": "img/nyx26/lingerie/low-cut.jpg"
+     },
+     {
+      "s": "Stayin' Juicy",
+      "q": 0,
+      "img": "img/nyx26/lingerie/stayin-juicy.jpg"
+     },
+     {
+      "s": "Peach Flirt",
+      "q": 0,
+      "img": "img/nyx26/lingerie/peach-flirt.jpg"
+     },
+     {
+      "s": "Unhooked",
+      "q": 0,
+      "img": "img/nyx26/lingerie/unhooked.jpg"
+     },
+     {
+      "s": "Strip'd Down",
+      "q": 0,
+      "img": "img/nyx26/lingerie/strip-d-down.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "key": "nyx26-more-2026-12-02:nyx26-jelly-job",
+   "id": "nyx26-jelly-job",
+   "set": {
+    "sizes": [
+     {
+      "s": "05 Honey It's Jelly",
+      "q": 2,
+      "img": "img/nyx26/jelly-job/05-honey-it-s-jelly.jpg"
+     },
+     {
+      "s": "06 Jelly Filled",
+      "q": 2,
+      "img": "img/nyx26/jelly-job/06-jelly-filled.jpg"
+     },
+     {
+      "s": "08 Jelly Kiss'd",
+      "q": 2,
+      "img": "img/nyx26/jelly-job/08-jelly-kiss-d.jpg"
+     },
+     {
+      "s": "12 Jelly Squeeze",
+      "q": 1,
+      "img": "img/nyx26/jelly-job/12-jelly-squeeze.jpg"
+     },
+     {
+      "s": "04 Toast N' Jelly",
+      "q": 1,
+      "img": "img/nyx26/jelly-job/04-toast-n-jelly.jpg"
+     },
+     {
+      "s": "07 Jelly Blushin'",
+      "q": 2,
+      "img": "img/nyx26/jelly-job/07-jelly-blushin.jpg"
+     },
+     {
+      "s": "01 Just Jelly",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/01-just-jelly.jpg"
+     },
+     {
+      "s": "02 Jelly Frost",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/02-jelly-frost.jpg"
+     },
+     {
+      "s": "03 Glow Job",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/03-glow-job.jpg"
+     },
+     {
+      "s": "09 Jelly Jammin'",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/09-jelly-jammin.jpg"
+     },
+     {
+      "s": "10 Juicy Jelly",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/10-juicy-jelly.jpg"
+     },
+     {
+      "s": "11 Jelly Icing",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/11-jelly-icing.jpg"
+     },
+     {
+      "s": "13 Orange Ya Jelly?",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/13-orange-ya-jelly.jpg"
+     },
+     {
+      "s": "14 Cherry Jelly",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/14-cherry-jelly.jpg"
+     },
+     {
+      "s": "15 Bling Me Jelly",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/15-bling-me-jelly.jpg"
+     },
+     {
+      "s": "16 Jellybean",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/16-jellybean.jpg"
+     },
+     {
+      "s": "17 Cuffed in Cream",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/17-cuffed-in-cream.jpg"
+     },
+     {
+      "s": "18 Rebound Rose",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/18-rebound-rose.jpg"
+     },
+     {
+      "s": "19 Sugar Trap",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/19-sugar-trap.jpg"
+     },
+     {
+      "s": "20 Spicy Girl",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/20-spicy-girl.jpg"
+     },
+     {
+      "s": "21 Red'y or Not",
+      "q": 0,
+      "img": "img/nyx26/jelly-job/21-red-y-or-not.jpg"
+     }
+    ]
+   }
+  },
+  {
+   "key": "nyx26-more-2026-12-02:nyx26-shine-loud",
+   "id": "nyx26-shine-loud",
+   "set": {
+    "sizes": [
+     {
+      "s": "Born To Hustle",
+      "q": 1,
+      "img": "img/nyx26/shine-loud/born-to-hustle.jpg"
+     },
+     {
+      "s": "Global Citizen",
+      "q": 1,
+      "img": "img/nyx26/shine-loud/global-citizen.jpg"
+     },
+     {
+      "s": "On A Mission",
+      "q": 1,
+      "img": "img/nyx26/shine-loud/on-a-mission.jpg"
+     },
+     {
+      "s": "Rebel In Red",
+      "q": 2,
+      "img": "img/nyx26/shine-loud/rebel-in-red.jpg"
+     },
+     {
+      "s": "Goal Crusher",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/goal-crusher.jpg"
+     },
+     {
+      "s": "Ambition Statement",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/ambition-statement.jpg"
+     },
+     {
+      "s": "Life Goals",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/life-goals.jpg"
+     },
+     {
+      "s": "Magic Maker",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/magic-maker.jpg"
+     },
+     {
+      "s": "Boundary Pusher",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/boundary-pusher.jpg"
+     },
+     {
+      "s": "Overnight Hero",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/overnight-hero.jpg"
+     },
+     {
+      "s": "Make It Work",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/make-it-work.jpg"
+     },
+     {
+      "s": "Trophy Life",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/trophy-life.jpg"
+     },
+     {
+      "s": "Cash Flow",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/cash-flow.jpg"
+     },
+     {
+      "s": "Lead Everything",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/lead-everything.jpg"
+     },
+     {
+      "s": "Goal Getter",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/goal-getter.jpg"
+     },
+     {
+      "s": "Never Basic",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/never-basic.jpg"
+     },
+     {
+      "s": "In Charge",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/in-charge.jpg"
+     },
+     {
+      "s": "Self-Taught Millionaire",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/self-taught-millionaire.jpg"
+     },
+     {
+      "s": "Fierce-Flirt",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/fierce-flirt.jpg"
+     },
+     {
+      "s": "Stay Stuntin",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/stay-stuntin.jpg"
+     },
+     {
+      "s": "Movie Maker",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/movie-maker.jpg"
+     },
+     {
+      "s": "Total Baller",
+      "q": 0,
+      "img": "img/nyx26/shine-loud/total-baller.jpg"
+     }
+    ]
    }
   }
  ],
