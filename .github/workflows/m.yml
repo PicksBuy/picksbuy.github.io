@@ -1,0 +1,15 @@
+name: Fetch model
+on: { push: { branches: [models] } }
+permissions: { contents: write }
+jobs:
+  m:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: models }
+      - run: |
+          pip install -q huggingface_hub
+          python -c "from huggingface_hub import snapshot_download as s; s('Systran/faster-whisper-small', local_dir='m')"
+          ls -la m; cd m && split -b 90m model.bin model.bin.part- && rm model.bin && rm -rf .cache && cd ..
+          git config user.name picksbuy-bot; git config user.email picksbuy-bot@users.noreply.github.com
+          git add m && git commit -m model && git push origin models
