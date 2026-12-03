@@ -594,7 +594,20 @@ footer.wrap{padding-bottom:130px!important}
 .fchips button{border-width:1px;padding:7px 14px;transition:transform .25s var(--spring),background .2s}
 .fchips button:active{transform:scale(.94)}
 .fchips button.on{background:var(--rg2);border-color:transparent;box-shadow:0 6px 14px rgba(90,42,51,.22)}
-.rail.brail{gap:8px;padding:10px 2px 4px}
+.rail.brail{gap:14px;padding:12px 2px 4px}
+.btile .ti{position:relative;background:#fff}
+.btile .ti i{font-style:italic;font-family:"Playfair Display",serif;font-size:24px;color:#B76E79;text-transform:uppercase}
+.btile .bn{position:absolute;bottom:4px;left:4px;background:rgba(28,20,23,.78);color:#fff;font-size:10px;font-weight:800;border-radius:9px;padding:1px 6px;line-height:16px}
+.btile .tn{direction:ltr;font-family:"Playfair Display",serif;font-style:italic;font-weight:600;color:var(--ink)}
+.lbl:has(.lmore){display:flex;align-items:center;gap:8px}
+.lbl .lmore{margin-inline-start:auto;font-size:12.5px;font-weight:800;color:#B76E79;background:none;border:0;padding:6px 2px}
+.bsearch{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;font-size:15px;margin-bottom:12px;background:#fff}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:14px 8px;justify-items:center}
+.instbar{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;padding:12px 14px;border-radius:18px;border:0;background:linear-gradient(120deg,#1F7A4D,#2FA36B);color:#fff;text-align:start;box-shadow:0 10px 24px rgba(31,122,77,.25);font:inherit;transition:transform .25s var(--spring)}
+.instbar:active{transform:scale(.97)}
+.instbar .ib1{font-size:24px;width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.18);display:grid;place-items:center;flex:none}
+.instbar .ib2{display:flex;flex-direction:column;gap:2px;flex:1}.instbar b{font-size:15.5px}.instbar small{font-size:12px;opacity:.85}
+.instbar .ib3{font-weight:800;font-size:13px;background:#fff;color:#1F7A4D;border-radius:999px;padding:7px 12px;flex:none}
 .bchip{flex:none;display:flex;align-items:baseline;gap:7px;padding:9px 16px;border-radius:16px;background:#fff;border:1px solid var(--line);direction:ltr;transition:transform .25s var(--spring),background .2s,color .2s}
 .bchip:active{transform:scale(.94)}
 .bchip b{font-family:"Playfair Display",serif;font-style:italic;font-weight:600;font-size:15.5px;white-space:nowrap}
@@ -643,12 +656,13 @@ window.__splashOff=function(){var w=Math.max(0,1300-(Date.now()-t0));setTimeout(
   <div id="imp"></div>
   <div id="pushbar"></div>
   <div id="promo"></div>
+  <div id="instbar"></div>
   <div class="lbl fly"><span>اتسوّقي من أنهي بلد؟</span><span class="trail"><i><b>✈</b></i></span></div>
   <div class="rail world" id="countries"></div>
+  <div id="brands"></div>
   <div class="lbl">بتدوّري على إيه؟</div>
   <div class="rail shelf" id="cats"></div>
   <div class="rail sub" id="subs" style="display:none"></div>
-  <div id="brands"></div>
   <div id="cinfo"></div>
   <div class="rail act" id="active"></div>
   <div id="note"></div>
@@ -721,6 +735,16 @@ const cat = id => S.cats.find(c=>c.id===id);
 function mainCatOf(p){ const c = cat(p.categoryId); if(!c) return null; return c.parentId ? c.parentId : c.id; }
 /* Immediate Purchase: a product stays in its own section and is also listed under ⚡ when ticked */
 const INST='instant';
+/* brands: one entry per brand (case-insensitive), with a count and a photo from its newest product */
+function brandMap(list){ const m=new Map(); for(const p of list){ const b=(p.brand||'').trim(); if(!b) continue; const k=b.toLowerCase(); const e=m.get(k)||{b,n:0,img:null,t:0}; e.n++; const t=+new Date(p.createdAt||0); if(p.images?.length&&(!e.img||t>e.t)){ e.img=p.images[0]; e.t=t; } m.set(k,e); } return m; }
+const btile=(x,on)=>`<button class="ctile btile ${on?'on':''}" data-br="${esc(x.b)}"><div class="ti">${x.img?timg(x.img,'loading="lazy" decoding="async"',x.b):`<i>${esc(x.b.slice(0,2))}</i>`}<span class="bn">${x.n}</span></div><div class="tn">${esc(x.b)}</div></button>`;
+function openBrands(){
+  const all=[...brandMap(visible()).values()].sort((a,b)=>a.b.localeCompare(b.b,'en',{sensitivity:'base'}));
+  const ov=sheet('🏷️ كل البراندات',`<input class="bsearch" placeholder="دوري على براند… (NYX، Boots، نيكس)" inputmode="search"><div class="bgrid">${all.map(x=>btile(x,S.brands.includes(x.b))).join('')}</div>`);
+  const inp=ov.querySelector('.bsearch');
+  inp.oninput=()=>{ const w=nrm(inp.value).trim(), alts=w?synOf(w):[]; ov.querySelectorAll('.bgrid .btile').forEach(t=>{ const b=nrm(t.dataset.br); t.style.display=!w||alts.some(a=>b.includes(a))?'':'none'; }); };
+  ov.querySelector('.bgrid').onclick=e=>{ const t=e.target.closest('[data-br]'); if(!t) return; S.brands=[t.dataset.br]; S.cat='all'; S.sub='all'; ov.close(); render(); setTimeout(()=>$('#title').scrollIntoView({behavior:'smooth',block:'start'}),350); };
+}
 function isInst(p){ return p.categoryId===INST || (S.settings.instant||[]).includes(p.id); }
 function inMain(p,id){ return mainCatOf(p)===id || (id===INST && isInst(p)); }
 function visible(){ return S.products.filter(p => S.admin || !p.hidden); }
@@ -870,9 +894,13 @@ function render(){
     const top=plain?(S.settings.best||[]).map(id=>all.find(p=>p.id===id)).filter(p=>p&&stock(p)>0).slice(0,10):[];
     if(bx) bx.innerHTML = top.length>=4 ? `<div class="lbl">🔥 الأكتر طلباً دلوقتي</div><div class="mrail">${top.map(miniCard).join('')}</div>` : ''; }
 
-  { const bc={}; inCountry.filter(p=>(S.cat==='all'||inMain(p,S.cat))&&stock(p)>0).forEach(p=>{ const b=(p.brand||'').trim(); if(b) bc[b]=(bc[b]||0)+1; });
-    const top=Object.entries(bc).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,14);
-    $('#brands').innerHTML = top.length>=4 ? `<div class="lbl">براندات بتحبيها</div><div class="rail brail">${top.map(([b,n])=>`<button class="bchip ${S.brands.includes(b)?'on':''}" data-br="${esc(b)}"><b>${esc(b)}</b><span>${n}</span></button>`).join('')}</div>` : ''; }
+  { const bm=brandMap(inCountry.filter(p=>S.cat==='all'||inMain(p,S.cat))), top=[...bm.values()].sort((a,b)=>b.n-a.n||a.b.localeCompare(b.b)), sel=new Set(S.brands);
+    const tiles=[...top.filter(x=>sel.has(x.b)),...top.filter(x=>!sel.has(x.b))].slice(0,12);
+    $('#brands').innerHTML = top.length>=3 ? `<div class="lbl"><span>🏷️ تسوّقي بالبراند</span>${top.length>tiles.length?`<button class="lmore" data-allbr="1">كل البراندات (${top.length}) ←</button>`:''}</div>
+      <div class="rail world brail">${tiles.map(x=>btile(x,sel.has(x.b))).join('')}${top.length>tiles.length?`<button class="ctile all" data-allbr="1"><div class="ti">🏷️</div><div class="tn">كل البراندات</div></button>`:''}</div>` : ''; }
+  { /* ⚡ items already here in Egypt: a clear door for customers */
+    const bx=$('#instbar'), n=S.admin?0:all.filter(p=>isInst(p)&&stock(p)>0).length;
+    if(bx) bx.innerHTML = n && S.cat!==INST ? `<button class="instbar" data-inst="1"><span class="ib1">⚡</span><span class="ib2"><b>متاح فوراً عندنا في مصر</b><small>من غير ما يتطلب من بره · ${n} منتج</small></span><span class="ib3">شوفيهم ←</span></button>` : ''; }
   const ci=S.country!=='all'?country(S.country):null;
   $('#cinfo').innerHTML = ci&&ci.info ? `<div class="shipnote">🚚 ${esc(ci.flag||'')} ${esc(ci.info)}</div>` : '';
   drawCartBtn(); drawActive();
@@ -1100,7 +1128,7 @@ function applyExtra(list){
   if(S.inStock) list=list.filter(p=>stock(p)>0);
   if(S.minP!=null) list=list.filter(p=>(lowP(p)||0)>=S.minP);
   if(S.maxP!=null) list=list.filter(p=>(lowP(p)||0)<=S.maxP);
-  if(S.brands.length) list=list.filter(p=>S.brands.includes((p.brand||'').trim()));
+  if(S.brands.length){ const bs=S.brands.map(b=>b.toLowerCase()); list=list.filter(p=>bs.includes((p.brand||'').trim().toLowerCase())); }
   return list;
 }
 function activeFilters(){
@@ -1161,7 +1189,8 @@ function openFilters(){
 }
 
 /* ---------- events ---------- */
-$('#brands').onclick = e => { const b=e.target.closest('[data-br]'); if(!b) return; const x=b.dataset.br; S.brands=S.brands.includes(x)?S.brands.filter(y=>y!==x):[x]; render(); $('#title').scrollIntoView({behavior:'smooth',block:'center'}); };
+$('#instbar').onclick = e => { if(!e.target.closest('[data-inst]')) return; S.cat=INST; S.sub='all'; render(); $('#title').scrollIntoView({behavior:'smooth',block:'start'}); };
+$('#brands').onclick = e => { if(e.target.closest('[data-allbr]')) return openBrands(); const b=e.target.closest('[data-br]'); if(!b) return; const x=b.dataset.br; S.brands=S.brands.includes(x)?S.brands.filter(y=>y!==x):[x]; render(); $('#title').scrollIntoView({behavior:'smooth',block:'center'}); };
 $('#countries').onclick = e => { const b=e.target.closest('[data-c]'); if(!b) return; S.country=b.dataset.c; render(); };
 $('#cats').onclick = e => {
   if(e.target.closest('[data-bf]')){ S.promoOnly=!S.promoOnly; if(S.promoOnly){S.cat='all';S.sub='all';} render(); return; }
