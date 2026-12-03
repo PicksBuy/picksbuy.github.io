@@ -410,18 +410,18 @@ skip img/nyx26/brow/cool-ash-brown.jpg
 skip img/nyx26/brow/brunette.jpg
 skip img/nyx26/brow/espresso.jpg
 skip img/nyx26/brow/black.jpg
-ok   img/nyx26/buttermelt/01-my-butta-half.jpg 115263B
-ok   img/nyx26/buttermelt/02-butta-together.jpg 107930B
-ok   img/nyx26/buttermelt/03-sooner-the-butta.jpg 135403B
-ok   img/nyx26/buttermelt/04-u-know-butta.jpg 127561B
-ok   img/nyx26/buttermelt/05-had-butta.jpg 130896B
-ok   img/nyx26/buttermelt/06-for-the-butta.jpg 103810B
-ok   img/nyx26/buttermelt/07-butta-with-time.jpg 109381B
-ok   img/nyx26/buttermelt/08-getting-butta.jpg 131136B
-ok   img/nyx26/buttermelt/09-feeling-butta.jpg 132839B
-ok   img/nyx26/buttermelt/10-back-and-butta.jpg 112054B
-ok   img/nyx26/buttermelt/11-butta-than-before.jpg 114314B
-ok   img/nyx26/buttermelt/12-all-the-butta.jpg 127223B
-ok   img/nyx26/buttermelt/04-25-butta-sunset-sorbet.jpg 134369B
-ok   img/nyx26/buttermelt/05-25-butta-than-coral.jpg 120919B
-ok   img/nyx26/buttermelt/05-5-butta-cherry-pop.jpg 130287B
+skip img/nyx26/buttermelt/01-my-butta-half.jpg
+skip img/nyx26/buttermelt/02-butta-together.jpg
+skip img/nyx26/buttermelt/03-sooner-the-butta.jpg
+skip img/nyx26/buttermelt/04-u-know-butta.jpg
+skip img/nyx26/buttermelt/05-had-butta.jpg
+skip img/nyx26/buttermelt/06-for-the-butta.jpg
+skip img/nyx26/buttermelt/07-butta-with-time.jpg
+skip img/nyx26/buttermelt/08-getting-butta.jpg
+skip img/nyx26/buttermelt/09-feeling-butta.jpg
+skip img/nyx26/buttermelt/10-back-and-butta.jpg
+skip img/nyx26/buttermelt/11-butta-than-before.jpg
+skip img/nyx26/buttermelt/12-all-the-butta.jpg
+skip img/nyx26/buttermelt/04-25-butta-sunset-sorbet.jpg
+skip img/nyx26/buttermelt/05-25-butta-than-coral.jpg
+skip img/nyx26/buttermelt/05-5-butta-cherry-pop.jpg
