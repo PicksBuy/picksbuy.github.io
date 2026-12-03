@@ -737,7 +737,8 @@ function mainCatOf(p){ const c = cat(p.categoryId); if(!c) return null; return c
 const INST='instant';
 /* brands: one entry per brand (case-insensitive), with a count and a photo from its newest product */
 function brandMap(list){ const m=new Map(); for(const p of list){ const b=(p.brand||'').trim(); if(!b) continue; const k=b.toLowerCase(); const e=m.get(k)||{b,n:0,img:null,t:0}; e.n++; const t=+new Date(p.createdAt||0); if(p.images?.length&&(!e.img||t>e.t)){ e.img=p.images[0]; e.t=t; } m.set(k,e); } return m; }
-const btile=(x,on)=>`<button class="ctile btile ${on?'on':''}" data-br="${esc(x.b)}"><div class="ti">${x.img?timg(x.img,'loading="lazy" decoding="async"',x.b):`<i>${esc(x.b.slice(0,2))}</i>`}<span class="bn">${x.n}</span></div><div class="tn">${esc(x.b)}</div></button>`;
+const bshort=b=>b.replace(/\s+(Professional Makeup|Cosmetics|Beauty|Paris|London|Skincare|Fragrances?)$/i,'').trim()||b;
+const btile=(x,on)=>`<button class="ctile btile ${on?'on':''}" data-br="${esc(x.b)}" title="${esc(x.b)}"><div class="ti">${x.img?timg(x.img,'loading="lazy" decoding="async"',x.b):`<i>${esc(bshort(x.b).slice(0,2))}</i>`}<span class="bn">${x.n}</span></div><div class="tn">${esc(bshort(x.b))}</div></button>`;
 function openBrands(){
   const all=[...brandMap(visible()).values()].sort((a,b)=>a.b.localeCompare(b.b,'en',{sensitivity:'base'}));
   const ov=sheet('🏷️ كل البراندات',`<input class="bsearch" placeholder="دوري على براند… (NYX، Boots، نيكس)" inputmode="search"><div class="bgrid">${all.map(x=>btile(x,S.brands.includes(x.b))).join('')}</div>`);
