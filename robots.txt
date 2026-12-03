@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /import/
+Disallow: /tools/
+Sitemap: https://picksbuy.github.io/sitemap.xml

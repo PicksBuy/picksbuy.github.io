@@ -27,6 +27,8 @@ for(var k in E)E[k].catch(function(){});window.__early=E;}catch(e){}})();</scrip
 <link rel="preconnect" href="https://iozwfbafomkwlhlbkcuq.supabase.co" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://m.media-amazon.com">
+<link rel="preconnect" href="https://boots.scene7.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"OnlineStore","@id":"https://picksbuy.github.io/#store","name":"PicksBuy","url":"https://picksbuy.github.io/","logo":"https://picksbuy.github.io/img/icon-512.png","image":"https://picksbuy.github.io/img/og.jpg","description":"ميكب وعناية بالبشرة والشعر وعطور وملابس أصلية من بره مصر، والطلب على واتساب.","areaServed":{"@type":"Country","name":"Egypt"},"currenciesAccepted":"EGP"},{"@type":"WebSite","name":"PicksBuy","url":"https://picksbuy.github.io/","inLanguage":"ar","publisher":{"@id":"https://picksbuy.github.io/#store"}}]}</script>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@400;600;700;800&family=El+Messiri:wght@500;600;700&family=Pacifico&family=Playfair+Display:ital,wght@1,600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@400;600;700;800&family=El+Messiri:wght@500;600;700&family=Pacifico&family=Playfair+Display:ital,wght@1,600&display=swap"></noscript>
 <style>
@@ -409,7 +411,7 @@ html.rv .card.in{opacity:1;transform:none}
 .bfc{color:#fff;min-width:0;opacity:0;transform:translateX(-18px);transition:opacity .6s .15s var(--ease),transform .6s .15s var(--ease)}
 .bfs.on .bfc{opacity:1;transform:none}
 .bfc .br{font-size:10.5px;letter-spacing:1.6px;color:#E8B4A6;font-weight:700;text-transform:uppercase;direction:ltr;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bfc .nm{font-family:"Playfair Display","El Messiri",serif;font-style:italic;font-size:19px;line-height:1.3;margin:4px 0 8px;unicode-bidi:plaintext;text-align:right;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.bfc .nm{font-family:"Playfair Display","El Messiri",serif;font-style:italic;font-size:19px;line-height:1.3;margin:4px 0 8px;unicode-bidi:plaintext;text-align:right;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;padding-left:4px}
 .bfc .pr{display:flex;gap:8px;align-items:baseline;justify-content:flex-start;direction:ltr;flex-direction:row-reverse}
 .bfc .pr b{font-size:21px;font-weight:800;color:#fff}
 .bfc .pr s{color:#c9a9a3;font-size:13px}
@@ -700,7 +702,10 @@ function thumb(u){ if(!u) return u;
   if(/scene7\.com\/is\/image\//.test(u)) return u.replace(/([?&])wid=\d+/,'$1wid=480');
   return u; }
 /* <img> for cards and rails: small copy first, the full photo if the small one is missing */
-function timg(id,attrs='loading="lazy"'){ const u=img(id), t=thumb(u); return `<img src="${esc(t)}"${t!==u?` data-full="${esc(u)}"`:''} ${attrs} alt="">`; }
+function timg(id,attrs='loading="lazy"',alt=''){ const u=img(id), t=thumb(u); return `<img src="${esc(t)}"${t!==u?` data-full="${esc(u)}"`:''} ${attrs} alt="${esc(alt)}">`; }
+const altOf=p=>[p.brand,p.name].filter(Boolean).join(' ');
+/* share link: on the live shop each product has its own page (p/<id>/) so WhatsApp shows its photo, name and price */
+const plink=p=>/github\.io$/.test(location.hostname)&&/^[A-Za-z0-9._-]{1,120}$/.test(p.id)?`${location.origin}/p/${p.id}/`:`${location.origin+location.pathname}#p-${p.id}`;
 const byOrder = (a,b) => (a.order ?? 0) - (b.order ?? 0) || String(a.name).localeCompare(String(b.name));
 
 function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('on'); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove('on'),2200); }
@@ -773,10 +778,26 @@ function discount(p){ const o=num(p.oldPrice), n=num(p.price); return (o && n &&
 function tileImg(list,catId){ const ps=list.filter(p=>inMain(p,catId)&&p.images&&p.images.length); const p=ps.find(x=>stock(x)>0&&!x.hidden)||ps[0]; return p?p.images[0]:''; }
 let SEEN=[]; try{ SEEN=JSON.parse(localStorage.getItem('pb_seen')||'[]')||[]; }catch(e){ SEEN=[]; }
 function markSeen(id){ SEEN=[id,...SEEN.filter(x=>x!==id)].slice(0,12); try{ localStorage.setItem('pb_seen',JSON.stringify(SEEN)); }catch(e){} }
-function miniCard(p){ const d=discount(p); return `<div class="mini ${stock(p)>0?'':'sold'}" data-mid="${esc(p.id)}"><div class="im">${p.images?.length?timg(p.images[0]):''}${d&&stock(p)>0?`<span>-${d}%</span>`:''}</div><div class="t">${p.brand?`<div class="br">${esc(p.brand)}</div>`:''}<div class="nm">${esc(p.name)}</div>${num(p.price)!=null?`<div class="pr">${fmt(lowP(p))} ${esc(cur())}${frm(p)}</div>`:''}</div></div>`; }
+function miniCard(p){ const d=discount(p); return `<div class="mini ${stock(p)>0?'':'sold'}" data-mid="${esc(p.id)}"><div class="im">${p.images?.length?timg(p.images[0],'loading="lazy"',altOf(p)):''}${d&&stock(p)>0?`<span>-${d}%</span>`:''}</div><div class="t">${p.brand?`<div class="br">${esc(p.brand)}</div>`:''}<div class="nm">${esc(p.name)}</div>${num(p.price)!=null?`<div class="pr">${fmt(lowP(p))} ${esc(cur())}${frm(p)}</div>`:''}</div></div>`; }
 function seenRail(){ if(S.admin) return ''; const ps=SEEN.map(id=>S.products.find(p=>p.id===id)).filter(p=>p&&!p.hidden&&stock(p)>0); return ps.length>=2?`<div class="xsec"><h2>كمّلي من مكان ما وقفتي</h2><div class="mrail">${ps.map(miniCard).join('')}</div></div>`:''; }
 document.addEventListener('click',e=>{ const m=e.target.closest('[data-mid]'); if(!m) return; const o=m.closest('.ov'); if(o&&o.close) o.close(); setTimeout(()=>openDetail(m.dataset.mid),o?240:0); });
 const nrm=s=>String(s||'').toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
+/* Arabic spellings people type for brands and product words -> what the product names say */
+const SYN=(()=>{ const m={}, add=(ar,en)=>ar.split('|').forEach(a=>{ a=nrm(a); (m[a]=m[a]||[]).push(...en.split('|')); });
+  [['نيكس|نكس|نيكسي','nyx'],['بريمارك|بريمرك|برايمارك','primark'],['بوتس|بووتس','boots'],['باليا|باليه|باليا','balea'],['اديداس|أديداس','adidas'],['فيتابيوتكس|فيتابيوتيكس','vitabiotics'],
+   ['ارابيان عود|عربيان عود','arabian oud'],['عود','oud'],['رابان|باكو رابان|رابانا','rabanne'],['ميديكيوب|مديكيوب','medicube'],['فرزاتشي|فيرساتشي|فرساتشي','versace'],['نوكس','nuxe'],
+   ['سول دي جانيرو|سول دو جانيرو','sol de janeiro'],['لانكوم','lancome|lancôme'],['شي','chi'],['مارك جيكوبس|مارك جاكوبس','marc jacobs'],['ذا اورديناري|اورديناري|الاورديناري','ordinary'],
+   ['سكين1004|سكين 1004','skin1004'],['شيا مويستشر|شيا','shea'],['ريتشوالز|ريتوالز','rituals'],['اريانا|أريانا جراندي|اريانا جراندي','ariana'],['جيمي شو','jimmy choo'],['بيلي ايليش','billie eilish'],
+   ['موسكينو','moschino'],['ايف سان لوران|ايف سان','ysl|saint laurent'],['سوب اند جلوري','soap & glory|soap and glory'],['كيكو','kiko'],['جارنيه|غارنييه','garnier'],['كلينيك','clinique'],['جيس','guess'],
+   ['ريفولوشن','revolution'],['ايسنس','essence'],['كالفن كلاين','calvin klein'],['ميكل كورس|مايكل كورس','michael kors'],['ديزل','diesel'],['ارماني','armani'],['دولتشي|دولتشي اند جابانا','dolce'],
+   ['باث اند بادي|باث اند بادي ووركس','bath & body|bbw'],['ميبلين|ميبيلين','maybelline'],['لوريال','oreal'],['سيرافي|سيرافيه','cerave'],['لاروش|لاروش بوزيه','roche-posay|roche posay'],['فازلين','vaseline'],['نيفيا','nivea'],['دوف','dove'],
+   ['سيروم','serum'],['كريم','cream|creme|crème'],['لوشن','lotion'],['غسول','wash|cleanser'],['تونر','toner'],['صن بلوك|واقي شمس|واقي','spf|sun'],['ماسكرا|مسكره|ماسكارا','mascara'],['روج','lip'],['جلوس|قلوس','gloss'],
+   ['بلاشر|بلشر','blush'],['برونزر','bronzer'],['هايلايتر','highlight'],['كونسيلر','concealer'],['فاونديشن|كريم اساس','foundation'],['برايمر','primer'],['ايلاينر|آيلاينر','liner'],['قلم','pencil|liner'],
+   ['برفان|بيرفيوم|برفيوم|عطر','parfum|perfume|eau de|edp|edt'],['بادي ميست|ميست','mist'],['بادي سبلاش','splash'],['شامبو','shampoo'],['بلسم','conditioner'],['زيت','oil'],['فيتامين','vitamin'],
+   ['كولاجين','collagen'],['بيوتين','biotin'],['كوتشي|سنيكرز|سنيكر','sneaker|trainer|shoe'],['شنطه','bag'],['بيجامه','pyjama|pajama|pj'],['هودي','hoodie'],['جاكيت','jacket'],['فستان','dress'],
+   ['شمعه|شموع','candle'],['طقم|سيت|جيفت','set|gift'],['ستيك','stick'],['باليت|باليته','palette']].forEach(([a,e])=>add(a,e));
+  return m; })();
+const synOf=w=>[w,...(SYN[w]||[])];
 /* ---------- rendering ---------- */
 /* the product grid is drawn in steps of 24 as the shopper scrolls: a few hundred cards at once made phones slow */
 const GRID={key:'',n:0,list:[],tail:'',eager:0}, CHUNK=24;
@@ -826,9 +847,9 @@ function render(){
     (S.cat==='all' || inMain(p,S.cat)) &&
     (S.sub==='all' || p.categoryId===S.sub));
   const q = S.q.trim().toLowerCase();
-  if (q){ const ws=nrm(q).split(/\s+/).filter(Boolean);
+  if (q){ let qq=nrm(q); for(const k in SYN) if(k.includes(' ')&&qq.includes(k)) qq=qq.replace(k,SYN[k][0]); const ws=qq.split(/\s+/).filter(Boolean);
     list = list.filter(p => { const k=cat(p.categoryId), par=k&&k.parentId?cat(k.parentId):null, c=country(p.countryId);
-      const hay=nrm([p.name,p.brand,p.desc,k&&k.name,par&&par.name,c&&c.name,(p.sizes||[]).map(x=>x.s).join(' ')].filter(Boolean).join(' ')); return ws.every(w=>hay.includes(w)); }); }
+      const hay=nrm([p.name,p.brand,p.desc,k&&k.name,par&&par.name,c&&c.name,(p.sizes||[]).map(x=>x.s).join(' ')].filter(Boolean).join(' ')); return ws.every(w=>synOf(w).some(a=>hay.includes(a))); }); }
   list = applyExtra(list);
   const t = p => p.createdAt || '';
   const _cmp=({
@@ -885,7 +906,7 @@ function renderPromo(all){
     <button class="pall" id="pall">شوف الكل (${allP.length})</button></div>
     ${pr.ends?`<div class="cd" id="cd"></div>`:''}
     <div class="bfx" id="bfx"><div class="bft">${items.map((p,i)=>{ const d=discount(p), so=stock(p)<=0; return `<div class="bfs ${so?'sold':''}" data-pid="${esc(p.id)}">
-      <div class="bfi">${p.images?.length?timg(p.images[0],i?'loading="lazy" decoding="async"':'fetchpriority="high"'):''}${d&&!so?`<span class="bfoff">-${d}%</span>`:''}</div>
+      <div class="bfi">${p.images?.length?timg(p.images[0],i?'loading="lazy" decoding="async"':'fetchpriority="high"',altOf(p)):''}${d&&!so?`<span class="bfoff">-${d}%</span>`:''}</div>
       <div class="bfc">${p.brand?`<div class="br">${esc(p.brand)}</div>`:''}<div class="nm">${esc(p.name)}</div>
         <div class="pr">${so?'<span class="so">نفدت</span>':`${frm(p)}<b>${fmt(lowP(p))} ${esc(cur())}</b>${num(p.oldPrice)>num(p.price)?`<s>${fmt(num(p.oldPrice))}</s>`:''}`}</div>
         ${so?'':`<span class="bfgo">${variants(p)?`اختاري ${vkind(p)} ←`:'أضيفي للسلة ＋'}</span>`}</div></div>`; }).join('')}</div>
@@ -986,7 +1007,7 @@ function card(p){
   const sizes = (p.sizes||[]).filter(s=>num(s.q)>0).map(s=>s.s).join(' · ');
   return `<article class="card" data-id="${esc(p.id)}">
     <div class="ph">
-      ${p.images?.length ? timg(p.images[0], GRID.eager>0&&GRID.eager--?'fetchpriority="high"':'loading="lazy" decoding="async"') : `<div class="noimg">🛍️</div>`}
+      ${p.images?.length ? timg(p.images[0], GRID.eager>0&&GRID.eager--?'fetchpriority="high"':'loading="lazy" decoding="async"',altOf(p)) : `<div class="noimg">🛍️</div>`}
       ${c ? `<span class="flag">${esc(c.flag||'')} ${esc(c.name)}</span>` : ''}
       ${isPromo(p) && st>0 ? `<span class="tg-bf">${esc(S.settings.promo.title||'عرض')}</span>` : ''}<div class="tags">${d && st>0 ? `<span class="tg-off">-${d}%</span>` : ''}${st>0 && isInst(p) ? '<span class="tg-inst">⚡ متاح فوراً</span>' : ''}${st>0 && isNewP(p) ? '<span class="tg-new">✨ جديد</span>' : ''}${(e=>st>0&&e&&e-Date.now()<3*864e5?`<span class="tg-last">⏰ ${dealLeft(e)}</span>`:'')(dealEnds(p))}</div>
       ${st<=0 ? `<div class="sold"><b>نفدت الكمية</b></div>` : ''}
@@ -1218,7 +1239,7 @@ function waText(p){
   else if (o && n && o>n){ lines.push(`${fmt(o)} ${cur()}❌`,'',isPromo(p)?`💥${String(S.settings.promo.title).toUpperCase()} OFFER💥`:'💥OFFER PRICE💥','',`${fmt(n)} ${cur()} ✅`); }
   else if (n!=null) lines.push(`${ranged(p)?'من ':''}${fmt(n)} ${cur()} ✅`);
   if (stock(p)<=0) lines.push('','Sold out');
-  lines.push('',`🛒 اطلبي من هنا: ${location.origin+location.pathname}#p-${p.id}`);
+  lines.push('',`🛒 اطلبي من هنا: ${plink(p)}`);
   return lines.join('\n');
 }
 function openDetail(id){
@@ -1250,6 +1271,7 @@ function openDetail(id){
     ${p.desc?`<div class="desc">${esc(p.desc)}</div>`:''}
     ${sim.length>=2?`<div class="simh">ممكن يعجبك كمان</div><div class="mrail">${sim.map(miniCard).join('')}</div>`:''}
   `, foot);
+  { const prev=ov.onclosed; ov.onclosed=()=>{ prev&&prev(); window.__joinGo&&window.__joinGo(); }; }
   const g=ov.querySelector('#gal'), dots=ov.querySelector('#dots');
   if(g&&dots) g.addEventListener('scroll',()=>{ const i=Math.round(Math.abs(g.scrollLeft)/g.clientWidth); [...dots.children].forEach((d,j)=>d.classList.toggle('on',i===j)); },{passive:true});
   const cp=ov.querySelector('#cpy');
@@ -1258,7 +1280,7 @@ function openDetail(id){
   const sy=ov.querySelector('#sty'); if(sy) sy.onclick=()=>makeStory(p);
   const rs=ov.querySelector('#reqSim'); if(rs) rs.onclick=()=>{ ov.close(); openRequest({note:[p.brand,p.name].filter(Boolean).join(' - '),country:c?((c.flag||'')+' '+c.name):''}); };
   const df=ov.querySelector('#dFav'); if(df) df.onclick=()=>{ toggleFav(p.id); df.classList.toggle('on',isFav(p.id)); df.textContent=isFav(p.id)?'♥':'♡'; };
-  const ds=ov.querySelector('#dShare'); if(ds) ds.onclick=async()=>{ const url=`${location.origin+location.pathname}#p-${p.id}`, text=`${[p.brand,p.name].filter(Boolean).join(' - ')} ${ranged(p)?'من':'بـ'} ${fmt(lowP(p))} ${cur()} من PicksBuy 🛍️`;
+  const ds=ov.querySelector('#dShare'); if(ds) ds.onclick=async()=>{ const url=`${plink(p)}`, text=`${[p.brand,p.name].filter(Boolean).join(' - ')} ${ranged(p)?'من':'بـ'} ${fmt(lowP(p))} ${cur()} من PicksBuy 🛍️`;
     try{ if(navigator.share){ await navigator.share({title:p.name,text,url}); return; } }catch(e){ return; }
     try{ await navigator.clipboard.writeText(text+'\n'+url); toast('اتنسخ اللينك ✅'); }catch(e){ showCopy(text+'\n'+url); } };
   const gl=ov.querySelector('#gal'); if(gl) gl.addEventListener('click',e=>{ const im=e.target.closest('img'); if(im) zoomImg(im.src); });
@@ -1493,7 +1515,7 @@ async function makeStory(p){
   pill(cx,M,ctaY,W-2*M,ctaH,dark?'#F2A493':'#2A1A1F'); cx.fillStyle=dark?'#2a1013':'#fff'; cx.direction='rtl'; cx.textAlign='center'; cx.font='800 40px Cairo, sans-serif';
   cx.fillText('🛒 اطلبي من picksbuy.github.io',W/2,ctaY+60);
   const blob=await new Promise(r=>cv.toBlob(r,'image/jpeg',0.92)), url=URL.createObjectURL(blob), file=new File([blob],`picksbuy-${p.id}.jpg`,{type:'image/jpeg'});
-  const link=`${location.origin+location.pathname}#p-${p.id}`;
+  const link=`${plink(p)}`;
   const caption=[[p.brand,p.name].filter(Boolean).join(' - '), disc?`${fmt(o)} ${C} ❌ ← ${fmt(now)} ${C} ✅`:`${ranged(p)?'من ':''}${fmt(now)} ${C} ✅`, `🛒 اطلبي من هنا: ${link}`].join('\n');
   const canShare=!!(navigator.canShare&&navigator.canShare({files:[file]}));
   const ov=sheet('صورة المنتج جاهزة 📸',`<img src="${url}" alt="" style="width:100%;max-width:360px;display:block;margin:0 auto;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.18)">
@@ -2254,7 +2276,8 @@ function groupLink(){ const g=String(S.settings.group||'').trim(); return /^http
 function paintGroup(){ const g=groupLink(), a=$('#grpLink'); a.style.display=g?'inline':'none'; $('#grpSep').style.display=g?'inline':'none'; if(g) a.href=g; }
 function maybeJoinPopup(){
   if(pushWanted() && !PUSH.joinWaited){ PUSH.joinWaited=true; PUSH.after=maybeJoinPopup; setTimeout(()=>{ if(PUSH.after===maybeJoinPopup && !PUSH.ov) pushAfter(); },9000); return; }
-  const g=groupLink(); if(!g || S.canEdit || window.__noJoin || document.querySelector('.ov:not(.out)')) return;
+  const g=groupLink(); if(!g || S.canEdit || window.__noJoin) return;
+  if(document.querySelector('.ov:not(.out)')){ clearTimeout(window.__joinRetry); window.__joinRetry=setTimeout(maybeJoinPopup,6000); return; }   // she is busy: ask a bit later
   let st={}; try{ st=JSON.parse(localStorage.getItem('pb_join')||'{}'); }catch(e){}
   if(st.joined) return;
   if(st.later && Date.now()-st.later < 3*864e5) return;   // asked again after 3 days
@@ -2337,7 +2360,10 @@ async function openOrder(no){
   sb.auth.onAuthStateChange(ev=>{ if(ev==='SIGNED_OUT') setTimeout(checkAdmin,0); });
   const viaLink=/^#(order-|admin|bf)/.test(location.hash);
   route();
-  if(!viaLink) maybeJoinPopup();
+  /* ask to join the group only after she has looked around: 2 screens of scrolling, a product closed, or 40 seconds */
+  if(!viaLink){ let fired=false; const go=()=>{ if(fired) return; fired=true; removeEventListener('scroll',onS); clearTimeout(tm); setTimeout(maybeJoinPopup,1200); };
+    const onS=()=>{ if(scrollY>innerHeight*2) go(); }; addEventListener('scroll',onS,{passive:true});
+    const tm=setTimeout(go,40000); window.__joinGo=go; }
   window.addEventListener('hashchange',route);
 })();
 </script>
