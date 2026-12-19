@@ -17590,6 +17590,206 @@
      "img": "img/nyx26/brow/black.jpg"
     }
    ]
+  },
+  {
+   "id": "bbw-hand-cream",
+   "brand": "Bath & Body Works",
+   "name": "Hand Cream (كريم إيد)",
+   "desc": "كريم إيد غني بزبدة الشيا، بيترطّب الإيد ويسيبها ناعمة وريحتها حلوة طول اليوم. حجم صغير يتشال في الشنطة.\n\nالحجم: 29 مل\n\nالريحة المتاحة ظاهرة في الاختيارات تحت.\n\n⚡ متاح فوراً عندنا في مصر، أصلي 100% من Bath & Body Works أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "handcream",
+   "price": 295,
+   "oldPrice": 695,
+   "images": [
+    "img/bbw/hand-cream/champagne-toast.jpg"
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-19T14:00:00+02:00",
+   "needsPrice": false,
+   "sizes": [
+    {
+     "s": "Champagne Toast",
+     "q": 1,
+     "img": "img/bbw/hand-cream/champagne-toast.jpg"
+    },
+    {
+     "s": "Vanilla Bean Noel",
+     "q": 1,
+     "img": "img/bbw/hand-cream/vanilla-bean-noel.jpg"
+    },
+    {
+     "s": "Japanese Cherry Blossom",
+     "q": 2,
+     "img": "img/bbw/hand-cream/japanese-cherry-blossom.jpg"
+    },
+    {
+     "s": "Lavender Vanilla",
+     "q": 2,
+     "img": "img/bbw/hand-cream/lavender-vanilla.jpg"
+    },
+    {
+     "s": "At the Beach",
+     "q": 2,
+     "img": "img/bbw/hand-cream/at-the-beach.jpg"
+    }
+   ],
+   "src": {
+    "usd": 2,
+    "rate": 54.2,
+    "rateDate": "2026-12-17 CBE sell",
+    "formula": "x1.06+180"
+   }
+  },
+  {
+   "id": "bbw-travel-mist",
+   "brand": "Bath & Body Works",
+   "name": "Travel Size Fine Fragrance Mist (بادي ميست)",
+   "desc": "بادي ميست بريحة Bath & Body Works المشهورة، رشّة خفيفة على الجسم والشعر وريحتها بتفضل معاكي. حجم سفر مناسب للشنطة.\n\nالحجم: 75 مل\n\nالريحة المتاحة ظاهرة في الاختيارات تحت.\n\n⚡ متاح فوراً عندنا في مصر، أصلي 100% من Bath & Body Works أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "bodymist",
+   "price": 355,
+   "oldPrice": 695,
+   "images": [
+    "img/bbw/travel-mist/champagne-toast.jpg"
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-19T14:00:00+02:00",
+   "needsPrice": false,
+   "sizes": [
+    {
+     "s": "Champagne Toast",
+     "q": 2,
+     "img": "img/bbw/travel-mist/champagne-toast.jpg"
+    },
+    {
+     "s": "Warm Vanilla Sugar",
+     "q": 2,
+     "img": "img/bbw/travel-mist/warm-vanilla-sugar.jpg"
+    },
+    {
+     "s": "In the Stars",
+     "q": 2,
+     "img": "img/bbw/travel-mist/in-the-stars.jpg"
+    },
+    {
+     "s": "Into the Night",
+     "q": 1,
+     "img": "img/bbw/travel-mist/into-the-night.jpg"
+    },
+    {
+     "s": "Japanese Cherry Blossom",
+     "q": 2,
+     "img": "img/bbw/travel-mist/japanese-cherry-blossom.jpg"
+    }
+   ],
+   "src": {
+    "usd": 3,
+    "rate": 54.2,
+    "rateDate": "2026-12-17 CBE sell",
+    "formula": "x1.06+180"
+   }
+  },
+  {
+   "id": "bbw-travel-body-cream",
+   "brand": "Bath & Body Works",
+   "name": "Travel Size Ultimate Hydration Body Cream (كريم جسم)",
+   "desc": "كريم جسم بالهيالورونيك أسيد وزبدة الشيا، ترطيب لحد 24 ساعة وبشرة ناعمة بريحة تجنن.\n\nالحجم: 70 جم\n\nالريحة المتاحة ظاهرة في الاختيارات تحت.\n\n⚡ متاح فوراً عندنا في مصر، أصلي 100% من Bath & Body Works أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "bodylotion",
+   "price": 355,
+   "oldPrice": 695,
+   "images": [
+    "img/bbw/travel-body-cream/japanese-cherry-blossom.jpg"
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-19T14:00:00+02:00",
+   "needsPrice": false,
+   "sizes": [
+    {
+     "s": "Japanese Cherry Blossom",
+     "q": 2,
+     "img": "img/bbw/travel-body-cream/japanese-cherry-blossom.jpg"
+    },
+    {
+     "s": "Champagne Toast",
+     "q": 2,
+     "img": "img/bbw/travel-body-cream/champagne-toast.jpg"
+    }
+   ],
+   "src": {
+    "usd": 3,
+    "rate": 54.2,
+    "rateDate": "2026-12-17 CBE sell",
+    "formula": "x1.06+180"
+   }
+  },
+  {
+   "id": "bbw-travel-body-lotion",
+   "brand": "Bath & Body Works",
+   "name": "Travel Size Body Lotion (لوشن جسم)",
+   "desc": "لوشن جسم خفيف بيتشرب بسرعة ومش بيسيب أثر دهني، بريحة Champagne Toast الفوّارة.\n\nالحجم: 88 مل\n\nالريحة المتاحة ظاهرة في الاختيارات تحت.\n\n⚡ متاح فوراً عندنا في مصر، أصلي 100% من Bath & Body Works أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "bodylotion",
+   "price": 355,
+   "oldPrice": 695,
+   "images": [
+    "img/bbw/travel-body-lotion/champagne-toast.jpg"
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-19T14:00:00+02:00",
+   "needsPrice": false,
+   "sizes": [
+    {
+     "s": "Champagne Toast",
+     "q": 2,
+     "img": "img/bbw/travel-body-lotion/champagne-toast.jpg"
+    }
+   ],
+   "src": {
+    "usd": 3,
+    "rate": 54.2,
+    "rateDate": "2026-12-17 CBE sell",
+    "formula": "x1.06+180"
+   }
+  },
+  {
+   "id": "bbw-car-refill",
+   "brand": "Bath & Body Works",
+   "name": "Car Fragrance Refill (معطر عربية)",
+   "desc": "ريفيل معطر عربية بريحة Mahogany Teakwood الخشبية الفخمة، بيعطّر العربية بريحة واضحة لمدة 4 لـ 6 أسابيع. بيتركّب في حامل معطر Bath & Body Works.\n\nالحجم: 6 مل\n\nالريحة المتاحة ظاهرة في الاختيارات تحت.\n\n⚡ متاح فوراً عندنا في مصر، أصلي 100% من Bath & Body Works أمريكا 🇺🇸.",
+   "countryId": "us",
+   "categoryId": "home",
+   "price": 295,
+   "oldPrice": 465,
+   "images": [
+    "img/bbw/car-refill/mahogany-teakwood.jpg"
+   ],
+   "qty": null,
+   "promo": false,
+   "hidden": false,
+   "createdAt": "2026-12-19T14:00:00+02:00",
+   "needsPrice": false,
+   "sizes": [
+    {
+     "s": "Mahogany Teakwood",
+     "q": 2,
+     "img": "img/bbw/car-refill/mahogany-teakwood.jpg"
+    }
+   ],
+   "src": {
+    "usd": 2,
+    "rate": 54.2,
+    "rateDate": "2026-12-17 CBE sell",
+    "formula": "x1.06+180"
+   }
   }
  ],
  "settingsPatch": {
@@ -26172,6 +26372,16 @@
    "ids": [
     "nyx26-wonder-stick",
     "nyx26-thick-it"
+   ]
+  },
+  {
+   "key": "inst-2026-12-19-bbw",
+   "ids": [
+    "bbw-car-refill",
+    "bbw-hand-cream",
+    "bbw-travel-body-cream",
+    "bbw-travel-body-lotion",
+    "bbw-travel-mist"
    ]
   }
  ]

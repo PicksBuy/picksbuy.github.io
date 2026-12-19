@@ -2347,5 +2347,113 @@
   "url": "https://global.nyxcosmetics.com/dw/image/v2/BDCR_PRD/on/demandware.static/-/Sites-nyx-master-catalog/default/dw6ac4b5c8/PDPV2-Assets/NYX_1104/NYX_1104-new/NYX-BUTTERMELT-BLUSH-BMBL05pnt50-CHERRY-POP-0800897285890-PackshotWithTexture.jpg?sw=900",
   "out": "img/nyx26/buttermelt/05-5-butta-cherry-pop.jpg",
   "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/champagne-toast-hand-cream-28016959.html",
+   "https://www.bathandbodyworks.com/p/champagne-toast-hand-cream-028016958"
+  ],
+  "out": "img/bbw/hand-cream/champagne-toast.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/vanilla-bean-noel-hand-cream-26552831.html"
+  ],
+  "out": "img/bbw/hand-cream/vanilla-bean-noel.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/japanese-cherry-blossom-hand-cream-28020703.html",
+   "https://www.bathandbodyworks.ca/en/p/japanese-cherry-blossom-hand-cream-026779532.html"
+  ],
+  "out": "img/bbw/hand-cream/japanese-cherry-blossom.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/lavender-vanilla-hand-cream-28016371.html",
+   "https://www.bathandbodyworks.com.au/p/lavender-vanilla-hand-cream-26556515.html"
+  ],
+  "out": "img/bbw/hand-cream/lavender-vanilla.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/at-the-beach-hand-cream-26774950.html",
+   "https://www.bathandbodyworks.ca/en/p/at-the-beach-hand-cream-026774950.html"
+  ],
+  "out": "img/bbw/hand-cream/at-the-beach.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/champagne-toast-travel-size-fine-fragrance-mist-28004684.html",
+   "https://www.bathandbodyworks.com/p/champagne-toast-travel-size-fine-fragrance-mist-028016950"
+  ],
+  "out": "img/bbw/travel-mist/champagne-toast.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com/p/warm-vanilla-sugar-travel-size-fine-fragrance-mist-028012004",
+   "https://www.bathandbodyworks.com/es-US/p/warm-vanilla-sugar-travel-size-fine-fragrance-mist-028012004"
+  ],
+  "out": "img/bbw/travel-mist/warm-vanilla-sugar.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/in-the-stars-travel-size-fine-fragrance-mist-28015840.html",
+   "https://www.bathandbodyworks.ca/en/p/in-the-stars-travel-size-fine-fragrance-mist-028028921"
+  ],
+  "out": "img/bbw/travel-mist/in-the-stars.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/into-the-night-travel-size-fine-fragrance-mist-28003681.html",
+   "https://www.bathandbodyworks.com/p/into-the-night-travel-size-fine-fragrance-mist-028003680"
+  ],
+  "out": "img/bbw/travel-mist/into-the-night.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/japanese-cherry-blossom-travel-size-fine-fragrance-mist-28020503.html"
+  ],
+  "out": "img/bbw/travel-mist/japanese-cherry-blossom.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/japanese-cherry-blossom-travel-size-ultimate-hydration-body-cream-28020509.html",
+   "https://www.bathandbodyworks.ca/en-US/p/creme-hydratation-ultime-format-mini-japanese-cherry-blossom-028020509"
+  ],
+  "out": "img/bbw/travel-body-cream/japanese-cherry-blossom.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/champagne-toast-travel-size-ultimate-hydration-body-cream-28004682.html"
+  ],
+  "out": "img/bbw/travel-body-cream/champagne-toast.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com.au/p/champagne-toast-travel-size-body-lotion-28004686.html"
+  ],
+  "out": "img/bbw/travel-body-lotion/champagne-toast.jpg",
+  "kind": "product"
+ },
+ {
+  "pages": [
+   "https://www.bathandbodyworks.com/p/mahogany-teakwood-car-fragrance-refill-028013432",
+   "https://www.bathandbodyworks.com/es-US/p/mahogany-teakwood-car-fragrance-refill-028013432"
+  ],
+  "out": "img/bbw/car-refill/mahogany-teakwood.jpg",
+  "kind": "product"
  }
 ]

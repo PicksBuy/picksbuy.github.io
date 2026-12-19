@@ -2260,9 +2260,12 @@ async function checkImports(){
   /* add products to ⚡ Immediate Purchase (once per key) */
   const ia=(BATCH.instantAdd||[]).filter(r=>!(S.settings.imported||[]).includes(r.key));
   if(ia.length){ try{
-    const ids=ia.flatMap(r=>r.ids||[]).filter(id=>S.products.some(p=>p.id===id));
-    ok(await sb.from('settings').upsert({id:1,data:{...S.settings,instant:[...new Set([...(S.settings.instant||[]),...ids])],imported:[...new Set([...(S.settings.imported||[]),...ia.map(r=>r.key)])]}}));
-    await refresh('settings'); if(ids.length) toast(`اتضاف ${ids.length} منتج لـ ⚡ متاح فوراً`);
+    const has=id=>S.products.some(p=>p.id===id), ids=ia.flatMap(r=>r.ids||[]).filter(has);
+    /* a key is done only once all its products exist (they may be imported later) */
+    const done=ia.filter(r=>(r.ids||[]).every(has)).map(r=>r.key);
+    if(ids.some(id=>!(S.settings.instant||[]).includes(id))||done.length)
+      ok(await sb.from('settings').upsert({id:1,data:{...S.settings,instant:[...new Set([...(S.settings.instant||[]),...ids])],imported:[...new Set([...(S.settings.imported||[]),...done])]}}));
+    const added=ids.filter(id=>!(S.settings.instant||[]).includes(id)).length; await refresh('settings'); if(added) toast(`اتضاف ${added} منتج لـ ⚡ متاح فوراً`);
   }catch(e){ console.warn('instantAdd',e); } }
   const ro=(BATCH.reoffer||[]).filter(r=>!(S.settings.imported||[]).includes(r.key));
   if(ro.length){ try{
@@ -2300,6 +2303,10 @@ function openImport(items){
       const data={...S.settings, imported:[...new Set([...(S.settings.imported||[]), ...items.map(p=>p.id)])]};
       const sp=BATCH.settingsPatch;
       if(sp && !data.imported.includes(sp.id)){ data.promo={...(data.promo||{}),...(sp.promo||{})}; data.imported.push(sp.id); }
+      /* products meant for ⚡ Immediate Purchase go there as soon as they are added */
+      { const got=new Set([...S.products.map(p=>p.id),...items.filter(p=>pick.has(p.id)).map(p=>p.id)]);
+        for(const r of (BATCH.instantAdd||[])){ if(data.imported.includes(r.key)) continue; const ids=(r.ids||[]).filter(id=>got.has(id));
+          if(ids.length) data.instant=[...new Set([...(data.instant||[]),...ids])]; if((r.ids||[]).every(id=>got.has(id))) data.imported.push(r.key); } }
       ok(await sb.from('settings').upsert({id:1,data}));
       await Promise.all(['categories','products','settings'].map(refresh));
       ov.close(); $('#imp').innerHTML='';
