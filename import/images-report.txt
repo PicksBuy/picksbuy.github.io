@@ -425,17 +425,17 @@ skip img/nyx26/buttermelt/12-all-the-butta.jpg
 skip img/nyx26/buttermelt/04-25-butta-sunset-sorbet.jpg
 skip img/nyx26/buttermelt/05-25-butta-than-coral.jpg
 skip img/nyx26/buttermelt/05-5-butta-cherry-pop.jpg
-ok   img/bbw/hand-cream/champagne-toast.jpg 10502B
-ok   img/bbw/hand-cream/vanilla-bean-noel.jpg 17404B
-ok   img/bbw/hand-cream/japanese-cherry-blossom.jpg 18401B
-ok   img/bbw/hand-cream/lavender-vanilla.jpg 10242B
-ok   img/bbw/hand-cream/at-the-beach.jpg 15458B
-ok   img/bbw/travel-mist/champagne-toast.jpg 16540B
-FAIL img/bbw/travel-mist/warm-vanilla-sugar.jpg RuntimeError: no og:image (HTTP Error 307: Human BD Forbidden)
-ok   img/bbw/travel-mist/in-the-stars.jpg 13850B
-ok   img/bbw/travel-mist/into-the-night.jpg 15020B
-ok   img/bbw/travel-mist/japanese-cherry-blossom.jpg 15566B
-ok   img/bbw/travel-body-cream/japanese-cherry-blossom.jpg 19742B
-ok   img/bbw/travel-body-cream/champagne-toast.jpg 22070B
-ok   img/bbw/travel-body-lotion/champagne-toast.jpg 13028B
-FAIL img/bbw/car-refill/mahogany-teakwood.jpg RuntimeError: no og:image (HTTP Error 307: Human BD Forbidden)
+skip img/bbw/hand-cream/champagne-toast.jpg
+skip img/bbw/hand-cream/vanilla-bean-noel.jpg
+skip img/bbw/hand-cream/japanese-cherry-blossom.jpg
+skip img/bbw/hand-cream/lavender-vanilla.jpg
+skip img/bbw/hand-cream/at-the-beach.jpg
+skip img/bbw/travel-mist/champagne-toast.jpg
+ok   img/bbw/travel-mist/warm-vanilla-sugar.jpg 15015B
+skip img/bbw/travel-mist/in-the-stars.jpg
+skip img/bbw/travel-mist/into-the-night.jpg
+skip img/bbw/travel-mist/japanese-cherry-blossom.jpg
+skip img/bbw/travel-body-cream/japanese-cherry-blossom.jpg
+skip img/bbw/travel-body-cream/champagne-toast.jpg
+skip img/bbw/travel-body-lotion/champagne-toast.jpg
+ok   img/bbw/car-refill/mahogany-teakwood.jpg 51910B
