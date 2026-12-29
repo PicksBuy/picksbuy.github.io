@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T19:51:04.844Z",
+ "at": "2026-12-29T20:04:59.031Z",
  "data": {
   "version": "2",
   "nProducts": 240,
@@ -102,26 +102,26 @@
    "total": 622,
    "broken": [
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-mauve.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-peekaboo-neutral.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-natural.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-pale-pink.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-nude-beige.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-peekaboo-neutral.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-pale-pink.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-touch-up-taupe.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-swollen-spice.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-dash-of-cocoa.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-nude-flip.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-fill-em-in.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-syringe-sienna.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-subtle-touch.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-ducking-clear.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-cup.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-do-butta.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-all-butta-d-up.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-deserve-butta.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-nude-flip.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-syringe-sienna.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-fill-em-in.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-swollen-spice.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-subtle-touch.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-than-u.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-cup.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-deserve-butta.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-all-butta-d-up.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-match.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-ballin.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-biscuit.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-ballin.jpg"
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-do-butta.jpg"
    ],
    "heaviest": [
     "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg",
@@ -145,13 +145,13 @@
   }
  },
  "home": {
-  "tDom": 287,
-  "tCards": 1135,
+  "tDom": 998,
+  "tCards": 1148,
   "cards": 24,
   "overlays": [],
   "brokenImgs": [],
-  "imgCount": 267,
-  "domNodes": 3288,
+  "imgCount": 279,
+  "domNodes": 3378,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -160,27 +160,25 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 271,
-   "load": 348,
-   "transferKB": 405,
+   "fcp": 623,
+   "load": 1134,
+   "transferKB": 910,
    "requests": 250,
    "slow": []
   },
   "errors": [],
   "failed": [],
-  "bigResponses": [
-   "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg"
-  ]
+  "bigResponses": []
  },
  "product_sized": {
-  "tDom": 270,
-  "tCards": 1350,
+  "tDom": 281,
+  "tCards": 397,
   "id": "nyx-slim-lip-liner",
   "sheet": true,
   "btn": "اختاري الدرجة الأول",
   "brokenImgs": [],
-  "imgCount": 286,
-  "domNodes": 3390,
+  "imgCount": 298,
+  "domNodes": 3485,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -189,26 +187,24 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 259,
-   "load": 314,
-   "transferKB": 504,
+   "fcp": 71,
+   "load": 340,
+   "transferKB": 1020,
    "requests": 250,
    "slow": []
   },
   "errors": [],
   "failed": [],
-  "bigResponses": [
-   "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg"
-  ]
+  "bigResponses": []
  },
  "product_plain": {
-  "tDom": 142,
-  "tCards": 1052,
+  "tDom": 249,
+  "tCards": 441,
   "id": "bf-mamaearth",
   "btn": "🛒 أضف للسلة 350 L.E",
   "brokenImgs": [],
-  "imgCount": 272,
-  "domNodes": 3336,
+  "imgCount": 284,
+  "domNodes": 3431,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -217,25 +213,23 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 111,
-   "load": 197,
-   "transferKB": 604,
+   "fcp": 101,
+   "load": 378,
+   "transferKB": 1095,
    "requests": 250,
    "slow": []
   },
   "errors": [],
   "failed": [],
-  "bigResponses": [
-   "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg"
-  ]
+  "bigResponses": []
  },
  "germany": {
-  "tDom": 241,
-  "tCards": 1051,
+  "tDom": 253,
+  "tCards": 458,
   "cards": 24,
   "brokenImgs": [],
   "imgCount": 48,
-  "domNodes": 635,
+  "domNodes": 638,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -244,10 +238,10 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 197,
-   "load": 340,
-   "transferKB": 363,
-   "requests": 46,
+   "fcp": 223,
+   "load": 542,
+   "transferKB": 599,
+   "requests": 48,
    "slow": []
   },
   "errors": [],
@@ -255,11 +249,11 @@
   "bigResponses": []
  },
  "offers": {
-  "tDom": 119,
-  "tCards": 936,
+  "tDom": 236,
+  "tCards": 279,
   "brokenImgs": [],
-  "imgCount": 266,
-  "domNodes": 3271,
+  "imgCount": 278,
+  "domNodes": 3361,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -268,24 +262,22 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 81,
-   "load": 139,
-   "transferKB": 562,
+   "fcp": 67,
+   "load": 320,
+   "transferKB": 918,
    "requests": 250,
    "slow": []
   },
   "errors": [],
   "failed": [],
-  "bigResponses": [
-   "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg"
-  ]
+  "bigResponses": []
  },
  "howto": {
-  "tDom": 143,
-  "tCards": 991,
+  "tDom": 303,
+  "tCards": 513,
   "brokenImgs": [],
-  "imgCount": 266,
-  "domNodes": 3271,
+  "imgCount": 278,
+  "domNodes": 3361,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -294,18 +286,30 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 121,
-   "load": 197,
-   "transferKB": 3590,
+   "fcp": 279,
+   "load": 577,
+   "transferKB": 4117,
    "requests": 250,
    "slow": []
   },
   "errors": [],
   "failed": [],
   "bigResponses": [
-   "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg",
    "3185KB https://picksbuy.github.io/img/howto.mp4?v=3"
   ]
+ },
+ "productPage": {
+  "url": "https://picksbuy.github.io/p/bf-mamaearth/",
+  "h1": "Rice Dewy Bright Face Wash",
+  "broken": 0
+ },
+ "sharedLink": {
+  "url": "https://picksbuy.github.io/",
+  "sheet": true
+ },
+ "dbDown": {
+  "cards": 24,
+  "note": ""
  },
  "desktopOverflow": false
 }
