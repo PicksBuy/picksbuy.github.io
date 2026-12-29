@@ -89,6 +89,13 @@ await visit('product_plain', SITE + '#p-' + plain, async pg => ({ id: plain, btn
 await visit('germany', SITE + '#c-de', async pg => ({ cards: await pg.locator('article.card').count() }));
 await visit('offers', SITE + '#offers');
 await visit('howto', SITE + '#howto');
+// product pages: the plain address is a real page, ?s (shared links) opens the shop
+{ const pid = plain || someId, ctx = await b.newContext({ ...devices['Pixel 7'] }), pg = await ctx.newPage();
+  await pg.goto(`${SITE}p/${pid}/`); await pg.waitForTimeout(2500); await pg.screenshot({ path: `${OUT}/product-page.png`, fullPage: true });
+  rep.productPage = { url: pg.url(), h1: await pg.locator('h1').innerText().catch(() => null), broken: await pg.evaluate(() => [...document.images].filter(i => i.complete && !i.naturalWidth).length) };
+  await pg.goto(`${SITE}p/${pid}/?s`); await pg.waitForTimeout(4000); rep.sharedLink = { url: pg.url(), sheet: await pg.evaluate(() => !!document.querySelector('.ov .dname')) }; await ctx.close(); }
+// a visitor whose phone cannot reach the database still sees the shop
+{ const ctx = await b.newContext({ ...devices['Pixel 7'], serviceWorkers: 'block' }), pg = await ctx.newPage(); await pg.route('**/*.supabase.co/**', r => r.abort()); await pg.goto(SITE); await pg.waitForTimeout(6000); rep.dbDown = { cards: await pg.locator('article.card').count(), note: await pg.evaluate(() => document.querySelector('#note').textContent) }; await ctx.close(); }
 // full-page home screenshot for review
 { const ctx = await b.newContext({ ...devices['Pixel 7'] }); const pg = await ctx.newPage(); await pg.goto(SITE); await pg.waitForTimeout(6000); await pg.evaluate(() => document.querySelectorAll('.ov').forEach(o => o.close && o.close())); await pg.waitForTimeout(800); await pg.screenshot({ path: `${OUT}/home-full.png`, fullPage: true }); await ctx.close(); }
 // desktop
