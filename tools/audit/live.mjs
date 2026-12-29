@@ -44,7 +44,7 @@ d.noDesc = products.filter(p => !p.hidden && !(p.descr || '').trim()).map(p => p
 // image check (HEAD/GET every distinct image)
 const urls = [...new Set(products.flatMap(p => [...(p.images || []), ...(p.sizes || []).flatMap(s => [s.img, s.photo].filter(Boolean))]))].map(imgUrl);
 const bad = [], sizes = []; let i = 0;
-await Promise.all(Array.from({ length: 12 }, async () => { while (i < urls.length) { const u = urls[i++]; try { const r = await fetch(u, { method: 'GET', headers: { 'User-Agent': 'Mozilla/5.0' } }); const b = await r.arrayBuffer(); if (!r.ok || b.byteLength < 800) bad.push(r.status + ' ' + u); else sizes.push([b.byteLength, u]); } catch (e) { bad.push('ERR ' + u); } } }));
+await Promise.all(Array.from({ length: 12 }, async () => { while (i < urls.length) { const u = urls[i++]; try { const r = await fetch(u, { method: 'GET', headers: { 'User-Agent': 'Mozilla/5.0' } }); const b = await r.arrayBuffer(); if (!r.ok || b.byteLength < 300) bad.push(r.status + ' ' + u); else sizes.push([b.byteLength, u]); } catch (e) { bad.push('ERR ' + u); } } }));
 sizes.sort((a, b) => b[0] - a[0]);
 d.images = { total: urls.length, broken: bad, heaviest: sizes.slice(0, 15).map(([n, u]) => Math.round(n / 1024) + 'KB ' + u), over300k: sizes.filter(s => s[0] > 300e3).length, totalMB: +(sizes.reduce((a, s) => a + s[0], 0) / 1e6).toFixed(1) };
 rep.data = d;

@@ -6,10 +6,10 @@
 <script>/* ask for the products right away, in parallel with everything else the page loads; the shop code picks the answers up when it starts */
 (function(){try{var U="https://iozwfbafomkwlhlbkcuq.supabase.co",K="sb_publishable_JdmfjPIw0VthxJSCGbzN3g_6Ymo-DhQ";
 if(!window.fetch||localStorage.getItem("sb-iozwfbafomkwlhlbkcuq-auth-token"))return;
-var h={apikey:K,Authorization:"Bearer "+K},q={countries:"countries?select=*",categories:"categories?select=*",products:"products?select=*",settings:"settings?select=data&id=eq.1"},E={};
-for(var t in q)E[t]=fetch(U+"/rest/v1/"+q[t],{headers:h}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});
+var first=!localStorage.getItem('pb_cache_v1'),S0=first?fetch('data/shop.json').then(function(r){return r.ok?r.json():null;}):null,h={apikey:K,Authorization:"Bearer "+K},q={countries:"countries?select=*",categories:"categories?select=*",products:"products?select=*",settings:"settings?select=data&id=eq.1"},E={};
+for(var t in q)E[t]=fetch(U+"/rest/v1/"+q[t],{headers:h,priority:first?'low':'auto'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});
 E.v=fetch(U+"/rest/v1/rpc/pb_version",{method:"POST",headers:{apikey:K,Authorization:"Bearer "+K,"Content-Type":"application/json"},body:"{}"}).then(function(r){return r.ok?r.json():null;});
-if(!localStorage.getItem('pb_cache_v1'))E.snap=fetch('data/shop.json').then(function(r){return r.ok?r.json():null;});
+if(S0)E.snap=S0;
 for(var k in E)E[k].catch(function(){});window.__early=E;}catch(e){}})();</script>
 <title>PicksBuy | منتجات أصلية من كل العالم</title>
 <meta name="description" content="PicksBuy — ميكب وعناية بالبشرة والشعر وملابس من بره مصر. اطلب على واتساب.">
@@ -578,16 +578,15 @@ footer.wrap{padding-bottom:130px!important}
 .simh{line-height:1.563;font-family:"El Messiri",Cairo,sans-serif;font-weight:700;font-size:16px;margin:18px 0 10px}
 
 /* ===== v5: opening screen + sub-category shelf ===== */
-#splash{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:radial-gradient(520px 420px at 50% 42%,#FFFFFF 0%,#FCF5F3 55%,#F6DDD6 100%);transition:opacity .55s var(--ease),visibility .55s}
+#splash{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:radial-gradient(520px 420px at 50% 42%,#FFFFFF 0%,#FCF5F3 55%,#F6DDD6 100%);transition:opacity .35s var(--ease),visibility .35s}
 #splash.go{opacity:0;visibility:hidden}
 #splash .in{display:grid;justify-items:center;gap:14px;transform:translateY(-4vh)}
-#splash img{width:150px;height:auto;animation:spl 1s var(--spring) both}
-#splash b{font-family:"Playfair Display",serif;font-weight:500;font-size:30px;letter-spacing:.5px;color:#2A1A1F;animation:spt .7s .35s var(--ease) both}
+#splash img{width:150px;height:auto;animation:splz .6s var(--spring) both}@keyframes splz{from{transform:scale(.86)}to{transform:none}}
+#splash b{font-family:"Playfair Display",serif;font-weight:500;font-size:30px;letter-spacing:.5px;color:#2A1A1F;animation:spt .4s .06s var(--ease) both}
 #splash b span{color:#B76E79}
-#splash small{font-size:13px;color:#8A7479;animation:spt .7s .5s var(--ease) both}
-#splash i{width:120px;height:3px;border-radius:3px;background:#F0DFDA;overflow:hidden;position:relative;animation:spt .6s .6s both}
+#splash small{font-size:13px;color:#8A7479;animation:spt .4s .14s var(--ease) both}
+#splash i{width:120px;height:3px;border-radius:3px;background:#F0DFDA;overflow:hidden;position:relative;animation:spt .4s .2s both}
 #splash i:after{content:"";position:absolute;inset:0;width:40%;border-radius:3px;background:linear-gradient(90deg,#E8B4A6,#B76E79);animation:spb 1.1s ease-in-out infinite}
-@keyframes spl{from{opacity:0;transform:scale(.6) rotate(-8deg)}}
 @keyframes spt{from{opacity:0;transform:translateY(10px)}}
 @keyframes spb{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
 .rail.sub{flex-wrap:wrap;overflow:visible;gap:8px;margin-top:10px;padding:12px;border-radius:22px;background:rgba(255,255,255,.72);border:1px solid var(--line);box-shadow:0 8px 22px rgba(150,70,80,.07);position:relative;animation:subin .45s var(--ease)}
@@ -646,12 +645,18 @@ html.boot main,html.boot footer{display:none}
 footer a,footer button{display:inline-block;padding:10px 6px}
 #countries:empty{min-height:112px}#cats:empty{min-height:123px}
 @media (prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+/* long sections below the screen are laid out only when she gets near them: the top of the shop paints sooner on phones.
+   The extra side room keeps card shadows from being cut */
+@supports(content-visibility:auto){
+#grid{content-visibility:auto;contain-intrinsic-size:auto 2300px;padding:4px 12px 24px;margin:-4px -12px -24px}
+#extras{content-visibility:auto;contain-intrinsic-size:auto 1300px;padding:0 12px;margin:0 -12px}
+}
 </style>
 </head>
 <body>
 <div id="splash"><div class="in"><img src="img/logo2.webp" alt="" width="150" height="131" fetchpriority="high"><b>Picks<span>Buy</span></b><small>منتجات أصلية من كل العالم</small><i></i></div></div>
 <script>(function(){var s=document.getElementById('splash'),t0=Date.now();if(/^#(bf|offers|p-|c-)/.test(location.hash)){s.remove();return;}try{if(sessionStorage.getItem('pb_spl')){s.remove();return;}sessionStorage.setItem('pb_spl','1');}catch(e){}
-window.__splashOff=function(){var w=Math.max(0,750-(Date.now()-t0));setTimeout(function(){s.classList.add('go');setTimeout(function(){s.remove();},450);},w);};setTimeout(window.__splashOff,4500);})();setTimeout(function(){document.documentElement.classList.remove('boot');},9000);</script>
+window.__splashOff=function(){var w=Math.max(0,750-(Date.now()-t0));setTimeout(function(){s.classList.add('go');setTimeout(function(){s.remove();},380);},w);};setTimeout(window.__splashOff,4500);})();setTimeout(function(){document.documentElement.classList.remove('boot');},9000);</script>
 <header>
   <div class="wrap">
     <div class="hd">
@@ -706,7 +711,6 @@ window.__splashOff=function(){var w=Math.max(0,750-(Date.now()-t0));setTimeout(f
 </nav>
 <div class="toast" id="toast"></div>
 
-<script src="lib/supabase-2.119.2.js"></script>
 <script>
 const SB_URL = "https://iozwfbafomkwlhlbkcuq.supabase.co";
 const SB_KEY = "sb_publishable_JdmfjPIw0VthxJSCGbzN3g_6Ymo-DhQ";
@@ -855,12 +859,14 @@ const oneLetter=a=>new RegExp('(^|[^a-z\u0621-\u064a])'+a.replace(/[^a-z0-9\u062
 /* the product grid is drawn in steps of 24 as the shopper scrolls: a few hundred cards at once made phones slow */
 const GRID={key:'',n:0,list:[],tail:'',eager:0}, CHUNK=24;
 const GIO=('IntersectionObserver' in window)?new IntersectionObserver(es=>{ if(es.some(e=>e.isIntersecting)) growGrid(); },{rootMargin:'1400px 0px'}):null;
-function growGrid(){ const m=$('#gmore'); if(!m) return; const next=GRID.list.slice(GRID.n,GRID.n+CHUNK); GRID.n+=next.length;
+function growGrid(){ const m=$('#gmore'); if(!m) return; const next=GRID.list.slice(GRID.n,GRID.n+CHUNK); GRID.n+=next.length; $('#grid')._h=null;
   m.insertAdjacentHTML('beforebegin',next.map(card).join(''));
   if(GRID.n>=GRID.list.length){ if(GIO) GIO.unobserve(m); m.insertAdjacentHTML('afterend',GRID.tail); m.remove(); }
   try{ afterRender(); }catch(e){}
   /* still close to the end (a fast fling, or the phone kept the bottom of the page in view): keep going */
   requestAnimationFrame(()=>{ const g=$('#gmore'); if(g&&g.getBoundingClientRect().top<innerHeight+1400) growGrid(); }); }
+/* write a section only when its content really changed: no double drawing when the database answers with the same data, no photo flicker */
+function setH(el,h){ if(!el||el._h===h) return false; el.innerHTML=h; el._h=h; return true; }
 function render(){
   const all = visible();
   renderPromo(all);
@@ -868,9 +874,9 @@ function render(){
   const cCount = id => all.filter(p=>p.countryId===id).length;
   const countries = [...S.countries].sort(byOrder).filter(c => S.admin || cCount(c.id));
   if (S.country!=='all' && !countries.find(c=>c.id===S.country)) S.country='all';
-  $('#countries').innerHTML =
+  setH($('#countries'),
     `<button class="cring ${S.country==='all'?'on':''}" data-c="all"><span class="ring"><span class="fl">🌍</span></span><span class="cn" style="direction:rtl">كل البلاد</span><span class="cc">${all.length}</span></button>` +
-    countries.map(c=>`<button class="cring ${S.country===c.id?'on':''}" data-c="${esc(c.id)}"><span class="ring"><span class="fl">${esc(c.flag||'🏳️')}</span></span><span class="cn">${esc(c.name)}</span><span class="cc">${cCount(c.id)}</span></button>`).join('');
+    countries.map(c=>`<button class="cring ${S.country===c.id?'on':''}" data-c="${esc(c.id)}"><span class="ring"><span class="fl">${esc(c.flag||'🏳️')}</span></span><span class="cn">${esc(c.name)}</span><span class="cc">${cCount(c.id)}</span></button>`).join(''));
 
   // categories (counted inside the chosen country)
   const inCountry = all.filter(p => S.country==='all' || p.countryId===S.country);
@@ -879,10 +885,10 @@ function render(){
   const shownMains = mains.filter(c => S.admin || mCount(c.id));
   if (S.cat!=='all' && !shownMains.find(c=>c.id===S.cat)) { S.cat='all'; S.sub='all'; }
   const usedT=new Set(), tileOf={}; [...shownMains.filter(c=>c.id!==INST),...shownMains.filter(c=>c.id===INST)].forEach(c=>{ const u=tileImg(inCountry,c.id,usedT); tileOf[c.id]=u; if(u) usedT.add(u); });
-  $('#cats').innerHTML =
+  setH($('#cats'),
     (promoOn() && inCountry.some(isPromo) ? `<button class="ctile bf ${S.promoOnly?'on':''}" data-bf="1"><span class="ti">🔥</span><span class="tn">${esc(S.settings.promo.title||'العروض')}</span></button>` : '') +
     `<button class="ctile all ${S.cat==='all'&&!S.promoOnly?'on':''}" data-k="all"><span class="ti">${(m=>m.length>=4?`<span class="mos">${m.map(u=>simg(u)).join('')}</span>`:'✦')(shownMains.map(c=>tileOf[c.id]).filter(Boolean).slice(0,4))}</span><span class="tn">الكل</span></button>` +
-    shownMains.map(c=>{ const u=tileOf[c.id]; return `<button class="ctile ${S.cat===c.id?'on':''}" data-k="${esc(c.id)}"><span class="ti">${u?simg(u):'🛍️'}</span><span class="tn">${esc(catName(c))}</span></button>`; }).join('');
+    shownMains.map(c=>{ const u=tileOf[c.id]; return `<button class="ctile ${S.cat===c.id?'on':''}" data-k="${esc(c.id)}"><span class="ti">${u?simg(u):'🛍️'}</span><span class="tn">${esc(catName(c))}</span></button>`; }).join(''));
 
   // sub categories
   const subs = S.cat==='all' ? [] : S.cats.filter(c=>c.parentId===S.cat).sort(byOrder);
@@ -922,31 +928,31 @@ function render(){
   { /* what customers really ordered most lately (the shop's own orders), only on the untouched home page */
     const bx=$('#bestr'), plain=!S.admin && S.country==='all' && S.cat==='all' && !S.promoOnly && !S.q && !activeFilters().length;
     const top=plain?(S.settings.best||[]).map(id=>all.find(p=>p.id===id)).filter(p=>p&&stock(p)>0).slice(0,10):[];
-    if(bx) bx.innerHTML = top.length>=4 ? `<div class="lbl">🔥 الأكتر طلباً دلوقتي</div><div class="mrail">${top.map(miniCard).join('')}</div>` : ''; }
+    setH(bx, top.length>=4 ? `<div class="lbl">🔥 الأكتر طلباً دلوقتي</div><div class="mrail">${top.map(miniCard).join('')}</div>` : ''); }
 
   { const bm=brandMap(inCountry.filter(p=>S.cat==='all'||inMain(p,S.cat))), top=[...bm.values()].sort((a,b)=>b.n-a.n||a.b.localeCompare(b.b)), sel=new Set(S.brands);
     const tiles=[...top.filter(x=>sel.has(x.b)),...top.filter(x=>!sel.has(x.b))].slice(0,12);
-    $('#brands').innerHTML = top.length>=3 ? `<div class="lbl"><span>🏷️ تسوّقي بالبراند</span>${top.length>tiles.length?`<button class="lmore" data-allbr="1">كل البراندات (${top.length}) ←</button>`:''}</div>
-      <div class="rail world brail">${tiles.map(x=>btile(x,sel.has(x.b))).join('')}${top.length>tiles.length?`<button class="ctile all" data-allbr="1"><div class="ti">🏷️</div><div class="tn">كل البراندات</div></button>`:''}</div>` : ''; }
+    setH($('#brands'), top.length>=3 ? `<div class="lbl"><span>🏷️ تسوّقي بالبراند</span>${top.length>tiles.length?`<button class="lmore" data-allbr="1">كل البراندات (${top.length}) ←</button>`:''}</div>
+      <div class="rail world brail">${tiles.map(x=>btile(x,sel.has(x.b))).join('')}${top.length>tiles.length?`<button class="ctile all" data-allbr="1"><div class="ti">🏷️</div><div class="tn">كل البراندات</div></button>`:''}</div>` : ''); }
   { /* ⚡ items already here in Egypt: a clear door for customers */
     const plainHome=S.country==='all'&&S.cat==='all'&&!S.promoOnly&&!S.q&&!activeFilters().length; const bx=$('#instbar'), n=S.admin?0:all.filter(p=>isInst(p)&&stock(p)>0).length;
-    if(bx) bx.innerHTML = n && S.cat!==INST ? `<button class="instbar" data-inst="1"><span class="ib1">⚡</span><span class="ib2"><b>متاح فوراً عندنا في مصر</b><small>من غير ما يتطلب من بره · ${n} منتج</small></span><span class="ib3">شوفيهم ←</span></button>${(ps=>ps.length>=4?`<div class="mrail instr">${ps.map((p,i)=>miniCard(p,i===0?'e0':i<4?'e1':'')).join('')}</div>`:'')(plainHome?instRail(all):[])}` : ''; }
+    setH(bx, n && S.cat!==INST ? `<button class="instbar" data-inst="1"><span class="ib1">⚡</span><span class="ib2"><b>متاح فوراً عندنا في مصر</b><small>من غير ما يتطلب من بره · ${n} منتج</small></span><span class="ib3">شوفيهم ←</span></button>${(ps=>ps.length>=4?`<div class="mrail instr">${ps.map((p,i)=>miniCard(p,i===0?'e0':i<4?'e1':'')).join('')}</div>`:'')(plainHome?instRail(all):[])}` : ''); }
   const ci=S.country!=='all'?country(S.country):null;
   $('#cinfo').innerHTML = ci&&ci.info ? `<div class="shipnote">🚚 ${esc(ci.flag||'')} ${esc(ci.info)}</div>` : '';
   drawCartBtn(); drawActive();
   if (!S.ready) return;
   document.documentElement.classList.remove('boot');
   if (!list.length){
-    $('#grid').innerHTML = `<div class="empty" style="grid-column:1/-1"><div class="big">🔍</div>${
+    $('#grid')._h=null; $('#grid').innerHTML = `<div class="empty" style="grid-column:1/-1"><div class="big">🔍</div>${
       S.products.length ? 'مفيش منتجات بالاختيارات دي'+(activeFilters().length||S.q?'<br><button class="btn p" data-clearall="1">امسحي الفلاتر</button>':'') : (S.admin ? 'لسه مفيش منتجات. دوس <b>＋ منتج جديد</b> تحت علشان تضيف أول منتج.' : 'المنتجات هتنزل قريب ✨')}</div>`;
     if(!S.admin) $('#grid').insertAdjacentHTML('beforeend',`<div class="reqcard"><div class="box3d" aria-hidden="true"><div class="cube"><i class="f f1"><span>✈</span></i><i class="f f2"><span>♥</span></i><i class="f f3"><span>✦</span></i><i class="f f4"><span>♥</span></i><i class="f f5"></i><i class="f f6"></i></div><i class="sh"></i></div><b>مش لاقية اللي عايزاه؟ ✨</b><span class="hint">ابعتيلنا اسم المنتج أو لينكه ونجيبهولك من أي بلد</span><br><button data-req="1">اطلبي منتج من بره</button></div>`);
     return;
   }
   const key=JSON.stringify([S.country,S.cat,S.sub,S.q,S.sort,S.promoOnly,S.favOnly,S.inStock,S.minP,S.maxP,S.brands,S.admin]);
-  const n=GIO ? Math.min(list.length, Math.max(CHUNK, key===GRID.key?GRID.n:0)) : list.length;
+  const n=GIO ? Math.min(list.length, Math.max(12, key===GRID.key?GRID.n:0)) : list.length;
   Object.assign(GRID,{key,list,n,tail:(S.admin ? '' : `<div class="reqcard"><div class="box3d" aria-hidden="true"><div class="cube"><i class="f f1"><span>✈</span></i><i class="f f2"><span>♥</span></i><i class="f f3"><span>✦</span></i><i class="f f4"><span>♥</span></i><i class="f f5"></i><i class="f f6"></i></div><i class="sh"></i></div><b>مش لاقية اللي عايزاه؟ ✨</b><span class="hint">ابعتيلنا اسم المنتج أو لينكه ونجيبهولك من أي بلد</span><br><button data-req="1">اطلبي منتج من بره</button></div>`),eager:key===GRID.key||document.querySelector('.instr')?0:2});
   if(GIO) GIO.disconnect();
-  $('#grid').innerHTML = list.slice(0,n).map(card).join('') + (n<list.length ? '<div id="gmore" class="gmore" aria-hidden="true"></div>' : GRID.tail);
+  setH($('#grid'), list.slice(0,n).map(card).join('') + (n<list.length ? '<div id="gmore" class="gmore" aria-hidden="true"></div>' : GRID.tail));
   if(n<list.length&&GIO) GIO.observe($('#gmore'));
 }
 
@@ -1047,11 +1053,11 @@ if(!RM && window.DeviceOrientationEvent && typeof DeviceOrientationEvent.request
     x.style.setProperty('--ty',Math.max(-14,Math.min(14,(e.gamma-g0)/2))+'deg'); },{passive:true}); }
 /* image fade-in + scroll reveal */
 document.addEventListener('load',e=>{ const t=e.target; if(t.tagName==='IMG') t.classList.add('ld'); },true);
-const REV = ('IntersectionObserver' in window) && !RM ? new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); REV.unobserve(en.target); } }),{rootMargin:'0px 0px -6% 0px'}) : null;
+const REV = ('IntersectionObserver' in window) && !RM ? new IntersectionObserver(es=>{ let k=0; es.forEach(en=>{ if(!en.isIntersecting) return; const c=en.target; REV.unobserve(c); if(k){ c.style.transitionDelay=(k*55)+'ms'; setTimeout(()=>c.style.transitionDelay='',900); } k++; c.classList.add('in'); }); },{rootMargin:'0px 0px -6% 0px'}) : null;
 if(REV) document.documentElement.classList.add('rv');
 function afterRender(){
   document.querySelectorAll('.ph img, .bfi img').forEach(i=>{ if(i.complete&&i.naturalWidth) i.classList.add('ld'); });
-  if(REV){ let k=0; document.querySelectorAll('.card:not(.in)').forEach(c=>{ const r=c.getBoundingClientRect(); if(r.top<innerHeight){ c.style.transitionDelay=(k++*55)+'ms'; requestAnimationFrame(()=>c.classList.add('in')); setTimeout(()=>c.style.transitionDelay='',900); } else REV.observe(c); }); }
+  if(REV){ document.querySelectorAll('.card:not(.in)').forEach(c=>REV.observe(c)); }
 }
 const _render=render; render=function(){ const r=_render.apply(this,arguments); try{ afterRender(); paintDock(); }catch(e){} return r; };
 addEventListener('scroll',()=>{ const h=document.querySelector('header'); h.classList.toggle('scr',scrollY>8); if(scrollY>220) h.classList.add('slim'); else if(scrollY<60) h.classList.remove('slim'); },{passive:true});
@@ -1106,16 +1112,18 @@ function renderExtras(){
   const box=$('#extras'); if(!box) return;
   const pv=box.querySelector('video'); if(pv&&!pv.paused&&!pv.ended) return;
   const revs=S.settings.reviews||[];
-  box.innerHTML = `${seenRail()}
+  if(!setH(box, `${seenRail()}
     ${revs.length?`<div class="xsec"><h2>💬 آراء العملاء</h2><div class="revs">${revs.map(r=>`<img src="${img(r)}" loading="lazy" alt="رأي عميلة">`).join('')}</div></div>`:''}
     <div class="xsec"><h2>إزاي تطلبي؟</h2>
-      <video class="howto" id="howto" src="img/howto.mp4?v=3" poster="img/howto.jpg?v=3" controls playsinline preload="none"></video>
+      <video class="howto" id="howto" src="img/howto.mp4?v=3" data-poster="img/howto.jpg?v=3" controls playsinline preload="none"></video>
       <button class="btn vshare" id="vShare">📤 شاركي الفيديو مع صحابك</button>
       <div class="steps">
       <div class="step"><div class="n">🛍️</div><b>اختاري</b><span>ضيفي اللي عاجبك للسلة</span></div>
       <div class="step"><div class="n">📝</div><b>أكدي</b><span>اكتبي بياناتك والمحافظة</span></div>
       <div class="step"><div class="n">💬</div><b>ابعتي</b><span>الطلب يوصلنا على واتساب ونأكد معاكي</span></div>
-    </div></div>`;
+    </div></div>`)) return;
+  const v=$('#howto'), po=v&&v.dataset.poster; if(!po) return; const put=()=>{ v.poster=po; };
+  if('IntersectionObserver' in window) new IntersectionObserver((es,o)=>{ if(es.some(e=>e.isIntersecting)){ o.disconnect(); put(); } },{rootMargin:'900px 0px'}).observe(v); else put();
 }
 function zoomImg(src){
   const z=document.createElement('div'); z.className='zoom'; z.innerHTML=`<img alt=""><button aria-label="قفل">×</button>`; z.querySelector('img').src=src;
@@ -1439,7 +1447,7 @@ async function checkout(){
   const btn=cartOv.querySelector('#chk'); btn.disabled=true; btn.textContent='بنأكد الكمية…';
   let res;
   try{
-    const r=await sb.rpc('place_order',{items:CART.map(c=>({id:c.id,v:c.v||'',n:c.n})),customer:{name,addr,note,phone,gov}});
+    await loadLib(); const r=await sb.rpc('place_order',{items:CART.map(c=>({id:c.id,v:c.v||'',n:c.n})),customer:{name,addr,note,phone,gov}});
     if(r.error) throw r.error; res=r.data;
   }catch(e){ btn.disabled=false; btn.textContent='تأكيد الطلب'; toast('حصلت مشكلة في الاتصال، جرّب تاني'); return; }
   refresh('products').catch(()=>{});
@@ -1915,7 +1923,13 @@ async function onManageClick(e){
 }
 
 /* ---------- data layer (Supabase) ---------- */
-const sb = (window.supabase && !SB_URL.startsWith('__')) ? window.supabase.createClient(SB_URL, SB_KEY) : null;
+/* the database library (57 KB) is not needed to show the products, so it loads after the first screen.
+   Anything that talks to the database first waits for loadLib(); a failed download is tried again on the next call. */
+let sb=null, LIBP=null; const LIB_SRC='lib/supabase-2.119.2.js';
+function loadLib(){ if(sb) return Promise.resolve(sb); if(LIBP) return LIBP;
+  return LIBP=new Promise(res=>{ let n=0; const go=()=>{ const el=document.createElement('script'); el.src=LIB_SRC+(n?'?r='+n:'');
+    el.onload=()=>{ try{ sb=window.supabase.createClient(SB_URL,SB_KEY); }catch(e){} if(!sb) LIBP=null; res(sb); };
+    el.onerror=()=>{ el.remove(); if(n++<2) setTimeout(go,900*n); else { LIBP=null; res(null); } }; document.head.appendChild(el); }; go(); }); }
 const MAP = {
   products:{countryId:'country_id',categoryId:'category_id',oldPrice:'old_price',desc:'descr',createdAt:'created_at',updatedAt:'updated_at'},
   categories:{parentId:'parent_id',order:'ord'},
@@ -1949,7 +1963,7 @@ function cacheSave(){ clearTimeout(cacheSave.t); cacheSave.t=setTimeout(()=>{ if
 function cacheLoad(){ try{ const c=JSON.parse(localStorage.getItem(CK)||'null'); if(!c||!Array.isArray(c.products)||!c.products.length||Date.now()-c.t>3*864e5) return null; return c; }catch(e){ return null; } }
 function early(t){ const E=window.__early, p=E&&E[t]; if(!p) return null; E[t]=null; return p.catch(()=>null); }
 async function refresh(t,quiet){
-  const pre=await early(t);
+  const pre=await early(t); if(!Array.isArray(pre)) await loadLib();
   if(t==='settings'){
     const d=Array.isArray(pre) ? (pre[0]||null) : ok(await sb.from('settings').select('data').eq('id',1).maybeSingle());
     S.settings=d?.data||{};
@@ -1971,7 +1985,7 @@ async function loadOrders(){
   drawManage();
 }
 async function checkAdmin(){
-  let isAdm=false, session=null;
+  let isAdm=false, session=null; await loadLib();
   try{ session=(await sb.auth.getSession()).data.session; if(session){ isAdm=!!ok(await sb.rpc('is_admin')); } }catch(e){}
   const was=S.canEdit;
   S.canEdit=isAdm; S.assets=isAdm?ASSETS:null; S.orders=null;
@@ -1991,7 +2005,7 @@ function openLogin(after){
   const go=ov.querySelector('#lGo');
   const run=async()=>{
     go.disabled=true; go.textContent='…';
-    const r=await sb.auth.signInWithPassword({email:ov.querySelector('#lE').value.trim().toLowerCase(),password:ov.querySelector('#lP').value.trim()});
+    await loadLib(); const r=await sb.auth.signInWithPassword({email:ov.querySelector('#lE').value.trim().toLowerCase(),password:ov.querySelector('#lP').value.trim()});
     if(r.error){ go.disabled=false; go.textContent='دخول'; const m=String(r.error.message||'').toLowerCase();
       toast(m.includes('confirm')?'الحساب لسه متأكدش من Supabase':m.includes('invalid')?'الإيميل أو الباسورد غلط':'مشكلة في الدخول: '+(r.error.message||'')); return; }
     const st=await checkAdmin();
@@ -2003,7 +2017,7 @@ function openLogin(after){
   setTimeout(()=>ov.querySelector('#lE').focus(),250);
 }
 $('#adminLink').onclick=async()=>{
-  const {data:{session}}=await sb.auth.getSession();
+  await loadLib(); const {data:{session}}=await sb.auth.getSession();
   if(session){ await sb.auth.signOut(); try{ localStorage.removeItem('pb_admin'); }catch(e){} await checkAdmin(); toast('خرجت من الأدمن'); }
   else openLogin();
 };
@@ -2225,7 +2239,7 @@ function openRequest(pre={}){
     if(!d.name){ toast('اكتبي اسمك'); return; }
     const wa=(S.settings.whatsapp||'').replace(/\D/g,''); if(!wa){ toast('رقم الواتساب مش متسجل'); return; }
     const btn=ov.querySelector('#rGo'); btn.disabled=true;
-    if(S.v2){ try{ await sb.rpc('submit_request',{name:d.name,phone:d.phone,country:d.country,link:d.link,note:d.note}); }catch(e){} }
+    if(S.v2){ try{ await loadLib(); await sb.rpc('submit_request',{name:d.name,phone:d.phone,country:d.country,link:d.link,note:d.note}); }catch(e){} }
     try{ localStorage.setItem('pb_cust',JSON.stringify({...saved,n:d.name,p:d.phone||saved.p})); }catch(e){}
     const msg=['✨ طلب منتج من بره - PicksBuy','',d.country?`البلد: ${d.country}`:'',d.note?`المنتج: ${d.note}`:'',d.link?`اللينك: ${d.link}`:'','',`الاسم: ${d.name}`,d.phone?`الموبايل: ${d.phone}`:'','','📸 لو معاكي صورة للمنتج ابعتيها هنا'].filter((x,i,a)=>x!==''||a[i-1]!=='').join('\n').trim();
     ov.close();
@@ -2374,7 +2388,7 @@ function clearHash(){ try{ history.replaceState(history.state,'',location.pathna
 function toTitle(){ const g=$('#title'), hd=document.querySelector('header'); if(!g) return; window.scrollTo({top:Math.max(0,g.getBoundingClientRect().top+scrollY-(hd?hd.offsetHeight:0)-10),behavior:'smooth'}); }
 async function route(){
   const h=decodeURIComponent(location.hash||'');
-  if(h==='#admin'){ clearHash(); const {data:{session}}=await sb.auth.getSession(); if(!session) openLogin(); return; }
+  if(h==='#admin'){ clearHash(); await loadLib(); const {data:{session}}=await sb.auth.getSession(); if(!session) openLogin(); return; }
   if(h==='#howto'){ window.__noJoin=true; clearHash(); setTimeout(goHowto,600); return; }
   if(h.startsWith('#p-')){ const id=h.slice(3); clearHash(); if(S.products.find(x=>x.id===id)) openDetail(id); else toast('المنتج ده مش متاح دلوقتي'); return; }
   if(h==='#bf'){ clearHash(); window.__noJoin=true; Object.assign(S,{country:'all',cat:'all',sub:'all',q:'',brands:[],favOnly:false}); $('#q').value='';
@@ -2388,7 +2402,7 @@ async function route(){
 async function openOrder(no){
   if(!S.canEdit){ toast('سجّل دخول الأدمن علشان تشوف الطلب'); openLogin(()=>openOrder(no)); return; }
   let o=null;
-  try{ o=ok(await sb.from('orders').select('*').eq('order_no',no).maybeSingle()); }catch(e){}
+  try{ await loadLib(); o=ok(await sb.from('orders').select('*').eq('order_no',no).maybeSingle()); }catch(e){}
   if(!o){ toast('مش لاقيين الطلب ده'); return; }
   const c=o.customer||{}, d=new Date(o.created_at);
   const rows=(o.items||[]).map(l=>{ const p=S.products.find(x=>x.id===l.id); const im=p&&p.images&&p.images[0];
@@ -2410,7 +2424,7 @@ async function openOrder(no){
 
 /* ---------- boot ---------- */
 (async()=>{
-  if(!sb){ S.ready=true; note('الموقع لسه متوصلش بقاعدة البيانات.'); render(); document.documentElement.classList.remove('boot'); return; }
+  if(SB_URL.startsWith('__')){ S.ready=true; note('الموقع لسه متوصلش بقاعدة البيانات.'); render(); document.documentElement.classList.remove('boot'); return; }
   S.db=DB;
   const C=cacheLoad();
   if(C){ try{ S.v2=!!C.v2; S.v3=!!C.v3; S.countries=C.countries||[]; S.cats=C.cats||[]; S.products=C.products; S.settings=C.settings||{};
@@ -2427,21 +2441,21 @@ async function openOrder(no){
   const snapP=C?null:early('snap'); if(snapP) snapP.then(showSnap);
   S.timer=setTimeout(()=>{ if(!S.loaded&&!C&&!snapUp){ note('النت بطيء شوية… لسه بنحمّل المنتجات.'); } },10000);
   try{
-    const ev=early('v'), ver=(ev?ev.then(d=>d==null?sb.rpc('pb_version'):{data:d,error:null}):sb.rpc('pb_version')).then(v=>{ S.v2=!v.error && v.data>=2; S.v3=!v.error && v.data>=3; },()=>{ S.v2=false; S.v3=false; });
+    const ev=early('v'), askV=()=>loadLib().then(()=>sb.rpc('pb_version')), ver=(ev?ev.then(d=>d==null?askV():{data:d,error:null}):askV()).then(v=>{ S.v2=!v.error && v.data>=2; S.v3=!v.error && v.data>=3; },()=>{ S.v2=false; S.v3=false; });
     await Promise.all([ver,...['countries','categories','products','settings'].map(t=>refresh(t,true))]);
     S.ready=true; S.loaded=true; clearTimeout(S.timer); note(''); render(); drawCart(); cacheSave(); if(window.__splashOff) window.__splashOff();
-    if(S.v2) sb.rpc('release_expired').then(r=>{ if(r&&r.data>0) refresh('products').catch(()=>{}); },()=>{});
+    await loadLib(); if(S.v2&&sb) sb.rpc('release_expired').then(r=>{ if(r&&r.data>0) refresh('products').catch(()=>{}); },()=>{});
     if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
     pushInit();
   }catch(e){ if(snapP) await snapP.then(showSnap,()=>{}); S.ready=true; clearTimeout(S.timer); if(!C&&!snapUp) note('مقدرناش نحمّل المنتجات دلوقتي. جرّب تفتح الصفحة تاني.'); render(); }
   const pend={};
-  sb.channel('pb-live').on('postgres_changes',{event:'*',schema:'public'},p=>{
+  if(sb) sb.channel('pb-live').on('postgres_changes',{event:'*',schema:'public'},p=>{
     const t=p.table; if(!['products','countries','categories','settings'].includes(t)) return;
     clearTimeout(pend[t]); pend[t]=setTimeout(()=>refresh(t).catch(()=>{}),300);
   }).subscribe();
   document.addEventListener('visibilitychange',()=>{ if(!document.hidden) refresh('products').catch(()=>{}); });
   await checkAdmin();
-  sb.auth.onAuthStateChange(ev=>{ if(ev==='SIGNED_OUT') setTimeout(checkAdmin,0); });
+  if(sb) sb.auth.onAuthStateChange(ev=>{ if(ev==='SIGNED_OUT') setTimeout(checkAdmin,0); });
   const viaLink=/^#(order-|admin|bf)/.test(location.hash);
   route();
   /* ask to join the group only after she has looked around: 2 screens of scrolling, a product closed, or 40 seconds */
