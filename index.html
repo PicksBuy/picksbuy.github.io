@@ -30,6 +30,14 @@ for(var k in E)E[k].catch(function(){});window.__early=E;}catch(e){}})();</scrip
 <link rel="preconnect" href="https://boots.scene7.com">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"OnlineStore","@id":"https://picksbuy.github.io/#store","name":"PicksBuy","url":"https://picksbuy.github.io/","logo":"https://picksbuy.github.io/img/icon-512.png","image":"https://picksbuy.github.io/img/og.jpg","description":"ميكب وعناية بالبشرة والشعر وعطور وملابس أصلية من بره مصر، والطلب على واتساب.","areaServed":{"@type":"Country","name":"Egypt"},"currenciesAccepted":"EGP"},{"@type":"WebSite","name":"PicksBuy","url":"https://picksbuy.github.io/","inLanguage":"ar","publisher":{"@id":"https://picksbuy.github.io/#store"}}]}</script>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@400;600;700;800&family=El+Messiri:wght@500;600;700&family=Pacifico&family=Playfair+Display:ital,wght@1,600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<script>
+/* Windows has no country-flag emoji (it shows DE, NL...), so there we add a small flag font to the shop's own fonts.
+   Phones and Macs keep their own flags and never download it. Flags: Twemoji (CC-BY 4.0) */
+if(/Windows/i.test(navigator.userAgent)){ const st=document.createElement('style');
+  st.textContent=[['Cairo',400],['Cairo',600],['Cairo',700],['Cairo',800],['El Messiri',500],['El Messiri',600],['El Messiri',700],['Playfair Display',600]].map(([f,w])=>
+    `@font-face{font-family:"${f}";font-weight:${w};font-style:${f[0]==='P'?'italic':'normal'};font-display:block;src:url(/fonts/flags.woff2) format("woff2");unicode-range:U+1F1E6-1F1FF,U+1F3F4,U+E0062-E0063,U+E0065,U+E0067,U+E006C,U+E006E,U+E0073-E0074,U+E0077,U+E007F}`).join('');
+  document.head.appendChild(st); }
+</script>
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@400;600;700;800&family=El+Messiri:wght@500;600;700&family=Pacifico&family=Playfair+Display:ital,wght@1,600&display=swap"></noscript>
 <style>
 :root{
@@ -1481,7 +1489,7 @@ function fitText(cx,text,maxW,font,px,minPx){ let s=px; cx.font=font.replace('#'
 function pill(cx,x,y,w,h,fill){ rrect(cx,x,y,w,h,h/2); cx.fillStyle=fill; cx.fill(); }
 async function makeStory(p){
   toast('بيجهز الصورة…');
-  try{ await Promise.race([Promise.all(['800 50px Cairo','700 30px Cairo','400 60px Pacifico','48px Anton'].map(f=>document.fonts.load(f))),new Promise(r=>setTimeout(r,2500))]); }catch(e){}
+  try{ await Promise.race([Promise.all(['800 50px Cairo','700 30px Cairo','400 60px Pacifico','48px Anton'].map(f=>document.fonts.load(f)).concat(document.fonts.load('700 32px Cairo','🇩🇪'))),new Promise(r=>setTimeout(r,2500))]); }catch(e){}
   const W=1080,H=1350,M=56, cv=document.createElement('canvas'); cv.width=W; cv.height=H; const cx=cv.getContext('2d');
   const promo=isPromo(p), dark=promo, c=country(p.countryId), C=cur();
   const ink=dark?'#fff':'#1C1417', sub=dark?'#F2A493':'#A6303D', muted=dark?'#CDB6B1':'#76646A', chipBg=dark?'rgba(255,255,255,.10)':'rgba(28,20,23,.06)';
