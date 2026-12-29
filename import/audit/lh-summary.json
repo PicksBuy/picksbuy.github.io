@@ -1,39 +1,35 @@
 {
  "scores": {
-  "performance": 74,
+  "performance": 79,
   "accessibility": 100,
   "best-practices": 100,
   "seo": 100
  },
  "metrics": {
-  "first-contentful-paint": "1.9 s",
-  "largest-contentful-paint": "4.7 s",
-  "total-blocking-time": "150 ms",
-  "cumulative-layout-shift": "0.117",
-  "speed-index": "4.3 s",
-  "interactive": "4.7 s"
+  "first-contentful-paint": "2.3 s",
+  "largest-contentful-paint": "4.2 s",
+  "total-blocking-time": "180 ms",
+  "cumulative-layout-shift": "0",
+  "speed-index": "4.4 s",
+  "interactive": "4.6 s"
  },
  "cats": {
   "performance": [
    [
     "first-contentful-paint",
-    0.87
+    0.75
    ],
    [
     "largest-contentful-paint",
-    0.32
+    0.44
    ],
    [
     "total-blocking-time",
-    0.95
-   ],
-   [
-    "cumulative-layout-shift",
-    0.85
+    0.92
    ],
    [
     "speed-index",
-    0.76
+    0.74
    ]
   ],
   "accessibility": [],
@@ -44,85 +40,65 @@
  "failing": [
   {
    "id": "first-contentful-paint",
-   "score": 0.87,
+   "score": 0.75,
    "title": "First Contentful Paint",
-   "dv": "1.9 s",
+   "dv": "2.3 s",
    "items": []
   },
   {
    "id": "largest-contentful-paint",
-   "score": 0.32,
+   "score": 0.44,
    "title": "Largest Contentful Paint",
-   "dv": "4.7 s",
+   "dv": "4.2 s",
    "items": []
   },
   {
    "id": "speed-index",
-   "score": 0.76,
+   "score": 0.74,
    "title": "Speed Index",
-   "dv": "4.3 s",
+   "dv": "4.4 s",
    "items": []
   },
   {
    "id": "max-potential-fid",
-   "score": 0.84,
+   "score": 0.36,
    "title": "Max Potential First Input Delay",
-   "dv": "150 ms",
+   "dv": "300 ms",
    "items": []
   },
   {
-   "id": "cumulative-layout-shift",
-   "score": 0.85,
-   "title": "Cumulative Layout Shift",
-   "dv": "0.117",
-   "items": [
-    "{\"cumulativeLayoutShiftMainFrame\":0.11657180423728056,\"newEngineResultDiffered\":false}"
-   ]
-  },
-  {
    "id": "interactive",
-   "score": 0.8,
+   "score": 0.81,
    "title": "Time to Interactive",
-   "dv": "4.7 s",
+   "dv": "4.6 s",
    "items": []
   },
   {
    "id": "mainthread-work-breakdown",
    "score": 0,
    "title": "Minimize main-thread work",
-   "dv": "2.7 s",
+   "dv": "3.2 s",
    "items": [
-    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":1148.18}",
-    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":746.503999999997}",
-    "{\"group\":\"paintCompositeRender\",\"groupLabel\":\"Rendering\",\"duration\":421.1600000000047}",
-    "{\"group\":\"scriptEvaluation\",\"groupLabel\":\"Script Evaluation\",\"duration\":288.28400000000016}",
-    "{\"group\":\"parseHTML\",\"groupLabel\":\"Parse HTML & CSS\",\"duration\":65.28399999999996}",
-    "{\"group\":\"scriptParseCompile\",\"groupLabel\":\"Script Parsing & Compilation\",\"duration\":34.876000000000005}"
-   ]
-  },
-  {
-   "id": "layout-shifts",
-   "score": 0,
-   "title": "Avoid large layout shifts",
-   "dv": "3 layout shifts found",
-   "items": [
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"page-35-MAIN\",\"path\":\"1,HTML,1,BODY,3,MAIN\",\"selector\":\"body > main.wrap\",\"boundingRect\":{\"top\":201,\"bottom\":6469,\"left\":0,\"right\":412,\"width\":412,\"height\":6268},\"snippet\":\"<main class=\\\"wrap\\\">\",\"nodeLabel\":\"⚡\\nمتاح فوراً عندنا في مصر\\nمن غير ما يتطلب من بره · 36 منتج\\nشوفيهم ←\\n-58%\\nBATH & …\"},\"score\":0.1133650298896062,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"extra\":{\"type\":\"url\",\"value\":\"https://fonts.gstatic.com/s/elmessiri/v25/K2F0fZBRmr9vQ1pHEey6MoiAAgDwbWu1jw.woff2\"},\"cause\":\"Web font loaded\"}]}}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"page-42-DIV\",\"path\":\"1,HTML,1,BODY,3,MAIN,7,DIV\",\"selector\":\"body > main.wrap > div#brands\",\"boundingRect\":{\"top\":702,\"bottom\":857,\"left\":14,\"right\":398,\"width\":384,\"height\":155},\"snippet\":\"<div id=\\\"brands\\\">\",\"nodeLabel\":\"🏷️ تسوّقي بالبراند\\nكل البراندات (59) ←\\n57\\nBoots\\n26\\nNYX\\n19\\nVitabiotics\\n17\\nArabian …\"},\"score\":0.0032067743476743536,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"extra\":{\"type\":\"url\",\"value\":\"https://fonts.gstatic.com/s/elmessiri/v25/K2F0fZBRmr9vQ1pHEey6Mo2AAgDwbWs.woff2\"},\"cause\":\"Web font loaded\"}]}}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"page-43-::after\",\"path\":\"1,HTML,1,BODY,1,HEADER,0,DIV,2,DIV,2,BUTTON,0,::after\",\"selector\":\"div.wrap > div.tools > button#reqBtn > ::after\",\"boundingRect\":{\"top\":132,\"bottom\":177,\"left\":-65,\"right\":-1,\"width\":65,\"height\":45},\"snippet\":\"<::after>\",\"nodeLabel\":\"div.wrap > div.tools > button#reqBtn > ::after\"},\"score\":0.0002380137159829414}"
+    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":1125.9119999999996}",
+    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":1042.687999999996}",
+    "{\"group\":\"paintCompositeRender\",\"groupLabel\":\"Rendering\",\"duration\":536.41200000001}",
+    "{\"group\":\"scriptEvaluation\",\"groupLabel\":\"Script Evaluation\",\"duration\":385.78800000000115}",
+    "{\"group\":\"parseHTML\",\"groupLabel\":\"Parse HTML & CSS\",\"duration\":101.628}",
+    "{\"group\":\"scriptParseCompile\",\"groupLabel\":\"Script Parsing & Compilation\",\"duration\":37.428}"
    ]
   },
   {
    "id": "uses-long-cache-ttl",
    "score": 0.5,
    "title": "Serve static assets with an efficient cache policy",
-   "dv": "43 resources found",
+   "dv": "57 resources found",
    "items": [
-    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":47748,\"wastedBytes\":43769}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/bbw/bbw-candles.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":43677,\"wastedBytes\":40037.25}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":36089,\"wastedBytes\":33081.58333333333}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":35631,\"wastedBytes\":32661.75}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/biotin.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":30433,\"wastedBytes\":27896.916666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5mvmn-ivzcvq.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":27248,\"wastedBytes\":24977.333333333332}"
+    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":57797,\"wastedBytes\":52980.58333333333}",
+    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":47788,\"wastedBytes\":43805.666666666664}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":36128,\"wastedBytes\":33117.33333333333}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":35764,\"wastedBytes\":32783.666666666664}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-la.woff2\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":33421,\"wastedBytes\":30635.916666666664}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-ar.woff2\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":28716,\"wastedBytes\":26323}"
    ]
   },
   {
@@ -131,26 +107,26 @@
    "title": "Minify JavaScript",
    "dv": "Est savings of 5 KiB",
    "items": [
-    "{\"url\":\"inline: \\nconst SB_URL = \\\"https://iozwfbafomkwlh…\",\"totalBytes\":48635,\"wastedBytes\":4975,\"wastedPercent\":10.2294074470335}"
+    "{\"url\":\"inline: \\nconst SB_URL = \\\"https://iozwfbafomkwlh…\",\"totalBytes\":48703,\"wastedBytes\":4986,\"wastedPercent\":10.237504650874364}"
    ]
   },
   {
    "id": "unused-css-rules",
    "score": 0.5,
    "title": "Reduce unused CSS",
-   "dv": "Est savings of 11 KiB",
+   "dv": "Est savings of 12 KiB",
    "items": [
-    "{\"url\":\":root{\\n  --bg:#F7F2F0; --card:#fff; --ink:#1C1417; --muted:#7D6F72; --line:#ECDFDB; --soft:#F4E6E2; … } …\",\"wastedBytes\":11676,\"wastedPercent\":65.54634693115044,\"totalBytes\":17813}"
+    "{\"url\":\"/* the shop's fonts are served from the shop itself: faster first screen, no jump when they arrive …\",\"wastedBytes\":12240,\"wastedPercent\":66.54352608938365,\"totalBytes\":18394}"
    ]
   },
   {
    "id": "unused-javascript",
    "score": 0,
    "title": "Reduce unused JavaScript",
-   "dv": "Est savings of 67 KiB",
+   "dv": "Est savings of 73 KiB",
    "items": [
-    "{\"url\":\"https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js\",\"totalBytes\":48300,\"wastedBytes\":35402,\"wastedPercent\":73.29626802643048}",
-    "{\"url\":\"https://picksbuy.github.io/\",\"totalBytes\":48635,\"wastedBytes\":33189,\"wastedPercent\":68.24187307945908}"
+    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"totalBytes\":57460,\"wastedBytes\":42116,\"wastedPercent\":73.29626802643048}",
+    "{\"url\":\"https://picksbuy.github.io/\",\"totalBytes\":48703,\"wastedBytes\":33133,\"wastedPercent\":68.03112985241225}"
    ]
   },
   {
@@ -166,14 +142,14 @@
    "id": "uses-responsive-images",
    "score": 0,
    "title": "Properly size images",
-   "dv": "Est savings of 413 KiB",
+   "dv": "Est savings of 203 KiB",
    "items": [
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-45-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,9,DIV,7,BUTTON,0,SPAN,0,IMG\",\"selector\":\"div#cats > button.ctile > span.ti > img.ld\",\"boundingRect\":{\"top\":909,\"bottom\":1004,\"left\":-282,\"right\":-206,\"width\":76,\"height\":95},\"snippet\":\"<img src=\\\"img/t/biotin.webp\\\" data-full=\\\"img/biotin.jpg\\\" loading=\\\"lazy\\\" alt=\\\"\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"div#cats > button.ctile > span.ti > img.ld\"},\"url\":\"https://picksbuy.github.io/img/t/biotin.webp\",\"totalBytes\":30260,\"wastedBytes\":28553,\"wastedPercent\":94.359375}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-53-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,5,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":1879,\"bottom\":2104,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxg92oay-crrj59.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Mivolis Vitamin B Komplex\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Mivolis Vitamin B Komplex\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"totalBytes\":35928,\"wastedBytes\":28379,\"wastedPercent\":78.98802736602053}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-25-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,7,DIV,1,DIV,2,BUTTON,0,DIV,0,IMG\",\"selector\":\"div.rail > button.ctile > div.ti > img.ld\",\"boundingRect\":{\"top\":747,\"bottom\":830,\"left\":140,\"right\":216,\"width\":76,\"height\":83},\"snippet\":\"<img src=\\\"https://boots.scene7.com/is/image/Boots/10077556?wid=480\\\" data-full=\\\"https://boots.scene7.com/is/image/Boots/10077556?wid=900\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Vitabiotics\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Vitabiotics\"},\"url\":\"https://boots.scene7.com/is/image/Boots/10077556?wid=480\",\"totalBytes\":25987,\"wastedBytes\":23983,\"wastedPercent\":92.28997046615581}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-53-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,5,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":1878,\"bottom\":2103,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxg92oay-crrj59.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Mivolis Vitamin B Komplex\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Mivolis Vitamin B Komplex\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"totalBytes\":35928,\"wastedBytes\":28379,\"wastedPercent\":78.98802736602053}",
     "{\"node\":{\"type\":\"node\",\"lhId\":\"1-58-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,10,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2976,\"bottom\":3202,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxf5sfoe-pcyv9z.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Maybelline New York Superstay Matte Ink\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Maybelline New York Superstay Matte Ink\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"totalBytes\":35470,\"wastedBytes\":23798,\"wastedPercent\":67.09375}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-41-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,9,DIV,3,BUTTON,0,SPAN,0,IMG\",\"selector\":\"div#cats > button.ctile > span.ti > img.ld\",\"boundingRect\":{\"top\":909,\"bottom\":1004,\"left\":62,\"right\":138,\"width\":76,\"height\":95},\"snippet\":\"<img src=\\\"img/t/mamaearth.webp\\\" data-full=\\\"img/mamaearth.jpg\\\" loading=\\\"lazy\\\" alt=\\\"\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"div#cats > button.ctile > span.ti > img.ld\"},\"url\":\"https://picksbuy.github.io/img/t/mamaearth.webp\",\"totalBytes\":23682,\"wastedBytes\":22346,\"wastedPercent\":94.359375}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-21-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,4,DIV,1,DIV,10,DIV,0,DIV,0,IMG\",\"selector\":\"div.mrail > div.mini > div.im > img.ld\",\"boundingRect\":{\"top\":293,\"bottom\":453,\"left\":-1110,\"right\":-982,\"width\":128,\"height\":160},\"snippet\":\"<img src=\\\"img/t/balea-urea.webp\\\" data-full=\\\"img/balea-urea.jpg\\\" loading=\\\"lazy\\\" alt=\\\"Balea Urea 5% Hand Cream\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Balea Urea 5% Hand Cream\"},\"url\":\"https://picksbuy.github.io/img/t/balea-urea.webp\",\"totalBytes\":23180,\"wastedBytes\":19471,\"wastedPercent\":84}"
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-59-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,11,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2976,\"bottom\":3202,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxf5q1zs-hpztpj.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Maybelline New York Superstay Matte Ink\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Maybelline New York Superstay Matte Ink\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5q1zs-hpztpj.webp\",\"totalBytes\":24932,\"wastedBytes\":16549,\"wastedPercent\":66.37711947242893}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-52-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,4,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":1878,\"bottom\":2103,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/bbw/car-refill/mahogany-teakwood.webp\\\" data-full=\\\"img/bbw/car-refill/mahogany-teakwood.jpg\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Bath &amp; Body Works Car Fragrance Refill (معطر عربية)\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Bath & Body Works Car Fragrance Refill (معطر عربية)\"},\"url\":\"https://picksbuy.github.io/img/t/bbw/car-refill/mahogany-teakwood.webp\",\"totalBytes\":24630,\"wastedBytes\":16487,\"wastedPercent\":66.9375}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-18-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,4,DIV,1,DIV,7,DIV,0,DIV,0,IMG\",\"selector\":\"div.mrail > div.mini > div.im > img.ld\",\"boundingRect\":{\"top\":291,\"bottom\":451,\"left\":-696,\"right\":-568,\"width\":128,\"height\":160},\"snippet\":\"<img src=\\\"img/t/st/p_mwotx49f-zngym0.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" alt=\\\"Degree Shower Clean Antiperspirant Deodorant Stick 14g\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Degree Shower Clean Antiperspirant Deodorant Stick 14g\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mwotx49f-zngym0.webp\",\"totalBytes\":18732,\"wastedBytes\":16334,\"wastedPercent\":87.19921875}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-50-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,2,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":1486,\"bottom\":1712,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/bbw/travel-body-cream/japanese-cherry-blossom.webp\\\" data-full=\\\"img/bbw/travel-body-cream/japanese-cherry-blossom.jpg\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Bath &amp; Body Works Travel Size Ultimate Hydration Body Cream (كريم جسم)\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Bath & Body Works Travel Size Ultimate Hydration Body Cream (كريم جسم)\"},\"url\":\"https://picksbuy.github.io/img/t/bbw/travel-body-cream/japanese-cherry-blossom.webp\",\"totalBytes\":17554,\"wastedBytes\":11750,\"wastedPercent\":66.9375}"
    ]
   },
   {
@@ -189,24 +165,14 @@
    "id": "cache-insight",
    "score": 0,
    "title": "Use efficient cache lifetimes",
-   "dv": "Est savings of 631 KiB",
+   "dv": "Est savings of 607 KiB",
    "items": [
-    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"cacheLifetimeMs\":600000,\"totalBytes\":47748,\"wastedBytes\":43769}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/bbw/bbw-candles.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":43677,\"wastedBytes\":40037.25}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":36089,\"wastedBytes\":33081.58333333333}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":35631,\"wastedBytes\":32661.75}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/biotin.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":30433,\"wastedBytes\":27896.916666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5mvmn-ivzcvq.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":27248,\"wastedBytes\":24977.333333333332}"
-   ]
-  },
-  {
-   "id": "cls-culprits-insight",
-   "score": 0,
-   "title": "Layout shift culprits",
-   "dv": "",
-   "items": [
-    "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"subItemsHeading\":{\"key\":\"extra\"},\"label\":\"Element\"},{\"key\":\"score\",\"valueType\":\"numeric\",\"subItemsHeading\":{\"key\":\"cause\",\"valueType\":\"text\"},\"granularity\":0.001,\"label\":\"Layout shift score\"}],\"items\":[{\"node\":{\"type\":\"text\",\"value\":\"Total\"},\"score\":0.11657180423728056},{\"node\":{\"type\":\"node\",\"lhId\":\"page-35-MAIN\",\"path\":\"1,HTML,1,BODY,3,MAIN\",\"selector\":\"body > main.wrap\",\"boundingRect\":{\"top\":201,\"bottom\":6469,\"left\":0,\"right\":412,\"width\":412,\"height\":6268},\"snippet\":\"<main class=\\\"wrap\\\">\",\"nodeLabel\":\"⚡\\nمتاح فوراً عندنا في مصر\\nمن غير ما يتطلب من بره · 36 منتج\\nشوفيهم ←\\n-58%\\nBATH & …\"},\"score\":0.1133650298896062,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"extra\":{\"type\":\"url\",\"value\":\"https://fonts.gstatic.com/s/elmessiri/v25/K2F0fZBRmr9vQ1pHEey6MoiAAgDwbWu1jw.woff2\"},\"cause\":\"Web font\"}]}},{\"node\":{\"type\":\"node\",\"lhId\":\"page-42-DIV\",\"path\":\"1,HTML,1,BODY,3,MAIN,7,DIV\",\"selector\":\"body > main.wrap > div#brands\",\"boundingRect\":{\"top\":702,\"bottom\":857,\"left\":14,\"right\":398,\"width\":384,\"height\":155},\"snippet\":\"<div id=\\\"brands\\\">\",\"nodeLabel\":\"🏷️ تسوّقي بالبراند\\nكل البراندات (59) ←\\n57\\nBoots\\n26\\nNYX\\n19\\nVitabiotics",
-    "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"subItemsHeading\":{\"key\":\"extra\"},\"label\":\"Element\"},{\"key\":\"score\",\"valueType\":\"numeric\",\"subItemsHeading\":{\"key\":\"cause\",\"valueType\":\"text\"},\"granularity\":0.001,\"label\":\"Layout shift score\"}],\"items\":[{\"node\":{\"type\":\"text\",\"value\":\"Total\"},\"score\":0.0002380137159829414},{\"node\":{\"type\":\"node\",\"lhId\":\"page-43-::after\",\"path\":\"1,HTML,1,BODY,1,HEADER,0,DIV,2,DIV,2,BUTTON,0,::after\",\"selector\":\"div.wrap > div.tools > button#reqBtn > ::after\",\"boundingRect\":{\"top\":132,\"bottom\":177,\"left\":-65,\"right\":-1,\"width\":65,\"height\":45},\"snippet\":\"<::after>\",\"nodeLabel\":\"div.wrap > div.tools > button#reqBtn > ::after\"},\"score\":0.0002380137159829414}]}"
+    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"cacheLifetimeMs\":600000,\"totalBytes\":57797,\"wastedBytes\":52980.58333333333}",
+    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"cacheLifetimeMs\":600000,\"totalBytes\":47788,\"wastedBytes\":43805.666666666664}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":36128,\"wastedBytes\":33117.33333333333}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":35764,\"wastedBytes\":32783.666666666664}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-la.woff2\",\"cacheLifetimeMs\":600000,\"totalBytes\":33421,\"wastedBytes\":30635.916666666664}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-ar.woff2\",\"cacheLifetimeMs\":600000,\"totalBytes\":28716,\"wastedBytes\":26323}"
    ]
   },
   {
@@ -215,21 +181,21 @@
    "title": "Forced reflow",
    "dv": "",
    "items": [
-    "{\"type\":\"table\",\"headings\":[{\"key\":\"source\",\"valueType\":\"source-location\",\"label\":\"Source\"},{\"key\":\"reflowTime\",\"valueType\":\"ms\",\"granularity\":1,\"label\":\"Total reflow time\"}],\"items\":[{\"source\":{\"type\":\"source-location\",\"url\":\"https://picksbuy.github.io/\",\"urlProvider\":\"network\",\"line\":1044,\"column\":87},\"reflowTime\":43.145}]}"
+    "{\"type\":\"table\",\"headings\":[{\"key\":\"source\",\"valueType\":\"source-location\",\"label\":\"Source\"},{\"key\":\"reflowTime\",\"valueType\":\"ms\",\"granularity\":1,\"label\":\"Total reflow time\"}],\"items\":[{\"source\":{\"type\":\"source-location\",\"url\":\"https://picksbuy.github.io/\",\"urlProvider\":\"network\",\"line\":1053,\"column\":87},\"reflowTime\":145.784}]}"
    ]
   },
   {
    "id": "image-delivery-insight",
    "score": 0,
    "title": "Improve image delivery",
-   "dv": "Est savings of 619 KiB",
+   "dv": "Est savings of 350 KiB",
    "items": [
-    "{\"url\":\"https://picksbuy.github.io/img/t/bbw/bbw-candles.webp\",\"totalBytes\":43494,\"wastedBytes\":42693,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x700) for its displayed dimensions (76x95). Use responsive images to reduce the image download size.\",\"wastedBytes\":42693}]}}",
     "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"totalBytes\":47586,\"wastedBytes\":35690,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (720x1280) for its displayed dimensions (360x640). Use responsive images to reduce the image download size.\",\"wastedBytes\":35690}]}}",
     "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"totalBytes\":35928,\"wastedBytes\":33908,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x877) for its displayed dimensions (133x208). Use responsive images to reduce the image download size.\",\"wastedBytes\":33908}]}}",
     "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"totalBytes\":35470,\"wastedBytes\":32504,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x560) for its displayed dimensions (162x162). Use responsive images to reduce the image download size.\",\"wastedBytes\":32504}]}}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/biotin.webp\",\"totalBytes\":30260,\"wastedBytes\":29703,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x700) for its displayed dimensions (76x95). Use responsive images to reduce the image download size.\",\"wastedBytes\":29703}]}}",
-    "{\"url\":\"https://boots.scene7.com/is/image/Boots/10077556?wid=480\",\"totalBytes\":25987,\"wastedBytes\":25336,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (480x522) for its displayed dimensions (76x83). Use responsive images to reduce the image download size.\",\"wastedBytes\":25336}]}}"
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5q1zs-hpztpj.webp\",\"totalBytes\":24932,\"wastedBytes\":22802,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (554x554) for its displayed dimensions (162x162). Use responsive images to reduce the image download size.\",\"wastedBytes\":22802}]}}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/bbw/car-refill/mahogany-teakwood.webp\",\"totalBytes\":24630,\"wastedBytes\":21971,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x700) for its displayed dimensions (184x230). Use responsive images to reduce the image download size.\",\"wastedBytes\":21971}]}}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mwotx49f-zngym0.webp\",\"totalBytes\":18732,\"wastedBytes\":17974,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x700) for its displayed dimensions (113x141). Use responsive images to reduce the image download size.\",\"wastedBytes\":17974}]}}"
    ]
   },
   {
@@ -238,7 +204,7 @@
    "title": "LCP request discovery",
    "dv": "",
    "items": [
-    "{\"type\":\"checklist\",\"items\":{\"priorityHinted\":{\"label\":\"fetchpriority=high should be applied\",\"value\":false},\"requestDiscoverable\":{\"label\":\"Request is discoverable in initial document\",\"value\":false},\"eagerlyLoaded\":{\"label\":\"lazy load not applied\",\"value\":false}}}"
+    "{\"type\":\"checklist\",\"items\":{\"priorityHinted\":{\"label\":\"fetchpriority=high applied\",\"value\":true},\"requestDiscoverable\":{\"label\":\"Request is discoverable in initial document\",\"value\":false},\"eagerlyLoaded\":{\"label\":\"lazy load not applied\",\"value\":true}}}"
    ]
   },
   {
@@ -247,7 +213,7 @@
    "title": "Network dependency tree",
    "dv": "",
    "items": [
-    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"65B367E3D5AC4D62E148687E2BA0F549\":{\"url\":\"https://picksbuy.github.io/\",\"navStartToEndTime\":91,\"transferSize\":72695,\"isLongest\":true,\"children\":{\"3921.5\":{\"url\":\"https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js\",\"navStartToEndTime\":100,\"transferSize\":49045,\"isLongest\":true,\"children\":{\"3921.286\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/release_expired\",\"navStartToEndTime\":1006,\"transferSize\":683,\"isLongest\":true,\"children\":{}},\"3921.287\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/push_ready\",\"navStartToEndTime\":936,\"transferSize\":685,\"children\":{}}}},\"3921.6\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/countries?select=*\",\"navStartToEndTime\":661,\"transferSize\":1070,\"children\":{}},\"3921.10\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/pb_version\",\"navStartToEndTime\":643,\"transferSize\":684,\"children\":{}},\"3921.8\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/products?select=*\",\"navStartToEndTime\":463,\"transferSize\":34224,\"children\":{}},\"3921.9\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/settings?sele",
+    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"1A444EDAC3EB7C37F861E260CB5126FD\":{\"url\":\"https://picksbuy.github.io/\",\"navStartToEndTime\":80,\"transferSize\":73122,\"isLongest\":true,\"children\":{\"4233.6\":{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"navStartToEndTime\":93,\"transferSize\":57797,\"isLongest\":true,\"children\":{\"4233.257\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/release_expired\",\"navStartToEndTime\":1001,\"transferSize\":679,\"isLongest\":true,\"children\":{}},\"4233.258\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/push_ready\",\"navStartToEndTime\":993,\"transferSize\":685,\"children\":{}}}},\"4233.9\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/products?select=*\",\"navStartToEndTime\":565,\"transferSize\":34268,\"children\":{}},\"4233.11\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/pb_version\",\"navStartToEndTime\":461,\"transferSize\":681,\"children\":{}},\"4233.10\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/settings?select=data&id=eq.1\",\"navStartToEndTime\":447,\"transferSize\":6988,\"children\":{}},\"4233.8\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/categories?select=*\",\"navStartTo",
     "{\"type\":\"list-section\",\"title\":\"Preconnected origins\",\"description\":\"[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.\",\"value\":{\"type\":\"text\",\"value\":\"no origins were preconnected\"}}",
     "{\"type\":\"list-section\",\"title\":\"Preconnect candidates\",\"description\":\"Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.\",\"value\":{\"type\":\"text\",\"value\":\"No additional origins are good candidates for preconnecting\"}}"
    ]

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T20:04:59.031Z",
+ "at": "2026-12-29T20:13:51.124Z",
  "data": {
   "version": "2",
   "nProducts": 240,
@@ -106,22 +106,22 @@
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-nude-beige.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-peekaboo-neutral.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-pale-pink.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-touch-up-taupe.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-dash-of-cocoa.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-ducking-clear.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-subtle-touch.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-nude-flip.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-touch-up-taupe.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-swollen-spice.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-syringe-sienna.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-fill-em-in.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-swollen-spice.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-subtle-touch.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-than-u.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-cup.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-deserve-butta.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-all-butta-d-up.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-match.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-ballin.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-biscuit.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-do-butta.jpg"
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-do-butta.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-cup.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-all-butta-d-up.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-than-u.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-ballin.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-match.jpg"
    ],
    "heaviest": [
     "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg",
@@ -145,24 +145,26 @@
   }
  },
  "home": {
-  "tDom": 998,
-  "tCards": 1148,
+  "tDom": 603,
+  "tCards": 808,
   "cards": 24,
   "overlays": [],
   "brokenImgs": [],
   "imgCount": 279,
-  "domNodes": 3378,
+  "domNodes": 3375,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
    "btnNoName": [],
    "inputsNoLabel": [],
-   "smallTargets": []
+   "smallTargets": [
+    "lmore:109x32"
+   ]
   },
   "perf": {
-   "fcp": 623,
-   "load": 1134,
-   "transferKB": 910,
+   "fcp": 383,
+   "load": 677,
+   "transferKB": 927,
    "requests": 250,
    "slow": []
   },
@@ -171,25 +173,27 @@
   "bigResponses": []
  },
  "product_sized": {
-  "tDom": 281,
-  "tCards": 397,
+  "tDom": 421,
+  "tCards": 498,
   "id": "nyx-slim-lip-liner",
   "sheet": true,
   "btn": "اختاري الدرجة الأول",
   "brokenImgs": [],
   "imgCount": 298,
-  "domNodes": 3485,
+  "domNodes": 3482,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
    "btnNoName": [],
    "inputsNoLabel": [],
-   "smallTargets": []
+   "smallTargets": [
+    "lmore:109x32"
+   ]
   },
   "perf": {
-   "fcp": 71,
-   "load": 340,
-   "transferKB": 1020,
+   "fcp": 135,
+   "load": 436,
+   "transferKB": 1015,
    "requests": 250,
    "slow": []
   },
@@ -198,24 +202,26 @@
   "bigResponses": []
  },
  "product_plain": {
-  "tDom": 249,
-  "tCards": 441,
+  "tDom": 229,
+  "tCards": 412,
   "id": "bf-mamaearth",
   "btn": "🛒 أضف للسلة 350 L.E",
   "brokenImgs": [],
   "imgCount": 284,
-  "domNodes": 3431,
+  "domNodes": 3428,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
    "btnNoName": [],
    "inputsNoLabel": [],
-   "smallTargets": []
+   "smallTargets": [
+    "lmore:109x32"
+   ]
   },
   "perf": {
-   "fcp": 101,
-   "load": 378,
-   "transferKB": 1095,
+   "fcp": 264,
+   "load": 351,
+   "transferKB": 1109,
    "requests": 250,
    "slow": []
   },
@@ -224,12 +230,12 @@
   "bigResponses": []
  },
  "germany": {
-  "tDom": 253,
-  "tCards": 458,
+  "tDom": 152,
+  "tCards": 386,
   "cards": 24,
   "brokenImgs": [],
   "imgCount": 48,
-  "domNodes": 638,
+  "domNodes": 635,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -238,10 +244,10 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 223,
-   "load": 542,
-   "transferKB": 599,
-   "requests": 48,
+   "fcp": 379,
+   "load": 419,
+   "transferKB": 836,
+   "requests": 66,
    "slow": []
   },
   "errors": [],
@@ -249,22 +255,24 @@
   "bigResponses": []
  },
  "offers": {
-  "tDom": 236,
-  "tCards": 279,
+  "tDom": 223,
+  "tCards": 574,
   "brokenImgs": [],
   "imgCount": 278,
-  "domNodes": 3361,
+  "domNodes": 3358,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
    "btnNoName": [],
    "inputsNoLabel": [],
-   "smallTargets": []
+   "smallTargets": [
+    "lmore:109x32"
+   ]
   },
   "perf": {
-   "fcp": 67,
-   "load": 320,
-   "transferKB": 918,
+   "fcp": 261,
+   "load": 554,
+   "transferKB": 868,
    "requests": 250,
    "slow": []
   },
@@ -273,22 +281,24 @@
   "bigResponses": []
  },
  "howto": {
-  "tDom": 303,
-  "tCards": 513,
+  "tDom": 181,
+  "tCards": 355,
   "brokenImgs": [],
   "imgCount": 278,
-  "domNodes": 3361,
+  "domNodes": 3358,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
    "btnNoName": [],
    "inputsNoLabel": [],
-   "smallTargets": []
+   "smallTargets": [
+    "lmore:109x32"
+   ]
   },
   "perf": {
-   "fcp": 279,
-   "load": 577,
-   "transferKB": 4117,
+   "fcp": 316,
+   "load": 251,
+   "transferKB": 4112,
    "requests": 250,
    "slow": []
   },
