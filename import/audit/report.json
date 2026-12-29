@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T20:27:36.184Z",
+ "at": "2026-12-29T20:30:51.632Z",
  "data": {
   "version": "2",
   "nProducts": 240,
@@ -123,8 +123,8 @@
   }
  },
  "home": {
-  "tDom": 160,
-  "tCards": 571,
+  "tDom": 290,
+  "tCards": 523,
   "cards": 12,
   "overlays": [],
   "brokenImgs": [],
@@ -142,8 +142,8 @@
    ]
   },
   "perf": {
-   "fcp": 401,
-   "load": 377,
+   "fcp": 529,
+   "load": 641,
    "transferKB": 815,
    "requests": 250,
    "slow": []
@@ -153,8 +153,8 @@
   "bigResponses": []
  },
  "product_sized": {
-  "tDom": 76,
-  "tCards": 367,
+  "tDom": 82,
+  "tCards": 219,
   "id": "nyx-slim-lip-liner",
   "sheet": true,
   "btn": "اختاري الدرجة الأول",
@@ -169,12 +169,36 @@
    ],
    "inputsNoLabel": [],
    "smallTargets": [
-    "lmore:109x32"
+    "lmore:109x32",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31",
+    "fav :31x31"
    ]
   },
   "perf": {
-   "fcp": 123,
-   "load": 101,
+   "fcp": 116,
+   "load": 105,
    "transferKB": 903,
    "requests": 250,
    "slow": []
@@ -184,8 +208,8 @@
   "bigResponses": []
  },
  "product_plain": {
-  "tDom": 72,
-  "tCards": 297,
+  "tDom": 106,
+  "tCards": 288,
   "id": "bf-mamaearth",
   "btn": "🛒 أضف للسلة 350 L.E",
   "brokenImgs": [],
@@ -203,8 +227,8 @@
    ]
   },
   "perf": {
-   "fcp": 112,
-   "load": 95,
+   "fcp": 130,
+   "load": 414,
    "transferKB": 997,
    "requests": 250,
    "slow": []
@@ -214,12 +238,12 @@
   "bigResponses": []
  },
  "germany": {
-  "tDom": 152,
-  "tCards": 409,
+  "tDom": 180,
+  "tCards": 418,
   "cards": 12,
   "brokenImgs": [],
-  "imgCount": 48,
-  "domNodes": 635,
+  "imgCount": 49,
+  "domNodes": 639,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -230,10 +254,10 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 276,
+   "fcp": 289,
    "load": 549,
-   "transferKB": 708,
-   "requests": 68,
+   "transferKB": 715,
+   "requests": 69,
    "slow": []
   },
   "errors": [],
@@ -241,8 +265,8 @@
   "bigResponses": []
  },
  "offers": {
-  "tDom": 79,
-  "tCards": 302,
+  "tDom": 53,
+  "tCards": 180,
   "brokenImgs": [],
   "imgCount": 278,
   "domNodes": 3358,
@@ -258,8 +282,8 @@
    ]
   },
   "perf": {
-   "fcp": 119,
-   "load": 255,
+   "fcp": 159,
+   "load": 175,
    "transferKB": 788,
    "requests": 250,
    "slow": []
@@ -269,8 +293,8 @@
   "bigResponses": []
  },
  "howto": {
-  "tDom": 65,
-  "tCards": 319,
+  "tDom": 57,
+  "tCards": 185,
   "brokenImgs": [],
   "imgCount": 278,
   "domNodes": 3358,
@@ -286,8 +310,8 @@
    ]
   },
   "perf": {
-   "fcp": 127,
-   "load": 103,
+   "fcp": 97,
+   "load": 80,
    "transferKB": 4000,
    "requests": 250,
    "slow": []

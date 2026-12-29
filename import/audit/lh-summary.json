@@ -1,31 +1,27 @@
 {
  "scores": {
-  "performance": 85,
+  "performance": 91,
   "accessibility": 100,
   "best-practices": 100,
   "seo": 100
  },
  "metrics": {
-  "first-contentful-paint": "1.6 s",
-  "largest-contentful-paint": "3.4 s",
-  "total-blocking-time": "240 ms",
-  "cumulative-layout-shift": "0",
+  "first-contentful-paint": "1.7 s",
+  "largest-contentful-paint": "3.2 s",
+  "total-blocking-time": "20 ms",
+  "cumulative-layout-shift": "0.004",
   "speed-index": "3.6 s",
-  "interactive": "4.7 s"
+  "interactive": "4.6 s"
  },
  "cats": {
   "performance": [
    [
     "first-contentful-paint",
-    0.95
+    0.92
    ],
    [
     "largest-contentful-paint",
-    0.67
-   ],
-   [
-    "total-blocking-time",
-    0.85
+    0.73
    ],
    [
     "speed-index",
@@ -40,9 +36,9 @@
  "failing": [
   {
    "id": "largest-contentful-paint",
-   "score": 0.67,
+   "score": 0.73,
    "title": "Largest Contentful Paint",
-   "dv": "3.4 s",
+   "dv": "3.2 s",
    "items": []
   },
   {
@@ -53,38 +49,24 @@
    "items": []
   },
   {
-   "id": "total-blocking-time",
-   "score": 0.85,
-   "title": "Total Blocking Time",
-   "dv": "240 ms",
-   "items": []
-  },
-  {
-   "id": "max-potential-fid",
-   "score": 0.57,
-   "title": "Max Potential First Input Delay",
-   "dv": "230 ms",
-   "items": []
-  },
-  {
    "id": "interactive",
-   "score": 0.8,
+   "score": 0.81,
    "title": "Time to Interactive",
-   "dv": "4.7 s",
+   "dv": "4.6 s",
    "items": []
   },
   {
    "id": "mainthread-work-breakdown",
-   "score": 0,
+   "score": 0.5,
    "title": "Minimize main-thread work",
-   "dv": "3.0 s",
+   "dv": "2.1 s",
    "items": [
-    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":1050.3879999999995}",
-    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":938.8239999999955}",
-    "{\"group\":\"scriptEvaluation\",\"groupLabel\":\"Script Evaluation\",\"duration\":467.3960000000015}",
-    "{\"group\":\"paintCompositeRender\",\"groupLabel\":\"Rendering\",\"duration\":415.1280000000006}",
-    "{\"group\":\"parseHTML\",\"groupLabel\":\"Parse HTML & CSS\",\"duration\":72.396}",
-    "{\"group\":\"scriptParseCompile\",\"groupLabel\":\"Script Parsing & Compilation\",\"duration\":43.492000000000004}"
+    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":812.2759999999901}",
+    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":644.7519999999997}",
+    "{\"group\":\"paintCompositeRender\",\"groupLabel\":\"Rendering\",\"duration\":334.75600000000117}",
+    "{\"group\":\"scriptEvaluation\",\"groupLabel\":\"Script Evaluation\",\"duration\":258.0840000000001}",
+    "{\"group\":\"parseHTML\",\"groupLabel\":\"Parse HTML & CSS\",\"duration\":43.01199999999998}",
+    "{\"group\":\"scriptParseCompile\",\"groupLabel\":\"Script Parsing & Compilation\",\"duration\":25.060000000000002}"
    ]
   },
   {
@@ -93,12 +75,12 @@
    "title": "Serve static assets with an efficient cache policy",
    "dv": "56 resources found",
    "items": [
-    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":57827,\"wastedBytes\":53008.08333333333}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":36248,\"wastedBytes\":33227.33333333333}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":35727,\"wastedBytes\":32749.75}",
-    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-la.woff2\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":33415,\"wastedBytes\":30630.416666666664}",
-    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-ar.woff2\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":28641,\"wastedBytes\":26254.25}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5q1zs-hpztpj.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":25159,\"wastedBytes\":23062.416666666664}"
+    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":57659,\"wastedBytes\":52854.08333333333}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":36138,\"wastedBytes\":33126.5}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":35630,\"wastedBytes\":32660.833333333332}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-la.woff2\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":33435,\"wastedBytes\":30648.75}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-ar.woff2\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":28697,\"wastedBytes\":26305.583333333332}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5q1zs-hpztpj.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":25313,\"wastedBytes\":23203.583333333332}"
    ]
   },
   {
@@ -135,9 +117,9 @@
    "title": "Properly size images",
    "dv": "Est savings of 202 KiB",
    "items": [
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-53-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,5,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":1878,\"bottom\":2103,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxg92oay-crrj59.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Mivolis Vitamin B Komplex\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Mivolis Vitamin B Komplex\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"totalBytes\":35928,\"wastedBytes\":28379,\"wastedPercent\":78.98802736602053}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-58-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,10,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2976,\"bottom\":3202,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxf5sfoe-pcyv9z.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Maybelline New York Superstay Matte Ink\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Maybelline New York Superstay Matte Ink\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"totalBytes\":35470,\"wastedBytes\":23798,\"wastedPercent\":67.09375}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-59-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,11,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2976,\"bottom\":3202,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxf5q1zs-hpztpj.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Maybelline New York Superstay Matte Ink\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Maybelline New York Superstay Matte Ink\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5q1zs-hpztpj.webp\",\"totalBytes\":24932,\"wastedBytes\":16549,\"wastedPercent\":66.37711947242893}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-53-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,5,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":1878,\"bottom\":2103,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxg92oay-crrj59.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Mivolis Vitamin B Komplex (60 كبسولة)\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Mivolis Vitamin B Komplex (60 كبسولة)\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"totalBytes\":35928,\"wastedBytes\":28379,\"wastedPercent\":78.98802736602053}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-58-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,10,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2998,\"bottom\":3223,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxf5sfoe-pcyv9z.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Maybelline New York Superstay Matte Ink - Voyager\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Maybelline New York Superstay Matte Ink - Voyager\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"totalBytes\":35470,\"wastedBytes\":23798,\"wastedPercent\":67.09375}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-59-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,11,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2998,\"bottom\":3223,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxf5q1zs-hpztpj.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Maybelline New York Superstay Matte Ink - Seductress\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Maybelline New York Superstay Matte Ink - Seductress\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5q1zs-hpztpj.webp\",\"totalBytes\":24932,\"wastedBytes\":16549,\"wastedPercent\":66.37711947242893}",
     "{\"node\":{\"type\":\"node\",\"lhId\":\"1-52-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,4,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":1878,\"bottom\":2103,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/bbw/car-refill/mahogany-teakwood.webp\\\" data-full=\\\"img/bbw/car-refill/mahogany-teakwood.jpg\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Bath &amp; Body Works Car Fragrance Refill (معطر عربية)\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Bath & Body Works Car Fragrance Refill (معطر عربية)\"},\"url\":\"https://picksbuy.github.io/img/t/bbw/car-refill/mahogany-teakwood.webp\",\"totalBytes\":24630,\"wastedBytes\":16487,\"wastedPercent\":66.9375}",
     "{\"node\":{\"type\":\"node\",\"lhId\":\"1-18-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,4,DIV,1,DIV,7,DIV,0,DIV,0,IMG\",\"selector\":\"div.mrail > div.mini > div.im > img.ld\",\"boundingRect\":{\"top\":291,\"bottom\":451,\"left\":-696,\"right\":-568,\"width\":128,\"height\":160},\"snippet\":\"<img src=\\\"img/t/st/p_mwotx49f-zngym0.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" alt=\\\"Degree Shower Clean Antiperspirant Deodorant Stick 14g\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Degree Shower Clean Antiperspirant Deodorant Stick 14g\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mwotx49f-zngym0.webp\",\"totalBytes\":18732,\"wastedBytes\":16334,\"wastedPercent\":87.19921875}",
     "{\"node\":{\"type\":\"node\",\"lhId\":\"1-50-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,2,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":1486,\"bottom\":1712,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/bbw/travel-body-cream/japanese-cherry-blossom.webp\\\" data-full=\\\"img/bbw/travel-body-cream/japanese-cherry-blossom.jpg\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Bath &amp; Body Works Travel Size Ultimate Hydration Body Cream (كريم جسم)\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Bath & Body Works Travel Size Ultimate Hydration Body Cream (كريم جسم)\"},\"url\":\"https://picksbuy.github.io/img/t/bbw/travel-body-cream/japanese-cherry-blossom.webp\",\"totalBytes\":17554,\"wastedBytes\":11750,\"wastedPercent\":66.9375}"
@@ -158,12 +140,12 @@
    "title": "Use efficient cache lifetimes",
    "dv": "Est savings of 564 KiB",
    "items": [
-    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"cacheLifetimeMs\":600000,\"totalBytes\":57827,\"wastedBytes\":53008.08333333333}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":36248,\"wastedBytes\":33227.33333333333}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":35727,\"wastedBytes\":32749.75}",
-    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-la.woff2\",\"cacheLifetimeMs\":600000,\"totalBytes\":33415,\"wastedBytes\":30630.416666666664}",
-    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-ar.woff2\",\"cacheLifetimeMs\":600000,\"totalBytes\":28641,\"wastedBytes\":26254.25}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5q1zs-hpztpj.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":25159,\"wastedBytes\":23062.416666666664}"
+    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"cacheLifetimeMs\":600000,\"totalBytes\":57659,\"wastedBytes\":52854.08333333333}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":36138,\"wastedBytes\":33126.5}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":35630,\"wastedBytes\":32660.833333333332}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-la.woff2\",\"cacheLifetimeMs\":600000,\"totalBytes\":33435,\"wastedBytes\":30648.75}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-ar.woff2\",\"cacheLifetimeMs\":600000,\"totalBytes\":28697,\"wastedBytes\":26305.583333333332}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5q1zs-hpztpj.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":25313,\"wastedBytes\":23203.583333333332}"
    ]
   },
   {
@@ -186,7 +168,7 @@
    "title": "Network dependency tree",
    "dv": "",
    "items": [
-    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"AF6556DDA82195B46B5744A10051BF4D\":{\"url\":\"https://picksbuy.github.io/\",\"navStartToEndTime\":79,\"transferSize\":73876,\"isLongest\":true,\"children\":{\"3970.11\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/pb_version\",\"navStartToEndTime\":579,\"transferSize\":679,\"isLongest\":true,\"children\":{}},\"3970.20\":{\"url\":\"https://picksbuy.github.io/fonts/messiri-la.woff2\",\"navStartToEndTime\":448,\"transferSize\":23278,\"children\":{}},\"3970.19\":{\"url\":\"https://picksbuy.github.io/fonts/messiri-ar.woff2\",\"navStartToEndTime\":385,\"transferSize\":20832,\"children\":{}},\"3970.21\":{\"url\":\"https://picksbuy.github.io/fonts/playfair.woff2\",\"navStartToEndTime\":199,\"transferSize\":17404,\"children\":{}},\"3970.22\":{\"url\":\"https://picksbuy.github.io/fonts/pacifico.woff2\",\"navStartToEndTime\":198,\"transferSize\":22065,\"children\":{}},\"3970.6\":{\"url\":\"https://picksbuy.github.io/data/shop.json\",\"navStartToEndTime\":154,\"transferSize\":29619,\"children\":{}}}}},\"longestChain\":{\"duration\":579}}}",
+    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"BEC11374E0F7AD7A24CD715E4BA1D057\":{\"url\":\"https://picksbuy.github.io/\",\"navStartToEndTime\":83,\"transferSize\":73874,\"isLongest\":true,\"children\":{\"4312.11\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/pb_version\",\"navStartToEndTime\":350,\"transferSize\":680,\"isLongest\":true,\"children\":{}},\"4312.20\":{\"url\":\"https://picksbuy.github.io/fonts/messiri-la.woff2\",\"navStartToEndTime\":294,\"transferSize\":23324,\"children\":{}},\"4312.19\":{\"url\":\"https://picksbuy.github.io/fonts/messiri-ar.woff2\",\"navStartToEndTime\":294,\"transferSize\":20702,\"children\":{}},\"4312.21\":{\"url\":\"https://picksbuy.github.io/fonts/playfair.woff2\",\"navStartToEndTime\":138,\"transferSize\":17419,\"children\":{}},\"4312.22\":{\"url\":\"https://picksbuy.github.io/fonts/pacifico.woff2\",\"navStartToEndTime\":138,\"transferSize\":22062,\"children\":{}},\"4312.6\":{\"url\":\"https://picksbuy.github.io/data/shop.json\",\"navStartToEndTime\":120,\"transferSize\":29654,\"children\":{}}}}},\"longestChain\":{\"duration\":350}}}",
     "{\"type\":\"list-section\",\"title\":\"Preconnected origins\",\"description\":\"[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.\",\"value\":{\"type\":\"text\",\"value\":\"no origins were preconnected\"}}",
     "{\"type\":\"list-section\",\"title\":\"Preconnect candidates\",\"description\":\"Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.\",\"value\":{\"type\":\"text\",\"value\":\"No additional origins are good candidates for preconnecting\"}}"
    ]
