@@ -2,7 +2,7 @@ name: Card thumbnails
 on:
   push:
     branches: [main]
-    paths: ['img/**', '!img/t/**', 'tools/thumbs.py']
+    paths: ['img/**', '!img/t/**', '!img/s/**', 'tools/thumbs.py']
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,6 +19,6 @@ jobs:
         run: |
           git config user.name "picksbuy-bot"
           git config user.email "picksbuy-bot@users.noreply.github.com"
-          git add -A img/t || true
+          git add -A img/t img/s || true
           git diff --cached --quiet || git commit -m "Card thumbnails"
           git pull --rebase origin main && git push

@@ -1,8 +1,8 @@
 /* PicksBuy service worker.
-   Notifications, plus a phone-side copy of the shop's own photos (img/...), so a second visit does not download
+   Notifications, plus a phone-side copy of the shop's own photos, fonts and library (img/, fonts/, lib/), so a second visit does not download
    them again (GitHub Pages lets browsers keep them only 10 minutes). Pages, data and other sites' photos are never
    touched here, so the shop itself is always fresh. */
-const IMG = 'pb-img-v1', MAX = 600;
+const IMG = 'pb-img-v1', MAX = 700;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k.startsWith('pb-') && k !== IMG) await caches.delete(k);
@@ -12,7 +12,7 @@ async function trim(c) { const ks = await c.keys(); for (let i = 0; i < ks.lengt
 self.addEventListener('fetch', e => {
   const r = e.request; if (r.method !== 'GET') return;
   const u = new URL(r.url);
-  if (u.origin !== self.location.origin || !/\/img\/.+\.(jpe?g|png|webp|gif)$/i.test(u.pathname)) return;
+  if (u.origin !== self.location.origin || !/\/(img\/.+\.(jpe?g|png|webp|gif)|fonts\/.+\.woff2|lib\/.+\.js)$/i.test(u.pathname)) return;
   e.respondWith((async () => {
     const c = await caches.open(IMG), hit = await c.match(r);
     const net = fetch(r).then(res => { if (res && res.ok && res.type === 'basic') { c.put(r, res.clone()).then(() => trim(c)).catch(() => {}); } return res; });

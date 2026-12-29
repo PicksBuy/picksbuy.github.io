@@ -22,7 +22,7 @@ jobs:
         run: |
           git config user.name "picksbuy-bot"
           git config user.email "picksbuy-bot@users.noreply.github.com"
-          mkdir -p img/t/st data && git add -A p sitemap.xml data img/t/st
+          mkdir -p img/t/st img/s/st data && git add -A p sitemap.xml data img/t/st img/s/st
           git diff --cached --quiet && exit 0
           git commit -m "Update product link pages"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

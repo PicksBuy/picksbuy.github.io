@@ -85,7 +85,7 @@ TPL = '''<!DOCTYPE html>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FCF5F3">
 <link rel="icon" href="/img/icon-192.png?v=2">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/cairo-ar.woff2" crossorigin>
 <link rel="stylesheet" href="/p.css">
 <script type="application/ld+json">{ld}</script></head>
 <body><header><a href="/"><img src="/img/icon.jpg?v=2" alt="" width="38" height="38"><b dir="ltr">Picks<i>Buy</i></b></a><a class="all" href="/">كل المنتجات ←</a></header>
@@ -124,7 +124,7 @@ try:
         name = re.sub(r'[^A-Za-z0-9._-]', '_', re.sub(r'\.[A-Za-z0-9]+$', '', i)) + '.webp'
         out = f'img/t/st/{name}'
         keep.add(name)
-        if os.path.exists(out):
+        if os.path.exists(out) and os.path.exists(f'img/s/st/{name}'):
             continue
         try:
             raw = urllib.request.urlopen(f'{SB_URL}/storage/v1/object/public/products/{i}', timeout=60).read()
@@ -133,13 +133,16 @@ try:
                 im = im.resize((560, round(im.height * 560 / im.width)), Image.LANCZOS)
             os.makedirs('img/t/st', exist_ok=True)
             im.save(out, 'WEBP', quality=78, method=6)
+            im.thumbnail((240, 2000), Image.LANCZOS)
+            os.makedirs('img/s/st', exist_ok=True)
+            im.save(f'img/s/st/{name}', 'WEBP', quality=76, method=6)
             print('thumb', out, len(raw) // 1024, '->', os.path.getsize(out) // 1024, 'KB')
         except Exception as x:
             print('thumb failed', i, x)
-    if products and os.path.isdir('img/t/st'):
-        for f in os.listdir('img/t/st'):
+    for d in ('img/t/st', 'img/s/st'):
+        for f in os.listdir(d) if products and os.path.isdir(d) else []:
             if f not in keep:
-                os.remove(f'img/t/st/{f}')
+                os.remove(f'{d}/{f}')
 except ImportError:
     print('Pillow missing: no thumbs')
 
