@@ -1,17 +1,17 @@
 {
  "scores": {
-  "performance": 65,
+  "performance": 87,
   "accessibility": 100,
   "best-practices": 100,
   "seo": 100
  },
  "metrics": {
   "first-contentful-paint": "1.9 s",
-  "largest-contentful-paint": "5.3 s",
-  "total-blocking-time": "330 ms",
-  "cumulative-layout-shift": "0.128",
-  "speed-index": "4.1 s",
-  "interactive": "5.3 s"
+  "largest-contentful-paint": "3.5 s",
+  "total-blocking-time": "80 ms",
+  "cumulative-layout-shift": "0.038",
+  "speed-index": "4.4 s",
+  "interactive": "4.5 s"
  },
  "cats": {
   "performance": [
@@ -21,19 +21,15 @@
    ],
    [
     "largest-contentful-paint",
-    0.22
+    0.63
    ],
    [
     "total-blocking-time",
-    0.75
-   ],
-   [
-    "cumulative-layout-shift",
-    0.82
+    0.99
    ],
    [
     "speed-index",
-    0.79
+    0.74
    ]
   ],
   "accessibility": [],
@@ -51,140 +47,123 @@
   },
   {
    "id": "largest-contentful-paint",
-   "score": 0.22,
+   "score": 0.63,
    "title": "Largest Contentful Paint",
-   "dv": "5.3 s",
+   "dv": "3.5 s",
    "items": []
   },
   {
    "id": "speed-index",
-   "score": 0.79,
+   "score": 0.74,
    "title": "Speed Index",
-   "dv": "4.1 s",
-   "items": []
-  },
-  {
-   "id": "total-blocking-time",
-   "score": 0.75,
-   "title": "Total Blocking Time",
-   "dv": "330 ms",
+   "dv": "4.4 s",
    "items": []
   },
   {
    "id": "max-potential-fid",
-   "score": 0.23,
+   "score": 0.62,
    "title": "Max Potential First Input Delay",
-   "dv": "360 ms",
+   "dv": "210 ms",
    "items": []
   },
   {
-   "id": "cumulative-layout-shift",
-   "score": 0.82,
-   "title": "Cumulative Layout Shift",
-   "dv": "0.128",
-   "items": [
-    "{\"cumulativeLayoutShiftMainFrame\":0.12804572090828442,\"newEngineResultDiffered\":false}"
-   ]
-  },
-  {
    "id": "interactive",
-   "score": 0.73,
+   "score": 0.82,
    "title": "Time to Interactive",
-   "dv": "5.3 s",
+   "dv": "4.5 s",
    "items": []
   },
   {
    "id": "mainthread-work-breakdown",
    "score": 0,
    "title": "Minimize main-thread work",
-   "dv": "4.8 s",
+   "dv": "2.4 s",
    "items": [
-    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":1722.0559999999987}",
-    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":1638.4479999999865}",
-    "{\"group\":\"paintCompositeRender\",\"groupLabel\":\"Rendering\",\"duration\":937.8320000001069}",
-    "{\"group\":\"scriptEvaluation\",\"groupLabel\":\"Script Evaluation\",\"duration\":392.71600000000063}",
-    "{\"group\":\"parseHTML\",\"groupLabel\":\"Parse HTML & CSS\",\"duration\":83.85200000000002}",
-    "{\"group\":\"scriptParseCompile\",\"groupLabel\":\"Script Parsing & Compilation\",\"duration\":37.403999999999996}"
+    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":968.0279999999991}",
+    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":763.5039999999985}",
+    "{\"group\":\"paintCompositeRender\",\"groupLabel\":\"Rendering\",\"duration\":336.76399999999876}",
+    "{\"group\":\"scriptEvaluation\",\"groupLabel\":\"Script Evaluation\",\"duration\":245.21200000000042}",
+    "{\"group\":\"parseHTML\",\"groupLabel\":\"Parse HTML & CSS\",\"duration\":61.63999999999999}",
+    "{\"group\":\"scriptParseCompile\",\"groupLabel\":\"Script Parsing & Compilation\",\"duration\":38.052}"
    ]
   },
   {
    "id": "largest-contentful-paint-element",
    "score": 0,
    "title": "Largest Contentful Paint element",
-   "dv": "5,280 ms",
+   "dv": "3,540 ms",
    "items": [
-    "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-1-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,3,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,0,DIV,0,IMG\",\"selector\":\"div.bft > div.bfs > div.bfi > img.ld\",\"boundingRect\":{\"top\":319,\"bottom\":499,\"left\":606,\"right\":718,\"width\":112,\"height\":180},\"snippet\":\"<img src=\\\"img/t/bbw/bbw-candles.webp\\\" data-full=\\\"img/bbw/bbw-candles.jpg\\\" fetchpriority=\\\"high\\\" alt=\\\"Bath &amp; Body Works Single Wick Candles\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Bath & Body Works Single Wick Candles\"}}]}",
-    "{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":637.264,\"percent\":\"12%\"},{\"phase\":\"Load Delay\",\"timing\":3485.22783165535,\"percent\":\"66%\"},{\"phase\":\"Load Time\",\"timing\":227.51209694473164,\"percent\":\"4%\"},{\"phase\":\"Render Delay\",\"timing\":926.7400713999205,\"percent\":\"18%\"}]}"
-   ]
-  },
-  {
-   "id": "layout-shifts",
-   "score": 0,
-   "title": "Avoid large layout shifts",
-   "dv": "5 layout shifts found",
-   "items": [
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"page-35-DIV\",\"path\":\"1,HTML,1,BODY,3,MAIN,3,DIV,0,SECTION,1,DIV\",\"selector\":\"main.wrap > div#promo > section.promo > div#bfx\",\"boundingRect\":{\"top\":301,\"bottom\":534,\"left\":26,\"right\":386,\"width\":360,\"height\":233},\"snippet\":\"<div class=\\\"bfx\\\" id=\\\"bfx\\\" style=\\\"--bfms: 4200ms;\\\">\",\"nodeLabel\":\"-44%\\nBATH & BODY WORKS\\nSingle Wick Candles\\n480 L.E\\n850\\nاختاري الدرجة ←\\nCOSMIA\\nM…\"},\"score\":0.10475708933635913}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"page-26-DIV\",\"path\":\"1,HTML,1,BODY,2,DIV\",\"selector\":\"body > div.wrap\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height\":0},\"snippet\":\"<div class=\\\"wrap bootsk\\\" aria-hidden=\\\"true\\\">\",\"nodeLabel\":\"body > div.wrap\"},\"score\":0.02318194824855088,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"extra\":{\"type\":\"url\",\"value\":\"https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscRiyS8p4_RA.woff2\"},\"cause\":\"Web font loaded\"},{\"extra\":{\"type\":\"url\",\"value\":\"https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6HkvangtZmpQdkhzfH5lkSscQyyS8p4_RHH1.woff2\"},\"cause\":\"Web font loaded\"},{\"extra\":{\"type\":\"url\",\"value\":\"https://fonts.gstatic.com/s/playfairdisplay/v40/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_naUXtHA-X-oE0o.woff2\"},\"cause\":\"Web font loaded\"}]}}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"page-25-SPAN\",\"path\":\"1,HTML,1,BODY,1,HEADER,0,DIV,0,DIV,1,DIV,0,B,1,SPAN\",\"selector\":\"div.hd > div.brand > b > span\",\"boundingRect\":{\"top\":1,\"bottom\":40,\"left\":302,\"right\":340,\"width\":38,\"height\":39},\"snippet\":\"<span>\",\"nodeLabel\":\"Buy\"},\"score\":0.00010668332337440753,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"extra\":{\"type\":\"url\",\"value\":\"https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6H6MmBp0u-.woff2\"},\"cause\":\"Web font loaded\"}]}}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"page-36-::after\",\"path\":\"1,HTML,1,BODY,1,HEADER,0,DIV,2,DIV,2,BUTTON,0,::after\",\"selector\":\"div.wrap > div.tools > button#reqBtn > ::after\",\"boundingRect\":{\"top\":132,\"bottom\":177,\"left\":166,\"right\":230,\"width\":65,\"height\":45},\"snippet\":\"<::after>\",\"nodeLabel\":\"div.wrap > div.tools > button#reqBtn > ::after\"},\"score\":0.00010594512967533367}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"page-37-::after\",\"path\":\"1,HTML,1,BODY,3,MAIN,3,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,3,SPAN,0,::after\",\"selector\":\"div.bfs > div.bfc > span.bfgo > ::after\",\"boundingRect\":{\"top\":437,\"bottom\":477,\"left\":565,\"right\":629,\"width\":64,\"height\":40},\"snippet\":\"<::after>\",\"nodeLabel\":\"div.bfs > div.bfc > span.bfgo > ::after\"},\"score\":0.000082563023430397}"
+    "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"label\":\"Element\"}],\"items\":[{\"node\":{\"type\":\"node\",\"lhId\":\"page-0-IMG\",\"path\":\"0,DIV,0,IMG\",\"selector\":\"div#splash > div.in > img\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height\":0},\"snippet\":\"<img src=\\\"img/logo.webp\\\" alt=\\\"\\\" width=\\\"150\\\" height=\\\"131\\\" fetchpriority=\\\"high\\\">\",\"nodeLabel\":\"div#splash > div.in > img\"}}]}",
+    "{\"type\":\"table\",\"headings\":[{\"key\":\"phase\",\"valueType\":\"text\",\"label\":\"Phase\"},{\"key\":\"percent\",\"valueType\":\"text\",\"label\":\"% of LCP\"},{\"key\":\"timing\",\"valueType\":\"ms\",\"label\":\"Timing\"}],\"items\":[{\"phase\":\"TTFB\",\"timing\":612.185,\"percent\":\"17%\"},{\"phase\":\"Load Delay\",\"timing\":55.36742334650171,\"percent\":\"2%\"},{\"phase\":\"Load Time\",\"timing\":191.64328869474707,\"percent\":\"5%\"},{\"phase\":\"Render Delay\",\"timing\":2678.6782879587518,\"percent\":\"76%\"}]}"
    ]
   },
   {
    "id": "uses-long-cache-ttl",
    "score": 0.5,
    "title": "Serve static assets with an efficient cache policy",
-   "dv": "23 resources found",
+   "dv": "25 resources found",
    "items": [
-    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":47896,\"wastedBytes\":43904.666666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/bbw/bbw-candles.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":43813,\"wastedBytes\":40161.916666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/logo.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":34330,\"wastedBytes\":31469.166666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/lotion.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":22881,\"wastedBytes\":20974.25}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/xbc.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":21736,\"wastedBytes\":19924.666666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/cosmia.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":19974,\"wastedBytes\":18309.5}"
+    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":47985,\"wastedBytes\":43986.25}",
+    "{\"url\":\"https://picksbuy.github.io/img/logo.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":34343,\"wastedBytes\":31481.083333333332}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/biotin.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":30605,\"wastedBytes\":28054.583333333332}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/bbw/car-refill/mahogany-teakwood.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":25019,\"wastedBytes\":22934.083333333332}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/mamaearth.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":23892,\"wastedBytes\":21901}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/fitme.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":20320,\"wastedBytes\":18626.666666666664}"
    ]
   },
   {
-   "id": "offscreen-images",
-   "score": 0,
-   "title": "Defer offscreen images",
-   "dv": "Est savings of 42 KiB",
+   "id": "unminified-javascript",
+   "score": 0.5,
+   "title": "Minify JavaScript",
+   "dv": "Est savings of 5 KiB",
    "items": [
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-11-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,3,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,0,DIV,0,IMG\",\"selector\":\"div.bft > div.bfs > div.bfi > img.ld\",\"boundingRect\":{\"top\":321,\"bottom\":496,\"left\":604,\"right\":713,\"width\":109,\"height\":175},\"snippet\":\"<img src=\\\"img/t/bbw/bbw-candles.webp\\\" data-full=\\\"img/bbw/bbw-candles.jpg\\\" fetchpriority=\\\"high\\\" alt=\\\"Bath &amp; Body Works Single Wick Candles\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Bath & Body Works Single Wick Candles\"},\"url\":\"https://picksbuy.github.io/img/t/bbw/bbw-candles.webp\",\"requestStartTime\":1001948.494,\"totalBytes\":43494,\"wastedBytes\":43494,\"wastedPercent\":100}"
+    "{\"url\":\"inline: \\nconst SB_URL = \\\"https://iozwfbafomkwlh…\",\"totalBytes\":47622,\"wastedBytes\":4762,\"wastedPercent\":10.000317490554655}"
+   ]
+  },
+  {
+   "id": "unused-css-rules",
+   "score": 0.5,
+   "title": "Reduce unused CSS",
+   "dv": "Est savings of 12 KiB",
+   "items": [
+    "{\"url\":\":root{\\n  --bg:#F7F2F0; --card:#fff; --ink:#1C1417; --muted:#7D6F72; --line:#ECDFDB; --soft:#F4E6E2; … } …\",\"wastedBytes\":11885,\"wastedPercent\":67.53844832030244,\"totalBytes\":17598}"
    ]
   },
   {
    "id": "unused-javascript",
    "score": 0,
    "title": "Reduce unused JavaScript",
-   "dv": "Est savings of 65 KiB",
+   "dv": "Est savings of 67 KiB",
    "items": [
-    "{\"url\":\"https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js\",\"totalBytes\":48300,\"wastedBytes\":35402,\"wastedPercent\":73.29626802643048}",
-    "{\"url\":\"https://picksbuy.github.io/\",\"totalBytes\":46294,\"wastedBytes\":31511,\"wastedPercent\":68.0666245267404}"
+    "{\"url\":\"https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js\",\"totalBytes\":48264,\"wastedBytes\":35375,\"wastedPercent\":73.29626802643048}",
+    "{\"url\":\"https://picksbuy.github.io/\",\"totalBytes\":47622,\"wastedBytes\":33105,\"wastedPercent\":69.51646188525892}"
    ]
   },
   {
    "id": "modern-image-formats",
    "score": 0.5,
    "title": "Serve images in next-gen formats",
-   "dv": "Est savings of 66 KiB",
+   "dv": "Est savings of 349 KiB",
    "items": [
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-50-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,15,DIV,10,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":3260,\"bottom\":3485,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Degree Degree Shower Clean Dry Protection Antiperspirant Deodorant Stick, …\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Degree Degree Shower Clean Dry Protection Antiperspirant Deodorant Stick, 0.5 oz\"},\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mwotx49f-zngym0.jpg\",\"fromProtocol\":true,\"isCrossOrigin\":true,\"totalBytes\":91155,\"wastedBytes\":46016.9,\"wastedWebpBytes\":43371}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-46-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,10,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2716,\"bottom\":2942,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Maybelline New York Superstay Matte Ink\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Maybelline New York Superstay Matte Ink\"},\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg\",\"fromProtocol\":true,\"isCrossOrigin\":true,\"totalBytes\":334120,\"wastedBytes\":145919.35,\"wastedWebpBytes\":102564}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-43-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,7,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2010,\"bottom\":2235,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Tetesept Vitamin K2 + D3 3000 Mini-Tabletten 30 St,\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Tetesept Vitamin K2 + D3 3000 Mini-Tabletten 30 St,\"},\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxg8l3lr-l6ad9m.jpg\",\"fromProtocol\":true,\"isCrossOrigin\":true,\"totalBytes\":141062,\"wastedBytes\":68736.3,\"wastedWebpBytes\":59804}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-42-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,6,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2010,\"bottom\":2235,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Doppelherz Vitamin D3\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Doppelherz Vitamin D3\"},\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxg8xnd8-u2usr8.jpg\",\"fromProtocol\":true,\"isCrossOrigin\":true,\"totalBytes\":118865,\"wastedBytes\":61825.9,\"wastedWebpBytes\":60331}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-41-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,5,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":1619,\"bottom\":1844,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Mivolis Vitamin B Komplex\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Mivolis Vitamin B Komplex\"},\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxg92oay-crrj59.jpg\",\"fromProtocol\":true,\"isCrossOrigin\":true,\"totalBytes\":120180,\"wastedBytes\":59763,\"wastedWebpBytes\":54940}",
     "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"fromProtocol\":true,\"isCrossOrigin\":false,\"totalBytes\":47586,\"wastedBytes\":21435.35,\"wastedWebpBytes\":19700}"
    ]
   },
   {
    "id": "uses-responsive-images",
-   "score": 0,
+   "score": 0.5,
    "title": "Properly size images",
-   "dv": "Est savings of 298 KiB",
+   "dv": "Est savings of 900 KiB",
    "items": [
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-50-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,15,DIV,10,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":3260,\"bottom\":3485,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Degree Degree Shower Clean Dry Protection Antiperspirant Deodorant Stick, …\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Degree Degree Shower Clean Dry Protection Antiperspirant Deodorant Stick, 0.5 oz\"},\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mwotx49f-zngym0.jpg\",\"totalBytes\":91155,\"wastedBytes\":81864,\"wastedPercent\":89.80799999999999}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-11-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,3,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,0,DIV,0,IMG\",\"selector\":\"div.bft > div.bfs > div.bfi > img.ld\",\"boundingRect\":{\"top\":321,\"bottom\":496,\"left\":604,\"right\":713,\"width\":109,\"height\":175},\"snippet\":\"<img src=\\\"img/t/bbw/bbw-candles.webp\\\" data-full=\\\"img/bbw/bbw-candles.jpg\\\" fetchpriority=\\\"high\\\" alt=\\\"Bath &amp; Body Works Single Wick Candles\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Bath & Body Works Single Wick Candles\"},\"url\":\"https://picksbuy.github.io/img/t/bbw/bbw-candles.webp\",\"totalBytes\":43494,\"wastedBytes\":33276,\"wastedPercent\":76.5078125}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-25-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,7,DIV,3,BUTTON,0,SPAN,0,IMG\",\"selector\":\"div#cats > button.ctile > span.ti > img.ld\",\"boundingRect\":{\"top\":749,\"bottom\":844,\"left\":62,\"right\":138,\"width\":76,\"height\":95},\"snippet\":\"<img src=\\\"img/t/powershine.webp\\\" data-full=\\\"img/powershine.jpg\\\" loading=\\\"lazy\\\" alt=\\\"\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"div#cats > button.ctile > span.ti > img.ld\"},\"url\":\"https://picksbuy.github.io/img/t/powershine.webp\",\"totalBytes\":19424,\"wastedBytes\":18328,\"wastedPercent\":94.359375}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-18-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,3,DIV,0,SECTION,1,DIV,0,DIV,7,DIV,0,DIV,0,IMG\",\"selector\":\"div.bft > div.bfs > div.bfi > img.ld\",\"boundingRect\":{\"top\":315,\"bottom\":503,\"left\":-1920,\"right\":-1803,\"width\":117,\"height\":188},\"snippet\":\"<img src=\\\"img/t/lotion.webp\\\" data-full=\\\"img/lotion.jpg\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Hand &amp; Body Lotion\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Hand & Body Lotion\"},\"url\":\"https://picksbuy.github.io/img/t/lotion.webp\",\"totalBytes\":22730,\"wastedBytes\":17390,\"wastedPercent\":76.5078125}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-14-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,3,DIV,0,SECTION,1,DIV,0,DIV,3,DIV,0,DIV,0,IMG\",\"selector\":\"div.bft > div.bfs > div.bfi > img.ld\",\"boundingRect\":{\"top\":315,\"bottom\":503,\"left\":-480,\"right\":-363,\"width\":117,\"height\":188},\"snippet\":\"<img src=\\\"img/t/xbc.webp\\\" data-full=\\\"img/xbc.jpg\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"XBC Aqueous Cream 100ml\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"XBC Aqueous Cream 100ml\"},\"url\":\"https://picksbuy.github.io/img/t/xbc.webp\",\"totalBytes\":21584,\"wastedBytes\":16513,\"wastedPercent\":76.5078125}",
-    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-12-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,3,DIV,0,SECTION,1,DIV,0,DIV,1,DIV,0,DIV,0,IMG\",\"selector\":\"div.bft > div.bfs > div.bfi > img.ld\",\"boundingRect\":{\"top\":303,\"bottom\":514,\"left\":218,\"right\":386,\"width\":168,\"height\":211},\"snippet\":\"<img src=\\\"img/t/cosmia.webp\\\" data-full=\\\"img/cosmia.jpg\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Cosmia Magnolia Anti-Perspirant Roll-On\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Cosmia Magnolia Anti-Perspirant Roll-On\"},\"url\":\"https://picksbuy.github.io/img/t/cosmia.webp\",\"totalBytes\":19802,\"wastedBytes\":15150,\"wastedPercent\":76.5078125}"
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-46-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,10,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2716,\"bottom\":2942,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Maybelline New York Superstay Matte Ink\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Maybelline New York Superstay Matte Ink\"},\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg\",\"totalBytes\":334120,\"wastedBytes\":316529,\"wastedPercent\":94.735}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-43-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,7,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2010,\"bottom\":2235,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Tetesept Vitamin K2 + D3 3000 Mini-Tabletten 30 St,\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Tetesept Vitamin K2 + D3 3000 Mini-Tabletten 30 St,\"},\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxg8l3lr-l6ad9m.jpg\",\"totalBytes\":141062,\"wastedBytes\":125030,\"wastedPercent\":88.63483427589662}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-42-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,6,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2010,\"bottom\":2235,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Doppelherz Vitamin D3\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Doppelherz Vitamin D3\"},\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxg8xnd8-u2usr8.jpg\",\"totalBytes\":118865,\"wastedBytes\":105954,\"wastedPercent\":89.13829688697278}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-41-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,5,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":1619,\"bottom\":1844,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Mivolis Vitamin B Komplex\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Mivolis Vitamin B Komplex\"},\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxg92oay-crrj59.jpg\",\"totalBytes\":120180,\"wastedBytes\":105752,\"wastedPercent\":87.99455535390199}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-33-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,9,DIV,7,BUTTON,0,SPAN,0,IMG\",\"selector\":\"div#cats > button.ctile > span.ti > img.ld\",\"boundingRect\":{\"top\":649,\"bottom\":744,\"left\":-282,\"right\":-206,\"width\":76,\"height\":95},\"snippet\":\"<img src=\\\"img/t/biotin.webp\\\" data-full=\\\"img/biotin.jpg\\\" loading=\\\"lazy\\\" alt=\\\"\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"div#cats > button.ctile > span.ti > img.ld\"},\"url\":\"https://picksbuy.github.io/img/t/biotin.webp\",\"totalBytes\":30260,\"wastedBytes\":28553,\"wastedPercent\":94.359375}",
+    "{\"node\":{\"type\":\"node\",\"lhId\":\"1-13-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,7,DIV,1,DIV,2,BUTTON,0,DIV,0,IMG\",\"selector\":\"div.rail > button.ctile > div.ti > img.ld\",\"boundingRect\":{\"top\":487,\"bottom\":570,\"left\":140,\"right\":216,\"width\":76,\"height\":83},\"snippet\":\"<img src=\\\"https://boots.scene7.com/is/image/Boots/10077556?wid=480\\\" data-full=\\\"https://boots.scene7.com/is/image/Boots/10077556?wid=900\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Vitabiotics\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Vitabiotics\"},\"url\":\"https://boots.scene7.com/is/image/Boots/10077556?wid=480\",\"totalBytes\":25987,\"wastedBytes\":23983,\"wastedPercent\":92.28997046615581}"
    ]
   },
   {
@@ -198,26 +177,16 @@
   },
   {
    "id": "cache-insight",
-   "score": 0,
+   "score": 0.5,
    "title": "Use efficient cache lifetimes",
-   "dv": "Est savings of 333 KiB",
+   "dv": "Est savings of 355 KiB",
    "items": [
-    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"cacheLifetimeMs\":600000,\"totalBytes\":47896,\"wastedBytes\":43904.666666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/bbw/bbw-candles.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":43813,\"wastedBytes\":40161.916666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/logo.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":34330,\"wastedBytes\":31469.166666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/lotion.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":22881,\"wastedBytes\":20974.25}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/xbc.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":21736,\"wastedBytes\":19924.666666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/cosmia.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":19974,\"wastedBytes\":18309.5}"
-   ]
-  },
-  {
-   "id": "cls-culprits-insight",
-   "score": 0,
-   "title": "Layout shift culprits",
-   "dv": "",
-   "items": [
-    "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"subItemsHeading\":{\"key\":\"extra\"},\"label\":\"Element\"},{\"key\":\"score\",\"valueType\":\"numeric\",\"subItemsHeading\":{\"key\":\"cause\",\"valueType\":\"text\"},\"granularity\":0.001,\"label\":\"Layout shift score\"}],\"items\":[{\"node\":{\"type\":\"text\",\"value\":\"Total\"},\"score\":0.12804572090828442},{\"node\":{\"type\":\"node\",\"lhId\":\"page-35-DIV\",\"path\":\"1,HTML,1,BODY,3,MAIN,3,DIV,0,SECTION,1,DIV\",\"selector\":\"main.wrap > div#promo > section.promo > div#bfx\",\"boundingRect\":{\"top\":301,\"bottom\":534,\"left\":26,\"right\":386,\"width\":360,\"height\":233},\"snippet\":\"<div class=\\\"bfx\\\" id=\\\"bfx\\\" style=\\\"--bfms: 4200ms;\\\">\",\"nodeLabel\":\"-44%\\nBATH & BODY WORKS\\nSingle Wick Candles\\n480 L.E\\n850\\nاختاري الدرجة ←\\nCOSMIA\\nM…\"},\"score\":0.10475708933635913},{\"node\":{\"type\":\"node\",\"lhId\":\"page-26-DIV\",\"path\":\"1,HTML,1,BODY,2,DIV\",\"selector\":\"body > div.wrap\",\"boundingRect\":{\"top\":0,\"bottom\":0,\"left\":0,\"right\":0,\"width\":0,\"height\":0},\"snippet\":\"<div class=\\\"wrap bootsk\\\" aria-hidden=\\\"true\\\">\",\"nodeLabel\":\"body > div.wrap\"},\"score\":0.02318194824855088,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"extra\":{\"type\":\"url\",\"value\":\"https://fonts.gstatic.com/s/cairo/v31/SLXVc1nY6Hkvang",
-    "{\"type\":\"table\",\"headings\":[{\"key\":\"node\",\"valueType\":\"node\",\"subItemsHeading\":{\"key\":\"extra\"},\"label\":\"Element\"},{\"key\":\"score\",\"valueType\":\"numeric\",\"subItemsHeading\":{\"key\":\"cause\",\"valueType\":\"text\"},\"granularity\":0.001,\"label\":\"Layout shift score\"}],\"items\":[{\"node\":{\"type\":\"text\",\"value\":\"Total\"},\"score\":0.00018850815310573067},{\"node\":{\"type\":\"node\",\"lhId\":\"page-36-::after\",\"path\":\"1,HTML,1,BODY,1,HEADER,0,DIV,2,DIV,2,BUTTON,0,::after\",\"selector\":\"div.wrap > div.tools > button#reqBtn > ::after\",\"boundingRect\":{\"top\":132,\"bottom\":177,\"left\":166,\"right\":230,\"width\":65,\"height\":45},\"snippet\":\"<::after>\",\"nodeLabel\":\"div.wrap > div.tools > button#reqBtn > ::after\"},\"score\":0.00010594512967533367},{\"node\":{\"type\":\"node\",\"lhId\":\"page-37-::after\",\"path\":\"1,HTML,1,BODY,3,MAIN,3,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,1,DIV,3,SPAN,0,::after\",\"selector\":\"div.bfs > div.bfc > span.bfgo > ::after\",\"boundingRect\":{\"top\":437,\"bottom\":477,\"left\":565,\"right\":629,\"width\":64,\"height\":40},\"snippet\":\"<::after>\",\"nodeLabel\":\"div.bfs > div.bfc > span.bfgo > ::after\"},\"score\":0.000082563023430397}]}"
+    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"cacheLifetimeMs\":600000,\"totalBytes\":47985,\"wastedBytes\":43986.25}",
+    "{\"url\":\"https://picksbuy.github.io/img/logo.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":34343,\"wastedBytes\":31481.083333333332}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/biotin.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":30605,\"wastedBytes\":28054.583333333332}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/bbw/car-refill/mahogany-teakwood.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":25019,\"wastedBytes\":22934.083333333332}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/mamaearth.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":23892,\"wastedBytes\":21901}",
+    "{\"url\":\"https://boots.scene7.com/is/image/Boots/10077556?wid=480\",\"cacheLifetimeMs\":3595000,\"totalBytes\":26351,\"wastedBytes\":21085.37482638889}"
    ]
   },
   {
@@ -226,31 +195,21 @@
    "title": "Forced reflow",
    "dv": "",
    "items": [
-    "{\"type\":\"table\",\"headings\":[{\"key\":\"source\",\"valueType\":\"source-location\",\"label\":\"Source\"},{\"key\":\"reflowTime\",\"valueType\":\"ms\",\"granularity\":1,\"label\":\"Total reflow time\"}],\"items\":[{\"source\":{\"type\":\"source-location\",\"url\":\"https://picksbuy.github.io/\",\"urlProvider\":\"network\",\"line\":971,\"column\":99},\"reflowTime\":0.495},{\"source\":{\"type\":\"source-location\",\"url\":\"https://picksbuy.github.io/\",\"urlProvider\":\"network\",\"line\":995,\"column\":87},\"reflowTime\":128.483}]}"
+    "{\"type\":\"table\",\"headings\":[{\"key\":\"source\",\"valueType\":\"source-location\",\"label\":\"Source\"},{\"key\":\"reflowTime\",\"valueType\":\"ms\",\"granularity\":1,\"label\":\"Total reflow time\"}],\"items\":[{\"source\":{\"type\":\"source-location\",\"url\":\"https://picksbuy.github.io/\",\"urlProvider\":\"network\",\"line\":1032,\"column\":87},\"reflowTime\":72.186}]}"
    ]
   },
   {
    "id": "image-delivery-insight",
-   "score": 0,
+   "score": 0.5,
    "title": "Improve image delivery",
-   "dv": "Est savings of 412 KiB",
+   "dv": "Est savings of 1,038 KiB",
    "items": [
-    "{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mwotx49f-zngym0.jpg\",\"totalBytes\":91155,\"wastedBytes\":88204,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (900x1125) for its displayed dimensions (162x202). Use responsive images to reduce the image download size.\",\"wastedBytes\":88204}]}}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/bbw/bbw-candles.webp\",\"totalBytes\":43494,\"wastedBytes\":40167,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x700) for its displayed dimensions (155x194). Use responsive images to reduce the image download size.\",\"wastedBytes\":40167}]}}",
+    "{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg\",\"totalBytes\":334120,\"wastedBytes\":329749,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"Using a modern image format (WebP, AVIF) or increasing the image compression could improve this image's download size.\",\"wastedBytes\":7453},{\"reason\":\"This image file is larger than it needs to be (1400x1400) for its displayed dimensions (162x162). Use responsive images to reduce the image download size.\",\"wastedBytes\":329650}]}}",
+    "{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxg8l3lr-l6ad9m.jpg\",\"totalBytes\":141062,\"wastedBytes\":136410,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (793x1145) for its displayed dimensions (144x208). Use responsive images to reduce the image download size.\",\"wastedBytes\":136410}]}}",
+    "{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxg92oay-crrj59.jpg\",\"totalBytes\":120180,\"wastedBytes\":116318,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (741x1160) for its displayed dimensions (133x208). Use responsive images to reduce the image download size.\",\"wastedBytes\":116318}]}}",
+    "{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxg8xnd8-u2usr8.jpg\",\"totalBytes\":118865,\"wastedBytes\":114999,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (824x1153) for its displayed dimensions (149x208). Use responsive images to reduce the image download size.\",\"wastedBytes\":114999}]}}",
     "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"totalBytes\":47586,\"wastedBytes\":35690,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (720x1280) for its displayed dimensions (360x640). Use responsive images to reduce the image download size.\",\"wastedBytes\":35690}]}}",
-    "{\"url\":\"https://picksbuy.github.io/img/logo.webp\",\"totalBytes\":34146,\"wastedBytes\":30859,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"Increasing the image compression factor could improve this image's download size.\",\"wastedBytes\":20996},{\"reason\":\"This image file is larger than it needs to be (300x263) for its displayed dimensions (150x132). Use responsive images to reduce the image download size.\",\"wastedBytes\":25610}]}}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/lotion.webp\",\"totalBytes\":22730,\"wastedBytes\":20991,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x700) for its displayed dimensions (155x194). Use responsive images to reduce the image download size.\",\"wastedBytes\":20991}]}}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/xbc.webp\",\"totalBytes\":21584,\"wastedBytes\":19933,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x700) for its displayed dimensions (155x194). Use responsive images to reduce the image download size.\",\"wastedBytes\":19933}]}}"
-   ]
-  },
-  {
-   "id": "lcp-discovery-insight",
-   "score": 0,
-   "title": "LCP request discovery",
-   "dv": "",
-   "items": [
-    "{\"type\":\"checklist\",\"items\":{\"priorityHinted\":{\"label\":\"fetchpriority=high applied\",\"value\":true},\"requestDiscoverable\":{\"label\":\"Request is discoverable in initial document\",\"value\":false},\"eagerlyLoaded\":{\"label\":\"lazy load not applied\",\"value\":true}}}",
-    "{\"type\":\"node\",\"lhId\":\"page-1-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,3,DIV,0,SECTION,1,DIV,0,DIV,0,DIV,0,DIV,0,IMG\",\"selector\":\"div.bft > div.bfs > div.bfi > img.ld\",\"boundingRect\":{\"top\":319,\"bottom\":499,\"left\":606,\"right\":718,\"width\":112,\"height\":180},\"snippet\":\"<img src=\\\"img/t/bbw/bbw-candles.webp\\\" data-full=\\\"img/bbw/bbw-candles.jpg\\\" fetchpriority=\\\"high\\\" alt=\\\"Bath &amp; Body Works Single Wick Candles\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Bath & Body Works Single Wick Candles\"}"
+    "{\"url\":\"https://picksbuy.github.io/img/logo.webp\",\"totalBytes\":34146,\"wastedBytes\":30859,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"Increasing the image compression factor could improve this image's download size.\",\"wastedBytes\":20996},{\"reason\":\"This image file is larger than it needs to be (300x263) for its displayed dimensions (150x132). Use responsive images to reduce the image download size.\",\"wastedBytes\":25610}]}}"
    ]
   },
   {
@@ -259,9 +218,9 @@
    "title": "Network dependency tree",
    "dv": "",
    "items": [
-    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"EB50B846C5C8486486FD1BC89BE3E8FA\":{\"url\":\"https://picksbuy.github.io/\",\"navStartToEndTime\":163,\"transferSize\":69105,\"isLongest\":true,\"children\":{\"4217.5\":{\"url\":\"https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js\",\"navStartToEndTime\":228,\"transferSize\":49045,\"isLongest\":true,\"children\":{\"4217.159\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/push_ready\",\"navStartToEndTime\":1282,\"transferSize\":729,\"isLongest\":true,\"children\":{}},\"4217.157\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/release_expired\",\"navStartToEndTime\":1281,\"transferSize\":726,\"children\":{}}}},\"4217.8\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/products?select=*\",\"navStartToEndTime\":722,\"transferSize\":31414,\"children\":{}},\"4217.6\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/countries?select=*\",\"navStartToEndTime\":606,\"transferSize\":1116,\"children\":{}},\"4217.7\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/categories?select=*\",\"navStartToEndTime\":604,\"transferSize\":2245,\"children\":{}},\"4217.10\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/p",
+    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"AEFB2A74000FA18CCFE813F80C26D53A\":{\"url\":\"https://picksbuy.github.io/\",\"navStartToEndTime\":61,\"transferSize\":71306,\"isLongest\":true,\"children\":{\"3679.5\":{\"url\":\"https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.2/dist/umd/supabase.js\",\"navStartToEndTime\":100,\"transferSize\":48725,\"isLongest\":true,\"children\":{\"3679.160\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/push_ready\",\"navStartToEndTime\":1134,\"transferSize\":685,\"isLongest\":true,\"children\":{}},\"3679.159\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/release_expired\",\"navStartToEndTime\":1114,\"transferSize\":683,\"children\":{}}}},\"3679.8\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/products?select=*\",\"navStartToEndTime\":800,\"transferSize\":34254,\"children\":{}},\"3679.6\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/countries?select=*\",\"navStartToEndTime\":581,\"transferSize\":1070,\"children\":{}},\"3679.10\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/pb_version\",\"navStartToEndTime\":578,\"transferSize\":681,\"children\":{}},\"3679.9\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/settings?sel",
     "{\"type\":\"list-section\",\"title\":\"Preconnected origins\",\"description\":\"[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.\",\"value\":{\"type\":\"text\",\"value\":\"no origins were preconnected\"}}",
-    "{\"type\":\"list-section\",\"title\":\"Preconnect candidates\",\"description\":\"Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.\",\"value\":{\"type\":\"table\",\"headings\":[{\"key\":\"origin\",\"valueType\":\"text\",\"label\":\"Origin\"},{\"key\":\"wastedMs\",\"valueType\":\"ms\",\"label\":\"Est LCP savings\"}],\"items\":[{\"origin\":\"https://iozwfbafomkwlhlbkcuq.supabase.co\",\"wastedMs\":309.02}]}}"
+    "{\"type\":\"list-section\",\"title\":\"Preconnect candidates\",\"description\":\"Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.\",\"value\":{\"type\":\"text\",\"value\":\"No additional origins are good candidates for preconnecting\"}}"
    ]
   }
  ]

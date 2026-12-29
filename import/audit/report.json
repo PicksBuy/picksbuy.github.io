@@ -1,8 +1,8 @@
 {
- "at": "2026-12-03T01:28:38.739Z",
+ "at": "2026-12-29T19:51:04.844Z",
  "data": {
   "version": "2",
-  "nProducts": 229,
+  "nProducts": 240,
   "nCats": 66,
   "nCountries": 16,
   "settingsKeys": [
@@ -17,23 +17,23 @@
    "imported",
    "whatsapp"
   ],
-  "visible": 229,
-  "inStockVisible": 229,
+  "visible": 240,
+  "inStockVisible": 240,
   "noPriceVisible": [],
   "noImage": [],
   "badCategory": [],
-  "noCategory": [],
-  "badCountry": [],
-  "noCountry": [
-   "bf-onside",
-   "bf-lotion",
-   "bf2-coluxury"
+  "noCategory": [
+   "1cf2f765-3a25-4360-959e-a4f453e0ab77"
   ],
+  "badCountry": [],
+  "noCountry": [],
   "oldNotHigher": [],
   "expiredStillInDb": 0,
   "soldOutVisible": 0,
   "emptySizeNames": [],
-  "dupNames": [],
+  "dupNames": [
+   "6230783d-4ae9-4cf9-b96c-a9b5ac5e7d48,22396053-3945-4f73-9d7b-eb8d379b0c77,776853a7-0519-463a-82b3-edd5327a3d02,41f75e35-bdce-4ecf-89e9-3f3f32b34eb7,a4aa27b2-b399-428e-83ad-6123dd59cce9,75a90051-13a6-45fb-9d74-5d04ac064499"
+  ],
   "emptyCats": [
    "clothes:ملابس",
    "acc:إكسسوارات",
@@ -44,6 +44,7 @@
    "pk-active:لبس رياضي",
    "pk-outer:جاكيتات وهوديز وبليزرات",
    "pk-acc:أحذية وشنط وإكسسوارات",
+   "hairstyle:ستايلنج وحماية من الحرارة",
    "sneakers:كوتشيات وأحذية",
    "masks:ماسكات",
    "hairtreat:ليف إن وعلاج الشعر",
@@ -57,13 +58,13 @@
    "instant:Immediate Purchase ⚡"
   ],
   "byCountry": {
-   "uk": 166,
-   "in": 2,
-   "null": 3,
+   "in": 4,
+   "de": 30,
    "ru": 1,
-   "de": 29,
-   "fr": 15,
-   "us": 13
+   "uk": 164,
+   "us": 25,
+   "cn": 1,
+   "fr": 15
   },
   "settings": {
    "whatsapp": true,
@@ -78,49 +79,58 @@
    },
    "expireRules": 6,
    "revertRules": 1,
-   "best": 7,
-   "imported": 671
+   "best": 0,
+   "imported": 682
   },
-  "longNames": [
-   "f9e9a138-ad10-4bb9-9225-bdeeb4151a53:73"
-  ],
+  "longNames": [],
   "descLatinOnly": [],
   "noDesc": [
-   "f9e9a138-ad10-4bb9-9225-bdeeb4151a53"
+   "f9f01fa1-5373-4128-b0b3-c515f8392694",
+   "df69d551-790b-4f9f-84a9-1589dfdcff9b",
+   "1e0a4a0b-267c-4d4e-b4c6-6556065ee8d6",
+   "6230783d-4ae9-4cf9-b96c-a9b5ac5e7d48",
+   "22396053-3945-4f73-9d7b-eb8d379b0c77",
+   "f7db3242-995e-449e-8841-7b3240cdf92e",
+   "776853a7-0519-463a-82b3-edd5327a3d02",
+   "41f75e35-bdce-4ecf-89e9-3f3f32b34eb7",
+   "a4aa27b2-b399-428e-83ad-6123dd59cce9",
+   "75a90051-13a6-45fb-9d74-5d04ac064499",
+   "c2ee9cab-1383-4f0a-872a-100c5dcd4c97",
+   "1cf2f765-3a25-4360-959e-a4f453e0ab77"
   ],
   "images": {
-   "total": 595,
+   "total": 622,
    "broken": [
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-mauve.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-natural.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-nude-beige.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-pale-pink.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-peekaboo-neutral.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-natural.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-pale-pink.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-nude-beige.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-touch-up-taupe.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-nude-flip.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-dash-of-cocoa.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-ducking-clear.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-swollen-spice.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-dash-of-cocoa.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-nude-flip.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-fill-em-in.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-subtle-touch.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-syringe-sienna.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-do-butta.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-deserve-butta.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-ballin.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-subtle-touch.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-ducking-clear.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-cup.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-match.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-do-butta.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-all-butta-d-up.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-deserve-butta.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-than-u.jpg",
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-match.jpg",
     "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-biscuit.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-than-u.jpg"
+    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-ballin.jpg"
    ],
    "heaviest": [
+    "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg",
     "214KB https://picksbuy.github.io/img/dm/balea-creme-natron.jpg",
     "194KB https://picksbuy.github.io/img/bbw/bbw-candles.jpg",
     "169KB https://picksbuy.github.io/img/biotin.jpg",
-    "159KB https://picksbuy.github.io/img/dm/balea-bodylotion-glam.jpg",
+    "165KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5k7wx-hoiyyl.jpg",
     "157KB https://picksbuy.github.io/img/dm/balea-creme-sens.jpg",
     "151KB https://picksbuy.github.io/img/nyx26/brow/rich-auburn.jpg",
-    "150KB https://picksbuy.github.io/img/lotion.jpg",
     "150KB https://picksbuy.github.io/img/nyx26/brow/espresso.jpg",
     "149KB https://picksbuy.github.io/img/nyx26/brow/brunette.jpg",
     "149KB https://picksbuy.github.io/img/nyx26/brow/black.jpg",
@@ -128,20 +138,20 @@
     "142KB https://picksbuy.github.io/img/nyx26/brow/taupe.jpg",
     "141KB https://picksbuy.github.io/img/nyx26/brow/cool-blonde.jpg",
     "140KB https://picksbuy.github.io/img/nyx26/brow/cool-ash-brown.jpg",
-    "133KB https://picksbuy.github.io/img/mamaearth.jpg"
+    "138KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxg8l3lr-l6ad9m.jpg"
    ],
-   "over300k": 0,
-   "totalMB": 26.4
+   "over300k": 1,
+   "totalMB": 28.6
   }
  },
  "home": {
-  "tDom": 208,
-  "tCards": 947,
+  "tDom": 287,
+  "tCards": 1135,
   "cards": 24,
   "overlays": [],
   "brokenImgs": [],
-  "imgCount": 260,
-  "domNodes": 3255,
+  "imgCount": 267,
+  "domNodes": 3288,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -150,25 +160,27 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 187,
-   "load": 253,
-   "transferKB": 516,
+   "fcp": 271,
+   "load": 348,
+   "transferKB": 405,
    "requests": 250,
    "slow": []
   },
   "errors": [],
   "failed": [],
-  "bigResponses": []
+  "bigResponses": [
+   "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg"
+  ]
  },
  "product_sized": {
-  "tDom": 191,
-  "tCards": 1073,
+  "tDom": 270,
+  "tCards": 1350,
   "id": "nyx-slim-lip-liner",
   "sheet": true,
   "btn": "اختاري الدرجة الأول",
   "brokenImgs": [],
-  "imgCount": 279,
-  "domNodes": 3357,
+  "imgCount": 286,
+  "domNodes": 3390,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -177,24 +189,26 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 146,
-   "load": 189,
-   "transferKB": 581,
+   "fcp": 259,
+   "load": 314,
+   "transferKB": 504,
    "requests": 250,
    "slow": []
   },
   "errors": [],
   "failed": [],
-  "bigResponses": []
+  "bigResponses": [
+   "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg"
+  ]
  },
  "product_plain": {
-  "tDom": 191,
-  "tCards": 1029,
-  "id": "bf-xbc",
-  "btn": "🛒 أضف للسلة 250 L.E",
+  "tDom": 142,
+  "tCards": 1052,
+  "id": "bf-mamaearth",
+  "btn": "🛒 أضف للسلة 350 L.E",
   "brokenImgs": [],
-  "imgCount": 265,
-  "domNodes": 3303,
+  "imgCount": 272,
+  "domNodes": 3336,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -203,23 +217,25 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 173,
-   "load": 218,
-   "transferKB": 670,
+   "fcp": 111,
+   "load": 197,
+   "transferKB": 604,
    "requests": 250,
    "slow": []
   },
   "errors": [],
   "failed": [],
-  "bigResponses": []
+  "bigResponses": [
+   "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg"
+  ]
  },
  "germany": {
-  "tDom": 132,
-  "tCards": 746,
+  "tDom": 241,
+  "tCards": 1051,
   "cards": 24,
   "brokenImgs": [],
   "imgCount": 48,
-  "domNodes": 688,
+  "domNodes": 635,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -228,10 +244,10 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 114,
-   "load": 161,
-   "transferKB": 552,
-   "requests": 52,
+   "fcp": 197,
+   "load": 340,
+   "transferKB": 363,
+   "requests": 46,
    "slow": []
   },
   "errors": [],
@@ -239,11 +255,11 @@
   "bigResponses": []
  },
  "offers": {
-  "tDom": 164,
-  "tCards": 775,
+  "tDom": 119,
+  "tCards": 936,
   "brokenImgs": [],
-  "imgCount": 259,
-  "domNodes": 3238,
+  "imgCount": 266,
+  "domNodes": 3271,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
@@ -252,39 +268,42 @@
    "smallTargets": []
   },
   "perf": {
-   "fcp": 92,
-   "load": 161,
-   "transferKB": 517,
-   "requests": 250,
-   "slow": []
-  },
-  "errors": [],
-  "failed": [],
-  "bigResponses": []
- },
- "howto": {
-  "tDom": 268,
-  "tCards": 867,
-  "brokenImgs": [],
-  "imgCount": 259,
-  "domNodes": 3238,
-  "overflowX": false,
-  "a11y": {
-   "imgNoAlt": 0,
-   "btnNoName": [],
-   "inputsNoLabel": [],
-   "smallTargets": []
-  },
-  "perf": {
-   "fcp": 166,
-   "load": 265,
-   "transferKB": 3701,
+   "fcp": 81,
+   "load": 139,
+   "transferKB": 562,
    "requests": 250,
    "slow": []
   },
   "errors": [],
   "failed": [],
   "bigResponses": [
+   "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg"
+  ]
+ },
+ "howto": {
+  "tDom": 143,
+  "tCards": 991,
+  "brokenImgs": [],
+  "imgCount": 266,
+  "domNodes": 3271,
+  "overflowX": false,
+  "a11y": {
+   "imgNoAlt": 0,
+   "btnNoName": [],
+   "inputsNoLabel": [],
+   "smallTargets": []
+  },
+  "perf": {
+   "fcp": 121,
+   "load": 197,
+   "transferKB": 3590,
+   "requests": 250,
+   "slow": []
+  },
+  "errors": [],
+  "failed": [],
+  "bigResponses": [
+   "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg",
    "3185KB https://picksbuy.github.io/img/howto.mp4?v=3"
   ]
  },
