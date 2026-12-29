@@ -1,35 +1,35 @@
 {
  "scores": {
-  "performance": 79,
+  "performance": 85,
   "accessibility": 100,
   "best-practices": 100,
   "seo": 100
  },
  "metrics": {
-  "first-contentful-paint": "2.3 s",
-  "largest-contentful-paint": "4.2 s",
-  "total-blocking-time": "180 ms",
+  "first-contentful-paint": "1.6 s",
+  "largest-contentful-paint": "3.4 s",
+  "total-blocking-time": "240 ms",
   "cumulative-layout-shift": "0",
-  "speed-index": "4.4 s",
-  "interactive": "4.6 s"
+  "speed-index": "3.6 s",
+  "interactive": "4.7 s"
  },
  "cats": {
   "performance": [
    [
     "first-contentful-paint",
-    0.75
+    0.95
    ],
    [
     "largest-contentful-paint",
-    0.44
+    0.67
    ],
    [
     "total-blocking-time",
-    0.92
+    0.85
    ],
    [
     "speed-index",
-    0.74
+    0.87
    ]
   ],
   "accessibility": [],
@@ -39,66 +39,66 @@
  "contrast": [],
  "failing": [
   {
-   "id": "first-contentful-paint",
-   "score": 0.75,
-   "title": "First Contentful Paint",
-   "dv": "2.3 s",
-   "items": []
-  },
-  {
    "id": "largest-contentful-paint",
-   "score": 0.44,
+   "score": 0.67,
    "title": "Largest Contentful Paint",
-   "dv": "4.2 s",
+   "dv": "3.4 s",
    "items": []
   },
   {
    "id": "speed-index",
-   "score": 0.74,
+   "score": 0.87,
    "title": "Speed Index",
-   "dv": "4.4 s",
+   "dv": "3.6 s",
+   "items": []
+  },
+  {
+   "id": "total-blocking-time",
+   "score": 0.85,
+   "title": "Total Blocking Time",
+   "dv": "240 ms",
    "items": []
   },
   {
    "id": "max-potential-fid",
-   "score": 0.36,
+   "score": 0.57,
    "title": "Max Potential First Input Delay",
-   "dv": "300 ms",
+   "dv": "230 ms",
    "items": []
   },
   {
    "id": "interactive",
-   "score": 0.81,
+   "score": 0.8,
    "title": "Time to Interactive",
-   "dv": "4.6 s",
+   "dv": "4.7 s",
    "items": []
   },
   {
    "id": "mainthread-work-breakdown",
    "score": 0,
    "title": "Minimize main-thread work",
-   "dv": "3.2 s",
+   "dv": "3.0 s",
    "items": [
-    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":1125.9119999999996}",
-    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":1042.687999999996}",
-    "{\"group\":\"paintCompositeRender\",\"groupLabel\":\"Rendering\",\"duration\":536.41200000001}",
-    "{\"group\":\"scriptEvaluation\",\"groupLabel\":\"Script Evaluation\",\"duration\":385.78800000000115}",
-    "{\"group\":\"parseHTML\",\"groupLabel\":\"Parse HTML & CSS\",\"duration\":101.628}",
-    "{\"group\":\"scriptParseCompile\",\"groupLabel\":\"Script Parsing & Compilation\",\"duration\":37.428}"
+    "{\"group\":\"styleLayout\",\"groupLabel\":\"Style & Layout\",\"duration\":1050.3879999999995}",
+    "{\"group\":\"other\",\"groupLabel\":\"Other\",\"duration\":938.8239999999955}",
+    "{\"group\":\"scriptEvaluation\",\"groupLabel\":\"Script Evaluation\",\"duration\":467.3960000000015}",
+    "{\"group\":\"paintCompositeRender\",\"groupLabel\":\"Rendering\",\"duration\":415.1280000000006}",
+    "{\"group\":\"parseHTML\",\"groupLabel\":\"Parse HTML & CSS\",\"duration\":72.396}",
+    "{\"group\":\"scriptParseCompile\",\"groupLabel\":\"Script Parsing & Compilation\",\"duration\":43.492000000000004}"
    ]
   },
   {
    "id": "uses-long-cache-ttl",
    "score": 0.5,
    "title": "Serve static assets with an efficient cache policy",
-   "dv": "57 resources found",
+   "dv": "56 resources found",
    "items": [
-    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":57797,\"wastedBytes\":52980.58333333333}",
-    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":47788,\"wastedBytes\":43805.666666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":36128,\"wastedBytes\":33117.33333333333}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":35764,\"wastedBytes\":32783.666666666664}",
-    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-la.woff2\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":33421,\"wastedBytes\":30635.916666666664}",
-    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-ar.woff2\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":28716,\"wastedBytes\":26323}"
+    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":57827,\"wastedBytes\":53008.08333333333}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":36248,\"wastedBytes\":33227.33333333333}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":35727,\"wastedBytes\":32749.75}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-la.woff2\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":33415,\"wastedBytes\":30630.416666666664}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-ar.woff2\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":28641,\"wastedBytes\":26254.25}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5q1zs-hpztpj.webp\",\"debugData\":{\"type\":\"debugdata\",\"max-age\":600},\"cacheLifetimeMs\":600000,\"cacheHitProbability\":0.08333333333333333,\"totalBytes\":25159,\"wastedBytes\":23062.416666666664}"
    ]
   },
   {
@@ -107,7 +107,7 @@
    "title": "Minify JavaScript",
    "dv": "Est savings of 5 KiB",
    "items": [
-    "{\"url\":\"inline: \\nconst SB_URL = \\\"https://iozwfbafomkwlh…\",\"totalBytes\":48703,\"wastedBytes\":4986,\"wastedPercent\":10.237504650874364}"
+    "{\"url\":\"inline: \\nconst SB_URL = \\\"https://iozwfbafomkwlh…\",\"totalBytes\":49251,\"wastedBytes\":5141,\"wastedPercent\":10.437900978649328}"
    ]
   },
   {
@@ -116,33 +116,24 @@
    "title": "Reduce unused CSS",
    "dv": "Est savings of 12 KiB",
    "items": [
-    "{\"url\":\"/* the shop's fonts are served from the shop itself: faster first screen, no jump when they arrive …\",\"wastedBytes\":12240,\"wastedPercent\":66.54352608938365,\"totalBytes\":18394}"
+    "{\"url\":\"/* the shop's fonts are served from the shop itself: faster first screen, no jump when they arrive …\",\"wastedBytes\":12573,\"wastedPercent\":67.66719926957315,\"totalBytes\":18581}"
    ]
   },
   {
    "id": "unused-javascript",
    "score": 0,
    "title": "Reduce unused JavaScript",
-   "dv": "Est savings of 73 KiB",
+   "dv": "Est savings of 74 KiB",
    "items": [
-    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"totalBytes\":57460,\"wastedBytes\":42116,\"wastedPercent\":73.29626802643048}",
-    "{\"url\":\"https://picksbuy.github.io/\",\"totalBytes\":48703,\"wastedBytes\":33133,\"wastedPercent\":68.03112985241225}"
-   ]
-  },
-  {
-   "id": "modern-image-formats",
-   "score": 0.5,
-   "title": "Serve images in next-gen formats",
-   "dv": "Est savings of 21 KiB",
-   "items": [
-    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"fromProtocol\":true,\"isCrossOrigin\":false,\"totalBytes\":47586,\"wastedBytes\":21435.35,\"wastedWebpBytes\":19700}"
+    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"totalBytes\":57460,\"wastedBytes\":42130,\"wastedPercent\":73.31930211236117}",
+    "{\"url\":\"https://picksbuy.github.io/\",\"totalBytes\":49251,\"wastedBytes\":33305,\"wastedPercent\":67.62214663131802}"
    ]
   },
   {
    "id": "uses-responsive-images",
    "score": 0,
    "title": "Properly size images",
-   "dv": "Est savings of 203 KiB",
+   "dv": "Est savings of 202 KiB",
    "items": [
     "{\"node\":{\"type\":\"node\",\"lhId\":\"1-53-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,5,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":1878,\"bottom\":2103,\"left\":17,\"right\":197,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxg92oay-crrj59.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Mivolis Vitamin B Komplex\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Mivolis Vitamin B Komplex\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"totalBytes\":35928,\"wastedBytes\":28379,\"wastedPercent\":78.98802736602053}",
     "{\"node\":{\"type\":\"node\",\"lhId\":\"1-58-IMG\",\"path\":\"1,HTML,1,BODY,3,MAIN,16,DIV,10,ARTICLE,0,DIV,0,IMG\",\"selector\":\"div#grid > article.card > div.ph > img.ld\",\"boundingRect\":{\"top\":2976,\"bottom\":3202,\"left\":215,\"right\":395,\"width\":180,\"height\":225},\"snippet\":\"<img src=\\\"img/t/st/p_mxf5sfoe-pcyv9z.webp\\\" data-full=\\\"https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products…\\\" loading=\\\"lazy\\\" decoding=\\\"async\\\" alt=\\\"Maybelline New York Superstay Matte Ink\\\" class=\\\"ld\\\">\",\"nodeLabel\":\"Maybelline New York Superstay Matte Ink\"},\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"totalBytes\":35470,\"wastedBytes\":23798,\"wastedPercent\":67.09375}",
@@ -165,46 +156,28 @@
    "id": "cache-insight",
    "score": 0,
    "title": "Use efficient cache lifetimes",
-   "dv": "Est savings of 607 KiB",
+   "dv": "Est savings of 564 KiB",
    "items": [
-    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"cacheLifetimeMs\":600000,\"totalBytes\":57797,\"wastedBytes\":52980.58333333333}",
-    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"cacheLifetimeMs\":600000,\"totalBytes\":47788,\"wastedBytes\":43805.666666666664}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":36128,\"wastedBytes\":33117.33333333333}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":35764,\"wastedBytes\":32783.666666666664}",
-    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-la.woff2\",\"cacheLifetimeMs\":600000,\"totalBytes\":33421,\"wastedBytes\":30635.916666666664}",
-    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-ar.woff2\",\"cacheLifetimeMs\":600000,\"totalBytes\":28716,\"wastedBytes\":26323}"
-   ]
-  },
-  {
-   "id": "forced-reflow-insight",
-   "score": 0,
-   "title": "Forced reflow",
-   "dv": "",
-   "items": [
-    "{\"type\":\"table\",\"headings\":[{\"key\":\"source\",\"valueType\":\"source-location\",\"label\":\"Source\"},{\"key\":\"reflowTime\",\"valueType\":\"ms\",\"granularity\":1,\"label\":\"Total reflow time\"}],\"items\":[{\"source\":{\"type\":\"source-location\",\"url\":\"https://picksbuy.github.io/\",\"urlProvider\":\"network\",\"line\":1053,\"column\":87},\"reflowTime\":145.784}]}"
+    "{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"cacheLifetimeMs\":600000,\"totalBytes\":57827,\"wastedBytes\":53008.08333333333}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":36248,\"wastedBytes\":33227.33333333333}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":35727,\"wastedBytes\":32749.75}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-la.woff2\",\"cacheLifetimeMs\":600000,\"totalBytes\":33415,\"wastedBytes\":30630.416666666664}",
+    "{\"url\":\"https://picksbuy.github.io/fonts/cairo-ar.woff2\",\"cacheLifetimeMs\":600000,\"totalBytes\":28641,\"wastedBytes\":26254.25}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5q1zs-hpztpj.webp\",\"cacheLifetimeMs\":600000,\"totalBytes\":25159,\"wastedBytes\":23062.416666666664}"
    ]
   },
   {
    "id": "image-delivery-insight",
    "score": 0,
    "title": "Improve image delivery",
-   "dv": "Est savings of 350 KiB",
+   "dv": "Est savings of 321 KiB",
    "items": [
-    "{\"url\":\"https://picksbuy.github.io/img/howto.jpg?v=3\",\"totalBytes\":47586,\"wastedBytes\":35690,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (720x1280) for its displayed dimensions (360x640). Use responsive images to reduce the image download size.\",\"wastedBytes\":35690}]}}",
     "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxg92oay-crrj59.webp\",\"totalBytes\":35928,\"wastedBytes\":33908,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x877) for its displayed dimensions (133x208). Use responsive images to reduce the image download size.\",\"wastedBytes\":33908}]}}",
     "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5sfoe-pcyv9z.webp\",\"totalBytes\":35470,\"wastedBytes\":32504,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x560) for its displayed dimensions (162x162). Use responsive images to reduce the image download size.\",\"wastedBytes\":32504}]}}",
     "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mxf5q1zs-hpztpj.webp\",\"totalBytes\":24932,\"wastedBytes\":22802,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (554x554) for its displayed dimensions (162x162). Use responsive images to reduce the image download size.\",\"wastedBytes\":22802}]}}",
     "{\"url\":\"https://picksbuy.github.io/img/t/bbw/car-refill/mahogany-teakwood.webp\",\"totalBytes\":24630,\"wastedBytes\":21971,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x700) for its displayed dimensions (184x230). Use responsive images to reduce the image download size.\",\"wastedBytes\":21971}]}}",
-    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mwotx49f-zngym0.webp\",\"totalBytes\":18732,\"wastedBytes\":17974,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x700) for its displayed dimensions (113x141). Use responsive images to reduce the image download size.\",\"wastedBytes\":17974}]}}"
-   ]
-  },
-  {
-   "id": "lcp-discovery-insight",
-   "score": 0,
-   "title": "LCP request discovery",
-   "dv": "",
-   "items": [
-    "{\"type\":\"checklist\",\"items\":{\"priorityHinted\":{\"label\":\"fetchpriority=high applied\",\"value\":true},\"requestDiscoverable\":{\"label\":\"Request is discoverable in initial document\",\"value\":false},\"eagerlyLoaded\":{\"label\":\"lazy load not applied\",\"value\":true}}}"
+    "{\"url\":\"https://picksbuy.github.io/img/t/st/p_mwotx49f-zngym0.webp\",\"totalBytes\":18732,\"wastedBytes\":17974,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x700) for its displayed dimensions (113x141). Use responsive images to reduce the image download size.\",\"wastedBytes\":17974}]}}",
+    "{\"url\":\"https://picksbuy.github.io/img/t/bbw/travel-body-cream/japanese-cherry-blossom.webp\",\"totalBytes\":17554,\"wastedBytes\":15659,\"subItems\":{\"type\":\"subitems\",\"items\":[{\"reason\":\"This image file is larger than it needs to be (560x700) for its displayed dimensions (184x230). Use responsive images to reduce the image download size.\",\"wastedBytes\":15659}]}}"
    ]
   },
   {
@@ -213,7 +186,7 @@
    "title": "Network dependency tree",
    "dv": "",
    "items": [
-    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"1A444EDAC3EB7C37F861E260CB5126FD\":{\"url\":\"https://picksbuy.github.io/\",\"navStartToEndTime\":80,\"transferSize\":73122,\"isLongest\":true,\"children\":{\"4233.6\":{\"url\":\"https://picksbuy.github.io/lib/supabase-2.119.2.js\",\"navStartToEndTime\":93,\"transferSize\":57797,\"isLongest\":true,\"children\":{\"4233.257\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/release_expired\",\"navStartToEndTime\":1001,\"transferSize\":679,\"isLongest\":true,\"children\":{}},\"4233.258\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/push_ready\",\"navStartToEndTime\":993,\"transferSize\":685,\"children\":{}}}},\"4233.9\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/products?select=*\",\"navStartToEndTime\":565,\"transferSize\":34268,\"children\":{}},\"4233.11\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/pb_version\",\"navStartToEndTime\":461,\"transferSize\":681,\"children\":{}},\"4233.10\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/settings?select=data&id=eq.1\",\"navStartToEndTime\":447,\"transferSize\":6988,\"children\":{}},\"4233.8\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/categories?select=*\",\"navStartTo",
+    "{\"type\":\"list-section\",\"value\":{\"type\":\"network-tree\",\"chains\":{\"AF6556DDA82195B46B5744A10051BF4D\":{\"url\":\"https://picksbuy.github.io/\",\"navStartToEndTime\":79,\"transferSize\":73876,\"isLongest\":true,\"children\":{\"3970.11\":{\"url\":\"https://iozwfbafomkwlhlbkcuq.supabase.co/rest/v1/rpc/pb_version\",\"navStartToEndTime\":579,\"transferSize\":679,\"isLongest\":true,\"children\":{}},\"3970.20\":{\"url\":\"https://picksbuy.github.io/fonts/messiri-la.woff2\",\"navStartToEndTime\":448,\"transferSize\":23278,\"children\":{}},\"3970.19\":{\"url\":\"https://picksbuy.github.io/fonts/messiri-ar.woff2\",\"navStartToEndTime\":385,\"transferSize\":20832,\"children\":{}},\"3970.21\":{\"url\":\"https://picksbuy.github.io/fonts/playfair.woff2\",\"navStartToEndTime\":199,\"transferSize\":17404,\"children\":{}},\"3970.22\":{\"url\":\"https://picksbuy.github.io/fonts/pacifico.woff2\",\"navStartToEndTime\":198,\"transferSize\":22065,\"children\":{}},\"3970.6\":{\"url\":\"https://picksbuy.github.io/data/shop.json\",\"navStartToEndTime\":154,\"transferSize\":29619,\"children\":{}}}}},\"longestChain\":{\"duration\":579}}}",
     "{\"type\":\"list-section\",\"title\":\"Preconnected origins\",\"description\":\"[preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints help the browser establish a connection earlier in the page load, saving time when the first request for that origin is made. The following are the origins that the page preconnected to.\",\"value\":{\"type\":\"text\",\"value\":\"no origins were preconnected\"}}",
     "{\"type\":\"list-section\",\"title\":\"Preconnect candidates\",\"description\":\"Add [preconnect](https://developer.chrome.com/docs/lighthouse/performance/uses-rel-preconnect/) hints to your most important origins, but try to use no more than 4.\",\"value\":{\"type\":\"text\",\"value\":\"No additional origins are good candidates for preconnecting\"}}"
    ]

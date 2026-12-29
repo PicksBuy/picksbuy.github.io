@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T20:13:51.124Z",
+ "at": "2026-12-29T20:27:36.184Z",
  "data": {
   "version": "2",
   "nProducts": 240,
@@ -100,29 +100,7 @@
   ],
   "images": {
    "total": 622,
-   "broken": [
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-mauve.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-natural.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-nude-beige.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-peekaboo-neutral.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-slim-lip-liner-pale-pink.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-dash-of-cocoa.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-ducking-clear.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-subtle-touch.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-nude-flip.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-touch-up-taupe.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-swollen-spice.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-syringe-sienna.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-duck-plump-liner-fill-em-in.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-deserve-butta.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-biscuit.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-do-butta.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-cup.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-all-butta-d-up.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-than-u.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-ballin.jpg",
-    "200 https://picksbuy.github.io/img/nyx/sw/nyx-buttermelt-bronzer-butta-match.jpg"
-   ],
+   "broken": [],
    "heaviest": [
     "326KB https://iozwfbafomkwlhlbkcuq.supabase.co/storage/v1/object/public/products/p/mxf5sfoe-pcyv9z.jpg",
     "214KB https://picksbuy.github.io/img/dm/balea-creme-natron.jpg",
@@ -145,9 +123,9 @@
   }
  },
  "home": {
-  "tDom": 603,
-  "tCards": 808,
-  "cards": 24,
+  "tDom": 160,
+  "tCards": 571,
+  "cards": 12,
   "overlays": [],
   "brokenImgs": [],
   "imgCount": 279,
@@ -155,16 +133,18 @@
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
-   "btnNoName": [],
+   "btnNoName": [
+    "vShare"
+   ],
    "inputsNoLabel": [],
    "smallTargets": [
     "lmore:109x32"
    ]
   },
   "perf": {
-   "fcp": 383,
-   "load": 677,
-   "transferKB": 927,
+   "fcp": 401,
+   "load": 377,
+   "transferKB": 815,
    "requests": 250,
    "slow": []
   },
@@ -173,8 +153,8 @@
   "bigResponses": []
  },
  "product_sized": {
-  "tDom": 421,
-  "tCards": 498,
+  "tDom": 76,
+  "tCards": 367,
   "id": "nyx-slim-lip-liner",
   "sheet": true,
   "btn": "اختاري الدرجة الأول",
@@ -184,16 +164,18 @@
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
-   "btnNoName": [],
+   "btnNoName": [
+    "vShare"
+   ],
    "inputsNoLabel": [],
    "smallTargets": [
     "lmore:109x32"
    ]
   },
   "perf": {
-   "fcp": 135,
-   "load": 436,
-   "transferKB": 1015,
+   "fcp": 123,
+   "load": 101,
+   "transferKB": 903,
    "requests": 250,
    "slow": []
   },
@@ -202,8 +184,8 @@
   "bigResponses": []
  },
  "product_plain": {
-  "tDom": 229,
-  "tCards": 412,
+  "tDom": 72,
+  "tCards": 297,
   "id": "bf-mamaearth",
   "btn": "🛒 أضف للسلة 350 L.E",
   "brokenImgs": [],
@@ -212,16 +194,18 @@
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
-   "btnNoName": [],
+   "btnNoName": [
+    "vShare"
+   ],
    "inputsNoLabel": [],
    "smallTargets": [
     "lmore:109x32"
    ]
   },
   "perf": {
-   "fcp": 264,
-   "load": 351,
-   "transferKB": 1109,
+   "fcp": 112,
+   "load": 95,
+   "transferKB": 997,
    "requests": 250,
    "slow": []
   },
@@ -231,23 +215,25 @@
  },
  "germany": {
   "tDom": 152,
-  "tCards": 386,
-  "cards": 24,
+  "tCards": 409,
+  "cards": 12,
   "brokenImgs": [],
   "imgCount": 48,
   "domNodes": 635,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
-   "btnNoName": [],
+   "btnNoName": [
+    "vShare"
+   ],
    "inputsNoLabel": [],
    "smallTargets": []
   },
   "perf": {
-   "fcp": 379,
-   "load": 419,
-   "transferKB": 836,
-   "requests": 66,
+   "fcp": 276,
+   "load": 549,
+   "transferKB": 708,
+   "requests": 68,
    "slow": []
   },
   "errors": [],
@@ -255,24 +241,26 @@
   "bigResponses": []
  },
  "offers": {
-  "tDom": 223,
-  "tCards": 574,
+  "tDom": 79,
+  "tCards": 302,
   "brokenImgs": [],
   "imgCount": 278,
   "domNodes": 3358,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
-   "btnNoName": [],
+   "btnNoName": [
+    "vShare"
+   ],
    "inputsNoLabel": [],
    "smallTargets": [
     "lmore:109x32"
    ]
   },
   "perf": {
-   "fcp": 261,
-   "load": 554,
-   "transferKB": 868,
+   "fcp": 119,
+   "load": 255,
+   "transferKB": 788,
    "requests": 250,
    "slow": []
   },
@@ -281,24 +269,26 @@
   "bigResponses": []
  },
  "howto": {
-  "tDom": 181,
-  "tCards": 355,
+  "tDom": 65,
+  "tCards": 319,
   "brokenImgs": [],
   "imgCount": 278,
   "domNodes": 3358,
   "overflowX": false,
   "a11y": {
    "imgNoAlt": 0,
-   "btnNoName": [],
+   "btnNoName": [
+    "vShare"
+   ],
    "inputsNoLabel": [],
    "smallTargets": [
     "lmore:109x32"
    ]
   },
   "perf": {
-   "fcp": 316,
-   "load": 251,
-   "transferKB": 4112,
+   "fcp": 127,
+   "load": 103,
+   "transferKB": 4000,
    "requests": 250,
    "slow": []
   },
@@ -318,7 +308,7 @@
   "sheet": true
  },
  "dbDown": {
-  "cards": 24,
+  "cards": 12,
   "note": ""
  },
  "desktopOverflow": false
