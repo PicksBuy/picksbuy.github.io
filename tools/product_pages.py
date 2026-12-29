@@ -92,7 +92,7 @@ TPL = '''<!DOCTYPE html>
 <main><nav>{crumbs}</nav>
 <div class="gal">{gallery}</div>
 <div class="br" dir="ltr">{brand}</div><h1>{name}</h1>
-<div class="pr">{price_txt}{old_html}</div>
+<div class="pr">{price_html}{old_html}</div>
 <div class="tags">{tags}</div>
 {shades}
 <a class="cta" href="/#p-{id}">🛒 اطلبيه من المتجر</a>
@@ -181,7 +181,7 @@ for p in live:
     ranged = lp < float(p['price']) or len({x.get('p') for x in (p.get('sizes') or []) if x.get('p')}) > 1
     price_txt = f"{'من ' if ranged else ''}{fmt(lp)} {cur}"
     old = p.get('old_price')
-    old_html = f'<s>{fmt(float(old))} {cur}</s>' if old and float(old) > float(p['price']) else ''
+    old_html = f'<s dir="ltr">{fmt(float(old))} {cur}</s>' if old and float(old) > float(p['price']) else ''
     c = countries.get(p.get('country_id')) or {}
     st = stock(p)
     tail = '✅ متاح' if st > 0 else '⏳ نفدت حالياً'
@@ -211,8 +211,8 @@ for p in live:
     sims = sorted((x for x in live if x['id'] != p['id'] and stock(x) > 0 and main_cat(x) == main_cat(p)),
                   key=lambda x: (x.get('category_id') != p.get('category_id'), x.get('brand') != p.get('brand'), x['id']))[:8]
     similar = '<h2>ممكن يعجبك كمان</h2><div class="sim">' + ''.join(
-        f'<a href="/p/{e(x["id"])}/"><img src="{e(small((x.get("images") or ["img/og.jpg"])[0]))}" alt="{e(full_name(x))}" loading="lazy"><b dir="ltr">{e(x.get("brand"))}</b><span>{e(x.get("name"))}</span><i>{fmt(low_price(x))} {e(cur)}</i></a>' for x in sims) + '</div>' if sims else ''
-    page = TPL.format(crumbs=crumbs, gallery=gallery, tags=''.join(tags), shades=shades, ask=ask, similar=similar, title=e(title), desc_meta=e(f'{title} بـ {price_txt} من PicksBuy. {short}'), url=e(url),
+        f'<a href="/p/{e(x["id"])}/"><img src="{e(small((x.get("images") or ["img/og.jpg"])[0]))}" alt="{e(full_name(x))}" loading="lazy"><b dir="ltr">{e(x.get("brand"))}</b><span>{e(x.get("name"))}</span><i dir="ltr">{fmt(low_price(x))} {e(cur)}</i></a>' for x in sims) + '</div>' if sims else ''
+    page = TPL.format(price_html=('من ' if ranged else '') + f'<bdi dir="ltr">{fmt(lp)} {e(cur)}</bdi>', crumbs=crumbs, gallery=gallery, tags=''.join(tags), shades=shades, ask=ask, similar=similar, title=e(title), desc_meta=e(f'{title} بـ {price_txt} من PicksBuy. {short}'), url=e(url),
                       og_title=e(f'{title} | {price_txt}'), og_desc=e(f'{tail}{origin} · اطلبي من PicksBuy 🛍️ {short}'),
                       image=e(image), price_num=int(lp), ld=json.dumps(ld, ensure_ascii=False).replace('</', '<\\/'),
                       jid=json.dumps(p['id']), brand=e(p.get('brand')), name=e(p.get('name')), price_txt=e(price_txt),
